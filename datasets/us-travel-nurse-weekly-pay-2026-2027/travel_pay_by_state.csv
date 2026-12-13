@@ -1,0 +1,51 @@
+state_code,state,median_usd_per_week,p25_usd_per_week,p75_usd_per_week,open_assignments,assignments_posting_pay,agencies,gsa_fy2027_standard_weekly_ceiling_usd,gsa_fy2027_highest_destination_weekly_ceiling_jan2027_usd,gsa_highest_destination,measured_on,carejobs_page
+MA,Massachusetts,2588.0,2350.0,2834.0,368,364,4,1267,2135,Boston / Cambridge,2026-12-12,https://carejobs.now/travel-nurse-pay/massachusetts
+AK,Alaska,2519.5,2268.5,2901.25,74,74,5,1267,1267,standard rate,2026-12-12,https://carejobs.now/travel-nurse-pay/alaska
+CA,California,2511.5,2262.0,2802.75,1377,1370,5,1267,2919,San Francisco,2026-12-12,https://carejobs.now/travel-nurse-pay/california
+RI,Rhode Island,2474.5,2377.75,2754.5,24,20,4,1267,1687,Providence / Bristol,2026-12-12,https://carejobs.now/travel-nurse-pay/rhode-island
+CT,Connecticut,2469.0,2281.0,2654.5,147,135,4,1267,1694,Bridgeport / Danbury,2026-12-12,https://carejobs.now/travel-nurse-pay/connecticut
+OR,Oregon,2403.0,2203.0,2602.0,195,189,5,1267,1729,Portland,2026-12-12,https://carejobs.now/travel-nurse-pay/oregon
+VT,Vermont,2391.0,2251.5,2728.5,115,115,6,1267,1890,Stowe,2026-12-12,https://carejobs.now/travel-nurse-pay/vermont
+NV,Nevada,2389.5,2228.5,2558.5,68,68,5,1267,1813,Las Vegas,2026-12-12,https://carejobs.now/travel-nurse-pay/nevada
+NY,New York,2368.0,2192.0,2549.0,481,445,5,1267,1967,New York City,2026-12-12,https://carejobs.now/travel-nurse-pay/new-york
+NJ,New Jersey,2350.0,2156.25,2557.75,179,172,5,1267,1750,Newark,2026-12-12,https://carejobs.now/travel-nurse-pay/new-jersey
+WA,Washington,2339.0,2209.0,2479.0,388,385,5,1267,1960,Seattle,2026-12-12,https://carejobs.now/travel-nurse-pay/washington
+ME,Maine,2339.0,2242.0,2528.0,196,193,5,1267,1603,Bar Harbor / Rockport,2026-12-12,https://carejobs.now/travel-nurse-pay/maine
+WY,Wyoming,2333.0,2055.0,2506.75,51,50,4,1267,2149,Jackson / Pinedale,2026-12-12,https://carejobs.now/travel-nurse-pay/wyoming
+WI,Wisconsin,2330.0,2146.75,2479.0,443,424,5,1267,1568,Milwaukee,2026-12-12,https://carejobs.now/travel-nurse-pay/wisconsin
+NH,New Hampshire,2309.0,2174.5,2592.25,279,278,5,1267,1568,Lebanon / Lincoln / West Lebanon,2026-12-12,https://carejobs.now/travel-nurse-pay/new-hampshire
+CO,Colorado,2308.0,2063.0,2553.0,303,289,5,1267,3577,Aspen,2026-12-12,https://carejobs.now/travel-nurse-pay/colorado
+IL,Illinois,2302.0,2149.0,2520.5,406,395,4,1267,1694,East St. Louis / O'Fallon / Fairview Heights,2026-12-12,https://carejobs.now/travel-nurse-pay/illinois
+MT,Montana,2302.0,2117.0,2616.0,111,105,5,1267,1743,Big Sky / West Yellowstone/Gardiner,2026-12-12,https://carejobs.now/travel-nurse-pay/montana
+ND,North Dakota,2281.0,1998.0,2561.0,154,131,5,1267,1267,standard rate,2026-12-12,https://carejobs.now/travel-nurse-pay/north-dakota
+MN,Minnesota,2273.0,1743.0,2604.0,113,108,3,1267,1715,Duluth,2026-12-12,https://carejobs.now/travel-nurse-pay/minnesota
+WV,West Virginia,2241.0,2160.0,2393.5,188,187,5,1267,1372,Charles Town,2026-12-12,https://carejobs.now/travel-nurse-pay/west-virginia
+ID,Idaho,2238.0,2043.0,2533.0,70,61,5,1267,2772,Sun Valley / Ketchum,2026-12-12,https://carejobs.now/travel-nurse-pay/idaho
+DE,Delaware,2237.0,2075.5,2440.5,14,11,4,1267,1407,Wilmington,2026-12-12,https://carejobs.now/travel-nurse-pay/delaware
+NE,Nebraska,2230.0,2110.0,2437.0,134,133,5,1267,1456,Omaha,2026-12-12,https://carejobs.now/travel-nurse-pay/nebraska
+SD,South Dakota,2227.0,1672.0,2473.5,94,87,4,1267,1351,Deadwood / Spearfish,2026-12-12,https://carejobs.now/travel-nurse-pay/south-dakota
+NM,New Mexico,2197.5,2033.5,2455.5,180,176,5,1267,2016,Albuquerque,2026-12-12,https://carejobs.now/travel-nurse-pay/new-mexico
+MD,Maryland,2195.0,2021.5,2386.25,109,108,5,1267,1764,Baltimore City,2026-12-12,https://carejobs.now/travel-nurse-pay/maryland
+MI,Michigan,2191.0,2051.0,2392.0,307,285,5,1267,1638,Detroit,2026-12-12,https://carejobs.now/travel-nurse-pay/michigan
+AZ,Arizona,2190.0,2068.0,2376.0,382,375,5,1267,2016,Tucson,2026-12-12,https://carejobs.now/travel-nurse-pay/arizona
+PA,Pennsylvania,2190.0,2026.0,2382.5,278,259,5,1267,1939,Philadelphia,2026-12-12,https://carejobs.now/travel-nurse-pay/pennsylvania
+IA,Iowa,2150.0,1983.5,2382.0,345,323,5,1267,1414,Des Moines,2026-12-12,https://carejobs.now/travel-nurse-pay/iowa
+HI,Hawaii,2150.0,1858.0,2491.0,57,57,5,1267,1267,standard rate,2026-12-12,https://carejobs.now/travel-nurse-pay/hawaii
+OH,Ohio,2139.0,2007.0,2352.5,239,227,5,1267,1792,Cincinnati,2026-12-12,https://carejobs.now/travel-nurse-pay/ohio
+MO,Missouri,2130.0,1963.0,2329.5,233,227,4,1267,1694,St. Louis,2026-12-12,https://carejobs.now/travel-nurse-pay/missouri
+OK,Oklahoma,2127.0,1943.25,2376.75,226,210,5,1267,1407,Oklahoma City,2026-12-12,https://carejobs.now/travel-nurse-pay/oklahoma
+IN,Indiana,2118.0,1977.0,2279.0,293,261,5,1267,1540,Indianapolis / Carmel,2026-12-12,https://carejobs.now/travel-nurse-pay/indiana
+KY,Kentucky,2116.0,1968.0,2294.5,203,191,4,1267,1792,Kenton,2026-12-12,https://carejobs.now/travel-nurse-pay/kentucky
+KS,Kansas,2111.0,1950.0,2365.25,216,204,5,1267,1533,Kansas City / Overland Park,2026-12-12,https://carejobs.now/travel-nurse-pay/kansas
+VA,Virginia,2101.0,1959.0,2257.0,359,321,5,1267,1687,Richmond,2026-12-12,https://carejobs.now/travel-nurse-pay/virginia
+LA,Louisiana,2099.5,1974.75,2296.0,78,76,4,1267,1694,New Orleans,2026-12-12,https://carejobs.now/travel-nurse-pay/louisiana
+NC,North Carolina,2024.0,1924.0,2177.75,560,542,5,1267,1631,Chapel Hill,2026-12-12,https://carejobs.now/travel-nurse-pay/north-carolina
+AR,Arkansas,1987.0,1796.0,2185.0,98,93,5,1267,1281,Hot Springs,2026-12-12,https://carejobs.now/travel-nurse-pay/arkansas
+GA,Georgia,1980.0,1762.5,2188.0,403,391,5,1267,2051,Atlanta,2026-12-12,https://carejobs.now/travel-nurse-pay/georgia
+SC,South Carolina,1973.0,1855.0,2243.5,162,155,5,1267,2170,Charleston,2026-12-12,https://carejobs.now/travel-nurse-pay/south-carolina
+TN,Tennessee,1957.5,1784.25,2144.0,358,346,5,1267,2212,Nashville,2026-12-12,https://carejobs.now/travel-nurse-pay/tennessee
+AL,Alabama,1914.0,1806.5,2056.5,115,107,5,1267,1540,Huntsville,2026-12-12,https://carejobs.now/travel-nurse-pay/alabama
+TX,Texas,1890.0,1695.0,2132.0,1051,1019,5,1267,1904,Arlington / Fort Worth / Grapevine,2026-12-12,https://carejobs.now/travel-nurse-pay/texas
+UT,Utah,1880.0,1731.0,1969.0,37,33,5,1267,4137,Park City,2026-12-12,https://carejobs.now/travel-nurse-pay/utah
+FL,Florida,1878.0,1729.0,2062.0,618,593,5,1267,3283,Key West,2026-12-12,https://carejobs.now/travel-nurse-pay/florida
+MS,Mississippi,1828.0,1750.0,1967.75,86,82,5,1267,1498,Oxford,2026-12-12,https://carejobs.now/travel-nurse-pay/mississippi

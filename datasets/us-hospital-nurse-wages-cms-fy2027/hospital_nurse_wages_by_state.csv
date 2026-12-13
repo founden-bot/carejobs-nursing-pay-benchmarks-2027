@@ -1,0 +1,52 @@
+state_code,state,hospitals,rn_avg_usd_per_hour,lpn_avg_usd_per_hour,aide_avg_usd_per_hour,ma_avg_usd_per_hour,rn_paid_hours,rn_hospital_p25_usd_per_hour,rn_hospital_median_usd_per_hour,rn_hospital_p75_usd_per_hour,carejobs_page
+AK,Alaska,6,63.69,43.66,26.05,26.17,3833662,58.01,62.09,67.55,https://carejobs.now/hospital-nurse-pay/alaska
+AL,Alabama,62,50.91,27.77,17.87,17.77,39212926,38.59,42.32,53.33,https://carejobs.now/hospital-nurse-pay/alabama
+AR,Arkansas,38,54.93,30.89,21.15,20.32,20426641,43.88,51.66,61.04,https://carejobs.now/hospital-nurse-pay/arkansas
+AZ,Arizona,54,61.06,36.42,22.12,20.83,46612375,52.48,58.68,67.21,https://carejobs.now/hospital-nurse-pay/arizona
+CA,California,259,85.2,42.49,27.98,29.43,283831963,67.99,78.55,92.41,https://carejobs.now/hospital-nurse-pay/california
+CO,Colorado,50,58.56,41.21,27.66,25.17,34255968,54.12,56.94,61.48,https://carejobs.now/hospital-nurse-pay/colorado
+CT,Connecticut,25,64.33,47.56,24.9,25.78,26484411,57.93,62.59,67.21,https://carejobs.now/hospital-nurse-pay/connecticut
+DC,District of Columbia,6,65.88,46.08,26.18,25.35,8268160,52.99,66.12,68.8,https://carejobs.now/hospital-nurse-pay/district-of-columbia
+DE,Delaware,6,58.67,33.88,23.38,22.87,9108408,55.55,60.89,72.67,https://carejobs.now/hospital-nurse-pay/delaware
+FL,Florida,159,56.57,38.67,22.58,21.44,167247711,48.71,53.24,60.84,https://carejobs.now/hospital-nurse-pay/florida
+GA,Georgia,89,58.29,33.26,20.62,20.51,72329314,46.1,52.01,62.28,https://carejobs.now/hospital-nurse-pay/georgia
+HI,Hawaii,11,67.32,36.04,25.05,25.19,8679834,62.13,66.48,68.15,https://carejobs.now/hospital-nurse-pay/hawaii
+IA,Iowa,29,50.98,30.78,21.78,21.0,20242196,46.27,51.94,58.49,https://carejobs.now/hospital-nurse-pay/iowa
+ID,Idaho,15,58.95,35.75,23.89,23.29,11406332,41.41,49.37,60.1,https://carejobs.now/hospital-nurse-pay/idaho
+IL,Illinois,109,57.39,35.6,24.21,23.46,93169565,50.48,55.53,60.82,https://carejobs.now/hospital-nurse-pay/illinois
+IN,Indiana,77,57.78,37.29,23.64,22.24,51945345,48.28,54.89,61.8,https://carejobs.now/hospital-nurse-pay/indiana
+KS,Kansas,41,50.2,31.72,22.1,21.5,20471993,41.8,46.22,51.76,https://carejobs.now/hospital-nurse-pay/kansas
+KY,Kentucky,57,58.38,31.78,23.48,20.77,39587845,46.77,52.29,59.0,https://carejobs.now/hospital-nurse-pay/kentucky
+LA,Louisiana,69,52.64,29.76,18.58,22.29,35256734,40.0,47.16,54.56,https://carejobs.now/hospital-nurse-pay/louisiana
+MA,Massachusetts,51,64.72,45.32,24.6,25.6,69453014,57.65,65.96,76.39,https://carejobs.now/hospital-nurse-pay/massachusetts
+MD,Maryland,43,59.14,33.88,23.04,20.98,48537328,51.1,57.09,69.22,https://carejobs.now/hospital-nurse-pay/maryland
+ME,Maine,13,62.04,38.08,28.81,22.98,10988592,58.2,60.28,65.71,https://carejobs.now/hospital-nurse-pay/maine
+MI,Michigan,88,51.95,34.03,20.92,20.62,79525921,44.54,50.06,55.91,https://carejobs.now/hospital-nurse-pay/michigan
+MN,Minnesota,44,58.56,39.46,26.88,25.7,47267407,53.61,57.69,62.85,https://carejobs.now/hospital-nurse-pay/minnesota
+MO,Missouri,61,56.41,35.38,25.48,22.58,53693065,47.52,55.39,61.84,https://carejobs.now/hospital-nurse-pay/missouri
+MS,Mississippi,51,47.84,25.96,16.61,16.72,21167584,37.94,43.8,49.94,https://carejobs.now/hospital-nurse-pay/mississippi
+MT,Montana,9,55.34,36.09,25.31,21.74,6775413,49.32,53.91,61.96,https://carejobs.now/hospital-nurse-pay/montana
+NC,North Carolina,76,58.67,35.99,22.73,21.14,80603393,52.09,57.93,66.99,https://carejobs.now/hospital-nurse-pay/north-carolina
+ND,North Dakota,6,58.17,27.69,21.73,21.69,7915681,48.46,51.63,60.05,https://carejobs.now/hospital-nurse-pay/north-dakota
+NE,Nebraska,22,56.78,31.83,22.01,21.63,14903351,49.57,51.91,55.89,https://carejobs.now/hospital-nurse-pay/nebraska
+NH,New Hampshire,13,62.36,39.59,27.63,22.69,10415526,54.11,60.67,63.55,https://carejobs.now/hospital-nurse-pay/new-hampshire
+NJ,New Jersey,61,62.46,36.72,24.44,25.09,62430442,56.57,61.18,66.31,https://carejobs.now/hospital-nurse-pay/new-jersey
+NM,New Mexico,19,67.55,37.0,21.42,19.84,11739602,52.7,64.93,79.87,https://carejobs.now/hospital-nurse-pay/new-mexico
+NV,Nevada,20,57.61,41.77,24.84,21.6,19683886,48.6,56.57,65.59,https://carejobs.now/hospital-nurse-pay/nevada
+NY,New York,124,63.42,35.51,25.66,25.01,159035959,57.13,64.32,68.41,https://carejobs.now/hospital-nurse-pay/new-york
+OH,Ohio,114,51.5,30.81,22.29,21.57,95402799,45.04,48.6,53.95,https://carejobs.now/hospital-nurse-pay/ohio
+OK,Oklahoma,62,55.07,29.01,20.28,19.38,29013991,43.85,49.18,57.96,https://carejobs.now/hospital-nurse-pay/oklahoma
+OR,Oregon,31,70.29,41.52,27.59,26.26,30619655,63.67,68.26,73.01,https://carejobs.now/hospital-nurse-pay/oregon
+PA,Pennsylvania,124,53.98,31.17,22.2,22.81,111307804,45.87,52.35,58.48,https://carejobs.now/hospital-nurse-pay/pennsylvania
+RI,Rhode Island,10,60.42,40.4,30.7,23.2,7891916,53.87,59.03,63.04,https://carejobs.now/hospital-nurse-pay/rhode-island
+SC,South Carolina,49,52.66,32.48,21.06,18.34,36293178,46.22,53.86,58.41,https://carejobs.now/hospital-nurse-pay/south-carolina
+SD,South Dakota,15,48.45,28.93,23.95,21.06,9515488,40.04,43.91,49.09,https://carejobs.now/hospital-nurse-pay/south-dakota
+TN,Tennessee,72,52.96,35.42,22.53,22.59,52826272,43.26,47.73,54.83,https://carejobs.now/hospital-nurse-pay/tennessee
+TX,Texas,251,54.99,32.84,21.0,21.17,202856041,48.65,53.07,57.58,https://carejobs.now/hospital-nurse-pay/texas
+UT,Utah,32,50.22,34.91,24.07,22.46,18054551,43.79,45.78,49.54,https://carejobs.now/hospital-nurse-pay/utah
+VA,Virginia,68,58.97,37.23,22.66,20.75,54374313,51.6,55.76,61.15,https://carejobs.now/hospital-nurse-pay/virginia
+VT,Vermont,6,66.3,36.83,31.45,22.57,4893224,47.5,56.48,70.23,https://carejobs.now/hospital-nurse-pay/vermont
+WA,Washington,44,73.16,40.68,28.9,31.77,49948693,66.21,72.17,80.62,https://carejobs.now/hospital-nurse-pay/washington
+WI,Wisconsin,61,54.59,35.9,25.57,23.85,44528701,50.41,54.87,62.17,https://carejobs.now/hospital-nurse-pay/wisconsin
+WV,West Virginia,23,49.93,28.78,18.74,17.44,16304049,39.3,50.1,59.28,https://carejobs.now/hospital-nurse-pay/west-virginia
+WY,Wyoming,8,60.64,36.39,22.56,20.77,2382345,44.31,55.64,67.7,https://carejobs.now/hospital-nurse-pay/wyoming

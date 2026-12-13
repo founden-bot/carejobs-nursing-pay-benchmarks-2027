@@ -1,0 +1,817 @@
+occupation,soc_code,state_code,state,open_jobs,jobs_stating_hourly_pay,posted_p25_usd_per_hour,posted_median_usd_per_hour,posted_p75_usd_per_hour,bls_median_usd_per_hour_may2025,posted_median_vs_bls_pct,measured_on,carejobs_page
+CT technologist,29-2034,AL,Alabama,80,0,,,,29.18,,2026-12-12,https://carejobs.now/occupations/ct-technologist/alabama
+CT technologist,29-2034,AK,Alaska,19,0,,,,47.56,,2026-12-12,https://carejobs.now/occupations/ct-technologist/alaska
+CT technologist,29-2034,AZ,Arizona,87,12,46.32,47.71,49.13,42.89,11.2,2026-12-12,https://carejobs.now/occupations/ct-technologist/arizona
+CT technologist,29-2034,AR,Arkansas,35,0,,,,30.6,,2026-12-12,https://carejobs.now/occupations/ct-technologist/arkansas
+CT technologist,29-2034,CA,California,264,139,53.06,59.08,67.5,58.3,1.3,2026-12-12,https://carejobs.now/occupations/ct-technologist/california
+CT technologist,29-2034,CO,Colorado,79,39,44.38,46.98,49.79,42.19,11.4,2026-12-12,https://carejobs.now/occupations/ct-technologist/colorado
+CT technologist,29-2034,CT,Connecticut,86,46,26.78,47.49,48.24,44.22,7.4,2026-12-12,https://carejobs.now/occupations/ct-technologist/connecticut
+CT technologist,29-2034,DE,Delaware,14,0,,,,40.49,,2026-12-12,https://carejobs.now/occupations/ct-technologist/delaware
+CT technologist,29-2034,DC,District of Columbia,11,7,47.98,50.19,56.88,49.41,1.6,2026-12-12,https://carejobs.now/occupations/ct-technologist/district-of-columbia
+CT technologist,29-2034,FL,Florida,396,87,40.99,41.43,43.68,36.9,12.3,2026-12-12,https://carejobs.now/occupations/ct-technologist/florida
+CT technologist,29-2034,GA,Georgia,223,22,38.55,39.59,40.5,35.84,10.5,2026-12-12,https://carejobs.now/occupations/ct-technologist/georgia
+CT technologist,29-2034,HI,Hawaii,21,0,,,,48.89,,2026-12-12,https://carejobs.now/occupations/ct-technologist/hawaii
+CT technologist,29-2034,ID,Idaho,11,0,,,,38.5,,2026-12-12,https://carejobs.now/occupations/ct-technologist/idaho
+CT technologist,29-2034,IL,Illinois,138,86,40.08,42.62,46.0,38.43,10.9,2026-12-12,https://carejobs.now/occupations/ct-technologist/illinois
+CT technologist,29-2034,IN,Indiana,85,8,39.67,41.68,42.75,37.33,11.7,2026-12-12,https://carejobs.now/occupations/ct-technologist/indiana
+CT technologist,29-2034,IA,Iowa,45,0,,,,31.7,,2026-12-12,https://carejobs.now/occupations/ct-technologist/iowa
+CT technologist,29-2034,KS,Kansas,59,13,41.86,41.94,45.04,36.57,14.7,2026-12-12,https://carejobs.now/occupations/ct-technologist/kansas
+CT technologist,29-2034,KY,Kentucky,68,0,,,,33.5,,2026-12-12,https://carejobs.now/occupations/ct-technologist/kentucky
+CT technologist,29-2034,LA,Louisiana,62,0,,,,30.61,,2026-12-12,https://carejobs.now/occupations/ct-technologist/louisiana
+CT technologist,29-2034,ME,Maine,32,0,,,,38.5,,2026-12-12,https://carejobs.now/occupations/ct-technologist/maine
+CT technologist,29-2034,MD,Maryland,65,33,46.47,51.0,54.01,41.29,23.5,2026-12-12,https://carejobs.now/occupations/ct-technologist/maryland
+CT technologist,29-2034,MA,Massachusetts,149,99,47.45,52.92,58.42,49.82,6.2,2026-12-12,https://carejobs.now/occupations/ct-technologist/massachusetts
+CT technologist,29-2034,MI,Michigan,95,0,,,,36.74,,2026-12-12,https://carejobs.now/occupations/ct-technologist/michigan
+CT technologist,29-2034,MN,Minnesota,54,27,44.36,46.79,49.29,40.1,16.7,2026-12-12,https://carejobs.now/occupations/ct-technologist/minnesota
+CT technologist,29-2034,MS,Mississippi,32,0,,,,28.51,,2026-12-12,https://carejobs.now/occupations/ct-technologist/mississippi
+CT technologist,29-2034,MO,Missouri,103,22,40.78,42.17,42.17,35.14,20.0,2026-12-12,https://carejobs.now/occupations/ct-technologist/missouri
+CT technologist,29-2034,MT,Montana,31,4,35.17,37.77,41.33,37.05,1.9,2026-12-12,https://carejobs.now/occupations/ct-technologist/montana
+CT technologist,29-2034,NE,Nebraska,21,0,,,,35.03,,2026-12-12,https://carejobs.now/occupations/ct-technologist/nebraska
+CT technologist,29-2034,NV,Nevada,19,6,49.31,50.3,51.35,39.86,26.2,2026-12-12,https://carejobs.now/occupations/ct-technologist/nevada
+CT technologist,29-2034,NH,New Hampshire,35,5,44.12,46.53,58.42,40.82,14.0,2026-12-12,https://carejobs.now/occupations/ct-technologist/new-hampshire
+CT technologist,29-2034,NJ,New Jersey,104,60,44.99,47.56,50.15,45.67,4.1,2026-12-12,https://carejobs.now/occupations/ct-technologist/new-jersey
+CT technologist,29-2034,NM,New Mexico,75,0,,,,38.44,,2026-12-12,https://carejobs.now/occupations/ct-technologist/new-mexico
+CT technologist,29-2034,NY,New York,200,111,42.24,49.57,64.22,47.34,4.7,2026-12-12,https://carejobs.now/occupations/ct-technologist/new-york
+CT technologist,29-2034,NC,North Carolina,189,64,41.33,41.33,42.0,35.79,15.5,2026-12-12,https://carejobs.now/occupations/ct-technologist/north-carolina
+CT technologist,29-2034,ND,North Dakota,17,7,37.87,39.25,39.7,32.59,20.4,2026-12-12,https://carejobs.now/occupations/ct-technologist/north-dakota
+CT technologist,29-2034,OH,Ohio,186,10,37.65,38.06,39.59,37.65,1.1,2026-12-12,https://carejobs.now/occupations/ct-technologist/ohio
+CT technologist,29-2034,OK,Oklahoma,56,5,42.74,47.38,60.52,35.65,32.9,2026-12-12,https://carejobs.now/occupations/ct-technologist/oklahoma
+CT technologist,29-2034,OR,Oregon,72,24,51.38,56.81,59.32,49.18,15.5,2026-12-12,https://carejobs.now/occupations/ct-technologist/oregon
+CT technologist,29-2034,PA,Pennsylvania,184,28,39.49,43.85,45.71,36.56,19.9,2026-12-12,https://carejobs.now/occupations/ct-technologist/pennsylvania
+CT technologist,29-2034,RI,Rhode Island,20,0,,,,41.02,,2026-12-12,https://carejobs.now/occupations/ct-technologist/rhode-island
+CT technologist,29-2034,SC,South Carolina,111,0,,,,33.46,,2026-12-12,https://carejobs.now/occupations/ct-technologist/south-carolina
+CT technologist,29-2034,SD,South Dakota,11,0,,,,31.36,,2026-12-12,https://carejobs.now/occupations/ct-technologist/south-dakota
+CT technologist,29-2034,TN,Tennessee,82,0,,,,31.07,,2026-12-12,https://carejobs.now/occupations/ct-technologist/tennessee
+CT technologist,29-2034,TX,Texas,292,16,40.14,42.29,43.26,37.8,11.9,2026-12-12,https://carejobs.now/occupations/ct-technologist/texas
+CT technologist,29-2034,UT,Utah,24,0,,,,38.94,,2026-12-12,https://carejobs.now/occupations/ct-technologist/utah
+CT technologist,29-2034,VT,Vermont,22,13,40.0,46.42,48.06,45.45,2.1,2026-12-12,https://carejobs.now/occupations/ct-technologist/vermont
+CT technologist,29-2034,VA,Virginia,134,95,42.24,43.63,48.48,38.78,12.5,2026-12-12,https://carejobs.now/occupations/ct-technologist/virginia
+CT technologist,29-2034,WA,Washington,119,73,51.62,57.37,64.61,49.08,16.9,2026-12-12,https://carejobs.now/occupations/ct-technologist/washington
+CT technologist,29-2034,WV,West Virginia,31,0,,,,35.65,,2026-12-12,https://carejobs.now/occupations/ct-technologist/west-virginia
+CT technologist,29-2034,WI,Wisconsin,97,34,41.33,42.88,43.15,38.05,12.7,2026-12-12,https://carejobs.now/occupations/ct-technologist/wisconsin
+CT technologist,29-2034,WY,Wyoming,14,0,,,,37.43,,2026-12-12,https://carejobs.now/occupations/ct-technologist/wyoming
+Dietitian,29-1031,AL,Alabama,25,0,,,,31.82,,2026-12-12,https://carejobs.now/occupations/dietitian/alabama
+Dietitian,29-1031,AK,Alaska,9,0,,,,42.3,,2026-12-12,https://carejobs.now/occupations/dietitian/alaska
+Dietitian,29-1031,AZ,Arizona,45,0,,,,30.97,,2026-12-12,https://carejobs.now/occupations/dietitian/arizona
+Dietitian,29-1031,AR,Arkansas,24,5,27.45,32.5,42.3,31.51,3.1,2026-12-12,https://carejobs.now/occupations/dietitian/arkansas
+Dietitian,29-1031,CA,California,187,125,42.52,47.11,52.5,47.52,-0.9,2026-12-12,https://carejobs.now/occupations/dietitian/california
+Dietitian,29-1031,CO,Colorado,31,13,37.11,40.94,42.91,36.3,12.8,2026-12-12,https://carejobs.now/occupations/dietitian/colorado
+Dietitian,29-1031,CT,Connecticut,47,19,37.96,39.0,42.63,38.75,0.6,2026-12-12,https://carejobs.now/occupations/dietitian/connecticut
+Dietitian,29-1031,DE,Delaware,18,5,37.26,40.82,60.0,37.53,8.8,2026-12-12,https://carejobs.now/occupations/dietitian/delaware
+Dietitian,29-1031,DC,District of Columbia,18,5,36.06,51.98,60.0,39.5,31.6,2026-12-12,https://carejobs.now/occupations/dietitian/district-of-columbia
+Dietitian,29-1031,FL,Florida,170,32,37.26,37.66,41.43,36.56,3.0,2026-12-12,https://carejobs.now/occupations/dietitian/florida
+Dietitian,29-1031,GA,Georgia,76,10,35.7,36.76,43.79,35.19,4.5,2026-12-12,https://carejobs.now/occupations/dietitian/georgia
+Dietitian,29-1031,HI,Hawaii,9,0,,,,39.38,,2026-12-12,https://carejobs.now/occupations/dietitian/hawaii
+Dietitian,29-1031,ID,Idaho,5,0,,,,34.43,,2026-12-12,https://carejobs.now/occupations/dietitian/idaho
+Dietitian,29-1031,IL,Illinois,69,32,32.68,35.36,38.38,35.35,0.0,2026-12-12,https://carejobs.now/occupations/dietitian/illinois
+Dietitian,29-1031,IN,Indiana,56,6,35.61,43.0,57.5,31.95,34.6,2026-12-12,https://carejobs.now/occupations/dietitian/indiana
+Dietitian,29-1031,IA,Iowa,24,0,,,,34.95,,2026-12-12,https://carejobs.now/occupations/dietitian/iowa
+Dietitian,29-1031,KS,Kansas,21,0,,,,32.13,,2026-12-12,https://carejobs.now/occupations/dietitian/kansas
+Dietitian,29-1031,KY,Kentucky,39,0,,,,33.43,,2026-12-12,https://carejobs.now/occupations/dietitian/kentucky
+Dietitian,29-1031,LA,Louisiana,25,0,,,,33.87,,2026-12-12,https://carejobs.now/occupations/dietitian/louisiana
+Dietitian,29-1031,ME,Maine,4,0,,,,,,2026-12-12,https://carejobs.now/occupations/dietitian
+Dietitian,29-1031,MD,Maryland,39,11,37.25,38.5,45.0,37.41,2.9,2026-12-12,https://carejobs.now/occupations/dietitian/maryland
+Dietitian,29-1031,MA,Massachusetts,90,42,35.0,38.53,41.85,36.86,4.5,2026-12-12,https://carejobs.now/occupations/dietitian/massachusetts
+Dietitian,29-1031,MI,Michigan,60,4,37.65,49.0,60.0,32.14,52.5,2026-12-12,https://carejobs.now/occupations/dietitian/michigan
+Dietitian,29-1031,MN,Minnesota,23,15,36.05,36.85,39.13,37.28,-1.2,2026-12-12,https://carejobs.now/occupations/dietitian/minnesota
+Dietitian,29-1031,MS,Mississippi,15,0,,,,30.63,,2026-12-12,https://carejobs.now/occupations/dietitian/mississippi
+Dietitian,29-1031,MO,Missouri,55,3,32.73,36.2,37.06,31.47,15.0,2026-12-12,https://carejobs.now/occupations/dietitian/missouri
+Dietitian,29-1031,MT,Montana,18,7,33.36,37.04,39.28,34.42,7.6,2026-12-12,https://carejobs.now/occupations/dietitian/montana
+Dietitian,29-1031,NE,Nebraska,17,0,,,,33.73,,2026-12-12,https://carejobs.now/occupations/dietitian/nebraska
+Dietitian,29-1031,NV,Nevada,22,7,39.37,42.91,52.61,33.19,29.3,2026-12-12,https://carejobs.now/occupations/dietitian/nevada
+Dietitian,29-1031,NH,New Hampshire,15,4,30.87,34.02,35.78,34.54,-1.5,2026-12-12,https://carejobs.now/occupations/dietitian/new-hampshire
+Dietitian,29-1031,NJ,New Jersey,93,34,38.7,43.88,48.04,40.6,8.1,2026-12-12,https://carejobs.now/occupations/dietitian/new-jersey
+Dietitian,29-1031,NM,New Mexico,15,0,,,,35.93,,2026-12-12,https://carejobs.now/occupations/dietitian/new-mexico
+Dietitian,29-1031,NY,New York,162,58,35.91,40.0,46.38,39.66,0.9,2026-12-12,https://carejobs.now/occupations/dietitian/new-york
+Dietitian,29-1031,NC,North Carolina,59,14,35.7,35.7,37.71,32.48,9.9,2026-12-12,https://carejobs.now/occupations/dietitian/north-carolina
+Dietitian,29-1031,ND,North Dakota,14,12,34.5,35.25,36.04,33.67,4.7,2026-12-12,https://carejobs.now/occupations/dietitian/north-dakota
+Dietitian,29-1031,OH,Ohio,95,6,32.13,35.75,54.0,33.43,6.9,2026-12-12,https://carejobs.now/occupations/dietitian/ohio
+Dietitian,29-1031,OK,Oklahoma,25,0,,,,33.44,,2026-12-12,https://carejobs.now/occupations/dietitian/oklahoma
+Dietitian,29-1031,OR,Oregon,27,8,40.66,41.84,48.59,40.47,3.4,2026-12-12,https://carejobs.now/occupations/dietitian/oregon
+Dietitian,29-1031,PA,Pennsylvania,106,22,34.91,39.03,41.02,32.41,20.4,2026-12-12,https://carejobs.now/occupations/dietitian/pennsylvania
+Dietitian,29-1031,RI,Rhode Island,13,0,,,,34.28,,2026-12-12,https://carejobs.now/occupations/dietitian/rhode-island
+Dietitian,29-1031,SC,South Carolina,27,0,,,,33.64,,2026-12-12,https://carejobs.now/occupations/dietitian/south-carolina
+Dietitian,29-1031,SD,South Dakota,26,20,33.75,35.0,35.0,31.2,12.2,2026-12-12,https://carejobs.now/occupations/dietitian/south-dakota
+Dietitian,29-1031,TN,Tennessee,49,4,38.25,50.0,60.0,32.51,53.8,2026-12-12,https://carejobs.now/occupations/dietitian/tennessee
+Dietitian,29-1031,TX,Texas,149,11,36.0,37.53,42.6,35.79,4.9,2026-12-12,https://carejobs.now/occupations/dietitian/texas
+Dietitian,29-1031,UT,Utah,16,0,,,,31.4,,2026-12-12,https://carejobs.now/occupations/dietitian/utah
+Dietitian,29-1031,VT,Vermont,4,0,,,,,,2026-12-12,https://carejobs.now/occupations/dietitian
+Dietitian,29-1031,VA,Virginia,57,16,36.34,36.56,38.88,37.2,-1.7,2026-12-12,https://carejobs.now/occupations/dietitian/virginia
+Dietitian,29-1031,WA,Washington,51,29,38.21,42.65,52.14,40.49,5.3,2026-12-12,https://carejobs.now/occupations/dietitian/washington
+Dietitian,29-1031,WV,West Virginia,22,0,,,,43.0,,2026-12-12,https://carejobs.now/occupations/dietitian/west-virginia
+Dietitian,29-1031,WI,Wisconsin,54,10,31.19,34.25,35.46,36.03,-4.9,2026-12-12,https://carejobs.now/occupations/dietitian/wisconsin
+Dietitian,29-1031,WY,Wyoming,3,0,,,,,,2026-12-12,https://carejobs.now/occupations/dietitian
+MRI technologist,29-2035,AL,Alabama,41,0,,,,37.93,,2026-12-12,https://carejobs.now/occupations/mri-technologist/alabama
+MRI technologist,29-2035,AK,Alaska,7,0,,,,57.99,,2026-12-12,https://carejobs.now/occupations/mri-technologist/alaska
+MRI technologist,29-2035,AZ,Arizona,25,5,45.0,48.88,49.85,48.37,1.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/arizona
+MRI technologist,29-2035,AR,Arkansas,14,0,,,,37.88,,2026-12-12,https://carejobs.now/occupations/mri-technologist/arkansas
+MRI technologist,29-2035,CA,California,103,83,57.15,67.9,74.6,59.62,13.9,2026-12-12,https://carejobs.now/occupations/mri-technologist/california
+MRI technologist,29-2035,CO,Colorado,31,18,47.18,49.67,52.77,50.66,-2.0,2026-12-12,https://carejobs.now/occupations/mri-technologist/colorado
+MRI technologist,29-2035,CT,Connecticut,33,16,47.24,47.82,50.13,51.12,-6.5,2026-12-12,https://carejobs.now/occupations/mri-technologist/connecticut
+MRI technologist,29-2035,DE,Delaware,10,0,,,,49.77,,2026-12-12,https://carejobs.now/occupations/mri-technologist/delaware
+MRI technologist,29-2035,DC,District of Columbia,4,0,,,,,,2026-12-12,https://carejobs.now/occupations/mri-technologist
+MRI technologist,29-2035,FL,Florida,209,45,42.08,45.0,46.36,40.55,11.0,2026-12-12,https://carejobs.now/occupations/mri-technologist/florida
+MRI technologist,29-2035,GA,Georgia,128,13,38.52,38.52,43.55,44.26,-13.0,2026-12-12,https://carejobs.now/occupations/mri-technologist/georgia
+MRI technologist,29-2035,HI,Hawaii,5,0,,,,57.39,,2026-12-12,https://carejobs.now/occupations/mri-technologist/hawaii
+MRI technologist,29-2035,ID,Idaho,5,0,,,,48.88,,2026-12-12,https://carejobs.now/occupations/mri-technologist/idaho
+MRI technologist,29-2035,IL,Illinois,87,53,42.0,44.0,46.44,45.86,-4.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/illinois
+MRI technologist,29-2035,IN,Indiana,42,0,,,,41.77,,2026-12-12,https://carejobs.now/occupations/mri-technologist/indiana
+MRI technologist,29-2035,IA,Iowa,20,0,,,,39.14,,2026-12-12,https://carejobs.now/occupations/mri-technologist/iowa
+MRI technologist,29-2035,KS,Kansas,31,0,,,,39.75,,2026-12-12,https://carejobs.now/occupations/mri-technologist/kansas
+MRI technologist,29-2035,KY,Kentucky,45,0,,,,39.52,,2026-12-12,https://carejobs.now/occupations/mri-technologist/kentucky
+MRI technologist,29-2035,LA,Louisiana,24,0,,,,37.26,,2026-12-12,https://carejobs.now/occupations/mri-technologist/louisiana
+MRI technologist,29-2035,ME,Maine,17,5,42.0,42.0,42.0,45.26,-7.2,2026-12-12,https://carejobs.now/occupations/mri-technologist/maine
+MRI technologist,29-2035,MD,Maryland,26,14,42.31,47.51,52.69,50.59,-6.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/maryland
+MRI technologist,29-2035,MA,Massachusetts,88,47,52.77,56.9,59.67,53.17,7.0,2026-12-12,https://carejobs.now/occupations/mri-technologist/massachusetts
+MRI technologist,29-2035,MI,Michigan,50,0,,,,40.68,,2026-12-12,https://carejobs.now/occupations/mri-technologist/michigan
+MRI technologist,29-2035,MN,Minnesota,40,23,47.33,49.67,50.65,48.51,2.4,2026-12-12,https://carejobs.now/occupations/mri-technologist/minnesota
+MRI technologist,29-2035,MS,Mississippi,15,0,,,,34.48,,2026-12-12,https://carejobs.now/occupations/mri-technologist/mississippi
+MRI technologist,29-2035,MO,Missouri,85,26,42.17,42.17,45.42,39.96,5.5,2026-12-12,https://carejobs.now/occupations/mri-technologist/missouri
+MRI technologist,29-2035,MT,Montana,10,0,,,,41.8,,2026-12-12,https://carejobs.now/occupations/mri-technologist/montana
+MRI technologist,29-2035,NE,Nebraska,14,0,,,,39.77,,2026-12-12,https://carejobs.now/occupations/mri-technologist/nebraska
+MRI technologist,29-2035,NV,Nevada,6,0,,,,47.24,,2026-12-12,https://carejobs.now/occupations/mri-technologist/nevada
+MRI technologist,29-2035,NH,New Hampshire,34,5,48.62,48.62,48.62,50.68,-4.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/new-hampshire
+MRI technologist,29-2035,NJ,New Jersey,50,35,46.35,50.75,54.6,49.96,1.6,2026-12-12,https://carejobs.now/occupations/mri-technologist/new-jersey
+MRI technologist,29-2035,NM,New Mexico,21,0,,,,42.24,,2026-12-12,https://carejobs.now/occupations/mri-technologist/new-mexico
+MRI technologist,29-2035,NY,New York,146,87,44.93,56.0,64.94,54.46,2.8,2026-12-12,https://carejobs.now/occupations/mri-technologist/new-york
+MRI technologist,29-2035,NC,North Carolina,107,42,42.0,44.38,44.38,40.93,8.4,2026-12-12,https://carejobs.now/occupations/mri-technologist/north-carolina
+MRI technologist,29-2035,ND,North Dakota,6,5,40.0,40.5,40.5,38.76,4.5,2026-12-12,https://carejobs.now/occupations/mri-technologist/north-dakota
+MRI technologist,29-2035,OH,Ohio,98,0,,,,42.15,,2026-12-12,https://carejobs.now/occupations/mri-technologist/ohio
+MRI technologist,29-2035,OK,Oklahoma,22,0,,,,42.06,,2026-12-12,https://carejobs.now/occupations/mri-technologist/oklahoma
+MRI technologist,29-2035,OR,Oregon,22,9,48.1,55.14,59.38,58.62,-5.9,2026-12-12,https://carejobs.now/occupations/mri-technologist/oregon
+MRI technologist,29-2035,PA,Pennsylvania,122,17,42.03,45.69,48.09,43.81,4.3,2026-12-12,https://carejobs.now/occupations/mri-technologist/pennsylvania
+MRI technologist,29-2035,RI,Rhode Island,17,0,,,,50.51,,2026-12-12,https://carejobs.now/occupations/mri-technologist/rhode-island
+MRI technologist,29-2035,SC,South Carolina,74,0,,,,40.17,,2026-12-12,https://carejobs.now/occupations/mri-technologist/south-carolina
+MRI technologist,29-2035,SD,South Dakota,9,6,40.09,40.56,41.5,37.03,9.5,2026-12-12,https://carejobs.now/occupations/mri-technologist/south-dakota
+MRI technologist,29-2035,TN,Tennessee,41,3,44.62,45.0,51.81,37.79,19.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/tennessee
+MRI technologist,29-2035,TX,Texas,148,12,42.69,45.88,47.88,46.53,-1.4,2026-12-12,https://carejobs.now/occupations/mri-technologist/texas
+MRI technologist,29-2035,UT,Utah,18,0,,,,43.82,,2026-12-12,https://carejobs.now/occupations/mri-technologist/utah
+MRI technologist,29-2035,VT,Vermont,16,9,44.38,48.99,50.76,49.55,-1.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/vermont
+MRI technologist,29-2035,VA,Virginia,71,46,44.13,45.67,49.3,47.42,-3.7,2026-12-12,https://carejobs.now/occupations/mri-technologist/virginia
+MRI technologist,29-2035,WA,Washington,53,27,53.64,61.42,65.32,59.01,4.1,2026-12-12,https://carejobs.now/occupations/mri-technologist/washington
+MRI technologist,29-2035,WV,West Virginia,21,0,,,,38.7,,2026-12-12,https://carejobs.now/occupations/mri-technologist/west-virginia
+MRI technologist,29-2035,WI,Wisconsin,51,21,43.07,45.38,46.4,45.54,-0.4,2026-12-12,https://carejobs.now/occupations/mri-technologist/wisconsin
+MRI technologist,29-2035,WY,Wyoming,3,0,,,,,,2026-12-12,https://carejobs.now/occupations/mri-technologist
+Medical laboratory scientist,29-2010,AL,Alabama,62,0,,,,23.77,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/alabama
+Medical laboratory scientist,29-2010,AK,Alaska,15,6,47.35,51.22,52.1,29.31,74.8,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/alaska
+Medical laboratory scientist,29-2010,AZ,Arizona,42,11,31.08,32.18,37.65,30.06,7.1,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/arizona
+Medical laboratory scientist,29-2010,AR,Arkansas,25,0,,,,23.88,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/arkansas
+Medical laboratory scientist,29-2010,CA,California,215,174,54.73,61.87,71.4,36.54,69.3,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/california
+Medical laboratory scientist,29-2010,CO,Colorado,23,19,33.0,40.04,45.27,33.68,18.9,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/colorado
+Medical laboratory scientist,29-2010,CT,Connecticut,38,22,34.98,35.21,41.45,31.4,12.1,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/connecticut
+Medical laboratory scientist,29-2010,DE,Delaware,13,0,,,,33.0,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/delaware
+Medical laboratory scientist,29-2010,DC,District of Columbia,6,5,39.39,40.36,42.83,36.81,9.6,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/district-of-columbia
+Medical laboratory scientist,29-2010,FL,Florida,295,66,35.73,39.67,41.43,29.09,36.4,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/florida
+Medical laboratory scientist,29-2010,GA,Georgia,118,19,35.66,35.66,40.44,29.89,19.3,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/georgia
+Medical laboratory scientist,29-2010,HI,Hawaii,14,0,,,,31.74,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/hawaii
+Medical laboratory scientist,29-2010,ID,Idaho,14,0,,,,22.81,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/idaho
+Medical laboratory scientist,29-2010,IL,Illinois,99,63,35.08,37.65,38.92,34.59,8.8,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/illinois
+Medical laboratory scientist,29-2010,IN,Indiana,71,8,28.99,33.16,35.51,27.44,20.8,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/indiana
+Medical laboratory scientist,29-2010,IA,Iowa,26,0,,,,26.09,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/iowa
+Medical laboratory scientist,29-2010,KS,Kansas,33,5,29.32,32.0,39.55,29.83,7.3,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/kansas
+Medical laboratory scientist,29-2010,KY,Kentucky,63,3,30.74,39.28,42.49,29.27,34.2,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/kentucky
+Medical laboratory scientist,29-2010,LA,Louisiana,83,0,,,,26.19,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/louisiana
+Medical laboratory scientist,29-2010,ME,Maine,15,0,,,,33.02,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/maine
+Medical laboratory scientist,29-2010,MD,Maryland,48,30,39.82,42.01,50.19,30.62,37.2,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/maryland
+Medical laboratory scientist,29-2010,MA,Massachusetts,121,99,34.45,39.0,45.18,38.04,2.5,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts
+Medical laboratory scientist,29-2010,MI,Michigan,76,0,,,,29.45,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/michigan
+Medical laboratory scientist,29-2010,MN,Minnesota,37,33,35.0,40.22,41.46,35.79,12.4,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/minnesota
+Medical laboratory scientist,29-2010,MS,Mississippi,35,0,,,,24.35,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/mississippi
+Medical laboratory scientist,29-2010,MO,Missouri,66,15,34.03,37.67,37.67,28.99,29.9,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/missouri
+Medical laboratory scientist,29-2010,MT,Montana,12,3,40.27,45.27,49.93,31.34,44.4,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/montana
+Medical laboratory scientist,29-2010,NE,Nebraska,15,0,,,,29.11,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/nebraska
+Medical laboratory scientist,29-2010,NV,Nevada,23,8,40.88,45.46,46.58,27.56,64.9,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/nevada
+Medical laboratory scientist,29-2010,NH,New Hampshire,21,5,38.0,45.18,45.18,38.95,16.0,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/new-hampshire
+Medical laboratory scientist,29-2010,NJ,New Jersey,78,52,41.21,41.36,44.43,32.91,25.7,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/new-jersey
+Medical laboratory scientist,29-2010,NM,New Mexico,31,0,,,,22.77,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/new-mexico
+Medical laboratory scientist,29-2010,NY,New York,138,85,38.22,46.0,61.39,46.77,-1.6,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/new-york
+Medical laboratory scientist,29-2010,NC,North Carolina,96,14,35.7,36.5,41.2,29.16,25.2,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/north-carolina
+Medical laboratory scientist,29-2010,ND,North Dakota,11,10,33.0,33.0,33.0,30.14,9.5,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/north-dakota
+Medical laboratory scientist,29-2010,OH,Ohio,124,5,30.43,30.43,33.0,30.67,-0.8,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/ohio
+Medical laboratory scientist,29-2010,OK,Oklahoma,46,0,,,,25.63,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma
+Medical laboratory scientist,29-2010,OR,Oregon,22,7,44.83,45.7,47.48,39.91,14.5,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/oregon
+Medical laboratory scientist,29-2010,PA,Pennsylvania,136,35,31.68,34.81,35.85,24.85,40.1,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania
+Medical laboratory scientist,29-2010,RI,Rhode Island,16,0,,,,36.44,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/rhode-island
+Medical laboratory scientist,29-2010,SC,South Carolina,70,0,,,,26.58,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/south-carolina
+Medical laboratory scientist,29-2010,SD,South Dakota,14,11,31.62,33.25,34.5,29.28,13.6,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/south-dakota
+Medical laboratory scientist,29-2010,TN,Tennessee,79,0,,,,29.84,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/tennessee
+Medical laboratory scientist,29-2010,TX,Texas,205,25,29.5,31.25,37.77,28.51,9.6,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/texas
+Medical laboratory scientist,29-2010,UT,Utah,6,0,,,,23.6,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/utah
+Medical laboratory scientist,29-2010,VT,Vermont,11,10,31.48,37.14,39.14,37.83,-1.8,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/vermont
+Medical laboratory scientist,29-2010,VA,Virginia,53,39,39.52,40.09,45.63,29.35,36.6,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/virginia
+Medical laboratory scientist,29-2010,WA,Washington,38,27,42.77,48.66,51.58,34.98,39.1,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/washington
+Medical laboratory scientist,29-2010,WV,West Virginia,23,0,,,,29.72,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/west-virginia
+Medical laboratory scientist,29-2010,WI,Wisconsin,81,33,34.36,35.67,36.94,29.17,22.3,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/wisconsin
+Medical laboratory scientist,29-2010,WY,Wyoming,7,0,,,,31.5,,2026-12-12,https://carejobs.now/occupations/medical-laboratory-scientist/wyoming
+Occupational therapist,29-1122,AL,Alabama,83,8,42.07,45.84,56.25,45.21,1.4,2026-12-12,https://carejobs.now/occupations/occupational-therapist/alabama
+Occupational therapist,29-1122,AK,Alaska,36,6,59.74,59.74,59.74,49.85,19.8,2026-12-12,https://carejobs.now/occupations/occupational-therapist/alaska
+Occupational therapist,29-1122,AZ,Arizona,183,23,48.21,50.0,52.88,49.84,0.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/arizona
+Occupational therapist,29-1122,AR,Arkansas,69,9,51.76,53.5,56.5,51.14,4.6,2026-12-12,https://carejobs.now/occupations/occupational-therapist/arkansas
+Occupational therapist,29-1122,CA,California,730,297,57.5,62.8,70.0,59.86,4.9,2026-12-12,https://carejobs.now/occupations/occupational-therapist/california
+Occupational therapist,29-1122,CO,Colorado,157,59,45.74,50.5,54.78,51.31,-1.6,2026-12-12,https://carejobs.now/occupations/occupational-therapist/colorado
+Occupational therapist,29-1122,CT,Connecticut,74,21,45.0,51.53,55.83,49.25,4.6,2026-12-12,https://carejobs.now/occupations/occupational-therapist/connecticut
+Occupational therapist,29-1122,DE,Delaware,39,8,46.93,49.5,57.88,49.1,0.8,2026-12-12,https://carejobs.now/occupations/occupational-therapist/delaware
+Occupational therapist,29-1122,DC,District of Columbia,18,6,53.63,60.0,60.0,52.49,14.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/district-of-columbia
+Occupational therapist,29-1122,FL,Florida,551,111,45.57,48.99,55.0,47.77,2.6,2026-12-12,https://carejobs.now/occupations/occupational-therapist/florida
+Occupational therapist,29-1122,GA,Georgia,202,30,47.0,47.83,56.88,50.01,-4.4,2026-12-12,https://carejobs.now/occupations/occupational-therapist/georgia
+Occupational therapist,29-1122,HI,Hawaii,49,9,50.05,51.78,61.06,49.46,4.7,2026-12-12,https://carejobs.now/occupations/occupational-therapist/hawaii
+Occupational therapist,29-1122,ID,Idaho,30,3,51.06,55.31,65.16,47.0,17.7,2026-12-12,https://carejobs.now/occupations/occupational-therapist/idaho
+Occupational therapist,29-1122,IL,Illinois,318,112,46.11,47.75,51.0,47.93,-0.4,2026-12-12,https://carejobs.now/occupations/occupational-therapist/illinois
+Occupational therapist,29-1122,IN,Indiana,223,32,45.0,50.38,52.63,46.65,8.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/indiana
+Occupational therapist,29-1122,IA,Iowa,86,5,42.25,43.94,45.0,43.22,1.7,2026-12-12,https://carejobs.now/occupations/occupational-therapist/iowa
+Occupational therapist,29-1122,KS,Kansas,131,13,46.14,48.28,54.3,47.68,1.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/kansas
+Occupational therapist,29-1122,KY,Kentucky,116,6,56.38,57.5,58.63,46.95,22.5,2026-12-12,https://carejobs.now/occupations/occupational-therapist/kentucky
+Occupational therapist,29-1122,LA,Louisiana,102,0,,,,47.35,,2026-12-12,https://carejobs.now/occupations/occupational-therapist/louisiana
+Occupational therapist,29-1122,ME,Maine,33,13,41.5,42.5,50.0,40.53,4.9,2026-12-12,https://carejobs.now/occupations/occupational-therapist/maine
+Occupational therapist,29-1122,MD,Maryland,168,55,48.0,55.0,60.0,51.43,6.9,2026-12-12,https://carejobs.now/occupations/occupational-therapist/maryland
+Occupational therapist,29-1122,MA,Massachusetts,177,66,44.63,49.0,52.25,48.53,1.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/massachusetts
+Occupational therapist,29-1122,MI,Michigan,181,17,43.5,50.0,60.0,43.23,15.7,2026-12-12,https://carejobs.now/occupations/occupational-therapist/michigan
+Occupational therapist,29-1122,MN,Minnesota,162,79,41.63,44.75,49.6,44.74,0.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/minnesota
+Occupational therapist,29-1122,MS,Mississippi,41,0,,,,45.64,,2026-12-12,https://carejobs.now/occupations/occupational-therapist/mississippi
+Occupational therapist,29-1122,MO,Missouri,180,18,46.25,50.5,54.63,46.77,8.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/missouri
+Occupational therapist,29-1122,MT,Montana,70,7,42.47,49.64,61.25,42.79,16.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/montana
+Occupational therapist,29-1122,NE,Nebraska,52,8,42.25,42.25,42.69,45.07,-6.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/nebraska
+Occupational therapist,29-1122,NV,Nevada,48,17,46.96,51.5,58.0,53.13,-3.1,2026-12-12,https://carejobs.now/occupations/occupational-therapist/nevada
+Occupational therapist,29-1122,NH,New Hampshire,53,14,44.12,47.0,51.13,40.34,16.5,2026-12-12,https://carejobs.now/occupations/occupational-therapist/new-hampshire
+Occupational therapist,29-1122,NJ,New Jersey,201,90,55.0,75.71,78.0,49.72,52.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/new-jersey
+Occupational therapist,29-1122,NM,New Mexico,52,0,,,,47.68,,2026-12-12,https://carejobs.now/occupations/occupational-therapist/new-mexico
+Occupational therapist,29-1122,NY,New York,413,234,47.61,52.5,60.44,46.34,13.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/new-york
+Occupational therapist,29-1122,NC,North Carolina,203,60,46.5,48.21,52.5,44.68,7.9,2026-12-12,https://carejobs.now/occupations/occupational-therapist/north-carolina
+Occupational therapist,29-1122,ND,North Dakota,34,15,38.75,38.75,41.87,40.0,-3.1,2026-12-12,https://carejobs.now/occupations/occupational-therapist/north-dakota
+Occupational therapist,29-1122,OH,Ohio,295,46,46.75,47.5,52.5,47.78,-0.6,2026-12-12,https://carejobs.now/occupations/occupational-therapist/ohio
+Occupational therapist,29-1122,OK,Oklahoma,119,9,55.0,57.0,65.0,50.14,13.7,2026-12-12,https://carejobs.now/occupations/occupational-therapist/oklahoma
+Occupational therapist,29-1122,OR,Oregon,131,38,50.75,54.47,59.36,54.0,0.9,2026-12-12,https://carejobs.now/occupations/occupational-therapist/oregon
+Occupational therapist,29-1122,PA,Pennsylvania,260,45,41.59,48.26,53.87,47.33,2.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/pennsylvania
+Occupational therapist,29-1122,RI,Rhode Island,28,0,,,,48.1,,2026-12-12,https://carejobs.now/occupations/occupational-therapist/rhode-island
+Occupational therapist,29-1122,SC,South Carolina,120,10,47.0,52.5,54.63,48.62,8.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/south-carolina
+Occupational therapist,29-1122,SD,South Dakota,42,23,40.25,42.25,42.63,40.89,3.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/south-dakota
+Occupational therapist,29-1122,TN,Tennessee,119,10,42.75,45.0,45.0,46.97,-4.2,2026-12-12,https://carejobs.now/occupations/occupational-therapist/tennessee
+Occupational therapist,29-1122,TX,Texas,566,67,50.0,56.5,65.0,51.03,10.7,2026-12-12,https://carejobs.now/occupations/occupational-therapist/texas
+Occupational therapist,29-1122,UT,Utah,21,0,,,,46.71,,2026-12-12,https://carejobs.now/occupations/occupational-therapist/utah
+Occupational therapist,29-1122,VT,Vermont,35,19,45.63,49.94,50.18,44.87,11.3,2026-12-12,https://carejobs.now/occupations/occupational-therapist/vermont
+Occupational therapist,29-1122,VA,Virginia,234,86,46.09,50.25,56.45,48.42,3.8,2026-12-12,https://carejobs.now/occupations/occupational-therapist/virginia
+Occupational therapist,29-1122,WA,Washington,209,90,53.5,55.88,60.24,51.77,7.9,2026-12-12,https://carejobs.now/occupations/occupational-therapist/washington
+Occupational therapist,29-1122,WV,West Virginia,41,5,48.5,50.0,62.5,46.25,8.1,2026-12-12,https://carejobs.now/occupations/occupational-therapist/west-virginia
+Occupational therapist,29-1122,WI,Wisconsin,209,49,45.0,47.51,51.13,44.42,7.0,2026-12-12,https://carejobs.now/occupations/occupational-therapist/wisconsin
+Occupational therapist,29-1122,WY,Wyoming,31,0,,,,41.43,,2026-12-12,https://carejobs.now/occupations/occupational-therapist/wyoming
+Occupational therapy assistant,31-2011,AL,Alabama,55,4,27.96,29.51,30.68,29.93,-1.4,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/alabama
+Occupational therapy assistant,31-2011,AK,Alaska,8,0,,,,25.74,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/alaska
+Occupational therapy assistant,31-2011,AZ,Arizona,65,21,32.0,33.5,36.5,35.33,-5.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/arizona
+Occupational therapy assistant,31-2011,AR,Arkansas,46,0,,,,37.95,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/arkansas
+Occupational therapy assistant,31-2011,CA,California,334,147,40.5,43.5,47.5,39.31,10.7,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/california
+Occupational therapy assistant,31-2011,CO,Colorado,102,51,32.5,36.0,38.5,36.22,-0.6,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/colorado
+Occupational therapy assistant,31-2011,CT,Connecticut,31,15,31.9,33.78,35.75,34.99,-3.5,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/connecticut
+Occupational therapy assistant,31-2011,DE,Delaware,14,6,28.33,31.29,32.79,37.81,-17.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/delaware
+Occupational therapy assistant,31-2011,DC,District of Columbia,3,0,,,,,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant
+Occupational therapy assistant,31-2011,FL,Florida,377,83,32.0,34.38,36.88,34.44,-0.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/florida
+Occupational therapy assistant,31-2011,GA,Georgia,73,13,29.74,34.5,39.5,36.5,-5.5,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/georgia
+Occupational therapy assistant,31-2011,HI,Hawaii,71,4,33.64,34.02,34.29,34.96,-2.7,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/hawaii
+Occupational therapy assistant,31-2011,ID,Idaho,14,0,,,,31.41,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/idaho
+Occupational therapy assistant,31-2011,IL,Illinois,139,40,30.0,31.75,33.96,30.83,3.0,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/illinois
+Occupational therapy assistant,31-2011,IN,Indiana,101,17,29.0,29.95,34.0,32.05,-6.6,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/indiana
+Occupational therapy assistant,31-2011,IA,Iowa,41,5,29.73,32.5,33.0,30.84,5.4,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/iowa
+Occupational therapy assistant,31-2011,KS,Kansas,76,11,31.25,32.5,36.0,31.26,4.0,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/kansas
+Occupational therapy assistant,31-2011,KY,Kentucky,86,8,34.88,35.13,38.13,31.36,12.0,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/kentucky
+Occupational therapy assistant,31-2011,LA,Louisiana,32,0,,,,31.77,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/louisiana
+Occupational therapy assistant,31-2011,ME,Maine,8,0,,,,30.9,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/maine
+Occupational therapy assistant,31-2011,MD,Maryland,65,28,27.97,34.5,41.0,39.43,-12.5,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/maryland
+Occupational therapy assistant,31-2011,MA,Massachusetts,87,39,32.11,36.0,38.75,36.08,-0.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/massachusetts
+Occupational therapy assistant,31-2011,MI,Michigan,65,6,30.22,33.5,34.25,30.41,10.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/michigan
+Occupational therapy assistant,31-2011,MN,Minnesota,58,34,29.29,31.63,34.75,31.21,1.3,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/minnesota
+Occupational therapy assistant,31-2011,MS,Mississippi,13,4,26.09,26.44,27.47,29.64,-10.8,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/mississippi
+Occupational therapy assistant,31-2011,MO,Missouri,82,19,30.5,34.5,38.25,31.77,8.6,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/missouri
+Occupational therapy assistant,31-2011,MT,Montana,30,3,35.25,37.5,37.5,35.0,7.1,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/montana
+Occupational therapy assistant,31-2011,NE,Nebraska,33,8,31.08,31.25,31.25,30.38,2.9,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/nebraska
+Occupational therapy assistant,31-2011,NV,Nevada,28,7,34.89,35.05,36.28,38.23,-8.3,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/nevada
+Occupational therapy assistant,31-2011,NH,New Hampshire,14,9,34.0,36.0,43.0,32.59,10.5,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/new-hampshire
+Occupational therapy assistant,31-2011,NJ,New Jersey,52,25,35.0,36.5,41.0,36.04,1.3,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/new-jersey
+Occupational therapy assistant,31-2011,NM,New Mexico,44,11,36.5,37.0,37.25,37.03,-0.1,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/new-mexico
+Occupational therapy assistant,31-2011,NY,New York,206,161,31.5,34.5,37.5,32.95,4.7,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/new-york
+Occupational therapy assistant,31-2011,NC,North Carolina,134,36,33.0,34.25,37.38,33.36,2.7,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/north-carolina
+Occupational therapy assistant,31-2011,ND,North Dakota,12,0,,,,29.31,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/north-dakota
+Occupational therapy assistant,31-2011,OH,Ohio,152,16,30.0,35.0,36.5,30.15,16.1,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/ohio
+Occupational therapy assistant,31-2011,OK,Oklahoma,56,5,30.39,34.5,35.0,31.98,7.9,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/oklahoma
+Occupational therapy assistant,31-2011,OR,Oregon,43,10,35.01,39.37,41.88,36.95,6.5,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/oregon
+Occupational therapy assistant,31-2011,PA,Pennsylvania,137,29,30.56,32.5,36.39,34.42,-5.6,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/pennsylvania
+Occupational therapy assistant,31-2011,RI,Rhode Island,19,3,33.89,34.0,34.0,32.07,6.0,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/rhode-island
+Occupational therapy assistant,31-2011,SC,South Carolina,57,10,32.17,32.97,34.88,35.45,-7.0,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/south-carolina
+Occupational therapy assistant,31-2011,SD,South Dakota,16,5,26.75,26.75,26.75,27.01,-1.0,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/south-dakota
+Occupational therapy assistant,31-2011,TN,Tennessee,91,11,30.47,32.5,33.57,30.01,8.3,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/tennessee
+Occupational therapy assistant,31-2011,TX,Texas,300,33,32.0,36.5,45.0,39.19,-6.9,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/texas
+Occupational therapy assistant,31-2011,UT,Utah,10,6,34.85,37.41,37.41,31.77,17.8,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/utah
+Occupational therapy assistant,31-2011,VT,Vermont,13,8,34.2,35.0,36.38,,,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/vermont
+Occupational therapy assistant,31-2011,VA,Virginia,114,68,33.5,35.0,39.5,36.04,-2.9,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/virginia
+Occupational therapy assistant,31-2011,WA,Washington,66,33,36.99,39.0,41.5,37.3,4.6,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/washington
+Occupational therapy assistant,31-2011,WV,West Virginia,26,6,34.25,37.5,40.0,29.02,29.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/west-virginia
+Occupational therapy assistant,31-2011,WI,Wisconsin,116,17,29.5,31.29,32.5,28.83,8.5,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/wisconsin
+Occupational therapy assistant,31-2011,WY,Wyoming,18,3,35.25,40.5,40.5,30.17,34.2,2026-12-12,https://carejobs.now/occupations/occupational-therapy-assistant/wyoming
+Pharmacist,29-1051,AL,Alabama,89,16,64.74,70.5,71.6,64.72,8.9,2026-12-12,https://carejobs.now/occupations/pharmacist/alabama
+Pharmacist,29-1051,AK,Alaska,20,6,64.14,71.05,74.75,80.44,-11.7,2026-12-12,https://carejobs.now/occupations/pharmacist/alaska
+Pharmacist,29-1051,AZ,Arizona,108,39,65.01,68.0,70.5,70.64,-3.7,2026-12-12,https://carejobs.now/occupations/pharmacist/arizona
+Pharmacist,29-1051,AR,Arkansas,52,10,70.5,71.6,71.9,65.41,9.5,2026-12-12,https://carejobs.now/occupations/pharmacist/arkansas
+Pharmacist,29-1051,CA,California,289,214,80.13,92.12,103.81,79.14,16.4,2026-12-12,https://carejobs.now/occupations/pharmacist/california
+Pharmacist,29-1051,CO,Colorado,66,40,68.76,71.6,76.8,75.01,-4.5,2026-12-12,https://carejobs.now/occupations/pharmacist/colorado
+Pharmacist,29-1051,CT,Connecticut,67,44,58.77,59.58,70.5,67.93,-12.3,2026-12-12,https://carejobs.now/occupations/pharmacist/connecticut
+Pharmacist,29-1051,DE,Delaware,35,17,77.26,77.26,77.26,73.5,5.1,2026-12-12,https://carejobs.now/occupations/pharmacist/delaware
+Pharmacist,29-1051,DC,District of Columbia,25,7,70.52,70.55,72.42,73.75,-4.3,2026-12-12,https://carejobs.now/occupations/pharmacist/district-of-columbia
+Pharmacist,29-1051,FL,Florida,365,91,62.4,71.6,72.92,65.37,9.5,2026-12-12,https://carejobs.now/occupations/pharmacist/florida
+Pharmacist,29-1051,GA,Georgia,160,35,64.04,67.24,71.6,65.92,2.0,2026-12-12,https://carejobs.now/occupations/pharmacist/georgia
+Pharmacist,29-1051,HI,Hawaii,14,8,69.88,72.0,91.4,78.47,-8.2,2026-12-12,https://carejobs.now/occupations/pharmacist/hawaii
+Pharmacist,29-1051,ID,Idaho,25,0,,,,69.66,,2026-12-12,https://carejobs.now/occupations/pharmacist/idaho
+Pharmacist,29-1051,IL,Illinois,184,101,67.07,70.8,71.6,66.86,5.9,2026-12-12,https://carejobs.now/occupations/pharmacist/illinois
+Pharmacist,29-1051,IN,Indiana,160,26,61.63,69.71,70.5,69.37,0.5,2026-12-12,https://carejobs.now/occupations/pharmacist/indiana
+Pharmacist,29-1051,IA,Iowa,91,28,71.43,71.6,71.6,66.76,7.2,2026-12-12,https://carejobs.now/occupations/pharmacist/iowa
+Pharmacist,29-1051,KS,Kansas,81,26,66.0,66.0,71.6,66.25,-0.4,2026-12-12,https://carejobs.now/occupations/pharmacist/kansas
+Pharmacist,29-1051,KY,Kentucky,165,13,61.5,70.5,71.6,65.64,7.4,2026-12-12,https://carejobs.now/occupations/pharmacist/kentucky
+Pharmacist,29-1051,LA,Louisiana,91,17,61.5,70.5,71.6,63.66,10.7,2026-12-12,https://carejobs.now/occupations/pharmacist/louisiana
+Pharmacist,29-1051,ME,Maine,27,14,62.44,67.46,71.9,67.75,-0.4,2026-12-12,https://carejobs.now/occupations/pharmacist/maine
+Pharmacist,29-1051,MD,Maryland,78,25,69.85,70.0,74.3,66.82,4.8,2026-12-12,https://carejobs.now/occupations/pharmacist/maryland
+Pharmacist,29-1051,MA,Massachusetts,198,85,62.75,68.03,71.6,66.43,2.4,2026-12-12,https://carejobs.now/occupations/pharmacist/massachusetts
+Pharmacist,29-1051,MI,Michigan,131,21,66.44,70.5,71.6,66.28,6.4,2026-12-12,https://carejobs.now/occupations/pharmacist/michigan
+Pharmacist,29-1051,MN,Minnesota,104,59,70.5,72.94,79.85,76.8,-5.0,2026-12-12,https://carejobs.now/occupations/pharmacist/minnesota
+Pharmacist,29-1051,MS,Mississippi,50,11,67.0,70.5,71.6,64.05,10.1,2026-12-12,https://carejobs.now/occupations/pharmacist/mississippi
+Pharmacist,29-1051,MO,Missouri,167,38,62.14,68.0,71.6,66.16,2.8,2026-12-12,https://carejobs.now/occupations/pharmacist/missouri
+Pharmacist,29-1051,MT,Montana,26,9,62.03,67.13,77.66,68.31,-1.7,2026-12-12,https://carejobs.now/occupations/pharmacist/montana
+Pharmacist,29-1051,NE,Nebraska,48,11,66.4,71.6,71.6,66.99,6.9,2026-12-12,https://carejobs.now/occupations/pharmacist/nebraska
+Pharmacist,29-1051,NV,Nevada,64,30,68.0,71.05,73.34,67.32,5.5,2026-12-12,https://carejobs.now/occupations/pharmacist/nevada
+Pharmacist,29-1051,NH,New Hampshire,28,5,66.74,68.01,70.5,68.76,-1.1,2026-12-12,https://carejobs.now/occupations/pharmacist/new-hampshire
+Pharmacist,29-1051,NJ,New Jersey,108,65,66.5,70.46,73.6,66.16,6.5,2026-12-12,https://carejobs.now/occupations/pharmacist/new-jersey
+Pharmacist,29-1051,NM,New Mexico,47,0,,,,70.67,,2026-12-12,https://carejobs.now/occupations/pharmacist/new-mexico
+Pharmacist,29-1051,NY,New York,161,74,66.49,71.6,79.12,68.31,4.8,2026-12-12,https://carejobs.now/occupations/pharmacist/new-york
+Pharmacist,29-1051,NC,North Carolina,171,58,68.63,68.63,71.6,66.76,2.8,2026-12-12,https://carejobs.now/occupations/pharmacist/north-carolina
+Pharmacist,29-1051,ND,North Dakota,23,13,66.3,70.25,70.25,68.29,2.9,2026-12-12,https://carejobs.now/occupations/pharmacist/north-dakota
+Pharmacist,29-1051,OH,Ohio,305,45,66.32,70.0,71.6,65.87,6.3,2026-12-12,https://carejobs.now/occupations/pharmacist/ohio
+Pharmacist,29-1051,OK,Oklahoma,74,0,,,,64.97,,2026-12-12,https://carejobs.now/occupations/pharmacist/oklahoma
+Pharmacist,29-1051,OR,Oregon,66,36,71.6,76.46,83.08,79.79,-4.2,2026-12-12,https://carejobs.now/occupations/pharmacist/oregon
+Pharmacist,29-1051,PA,Pennsylvania,211,48,65.93,68.96,71.7,66.42,3.8,2026-12-12,https://carejobs.now/occupations/pharmacist/pennsylvania
+Pharmacist,29-1051,RI,Rhode Island,38,9,62.03,70.5,71.6,61.63,14.4,2026-12-12,https://carejobs.now/occupations/pharmacist/rhode-island
+Pharmacist,29-1051,SC,South Carolina,90,9,62.03,70.04,71.6,65.24,7.4,2026-12-12,https://carejobs.now/occupations/pharmacist/south-carolina
+Pharmacist,29-1051,SD,South Dakota,27,0,,,,70.57,,2026-12-12,https://carejobs.now/occupations/pharmacist/south-dakota
+Pharmacist,29-1051,TN,Tennessee,146,30,65.99,70.5,71.6,64.13,9.9,2026-12-12,https://carejobs.now/occupations/pharmacist/tennessee
+Pharmacist,29-1051,TX,Texas,320,57,65.28,71.22,71.6,66.47,7.1,2026-12-12,https://carejobs.now/occupations/pharmacist/texas
+Pharmacist,29-1051,UT,Utah,34,12,67.73,71.6,77.66,69.34,3.3,2026-12-12,https://carejobs.now/occupations/pharmacist/utah
+Pharmacist,29-1051,VT,Vermont,18,12,63.51,70.8,71.6,65.52,8.1,2026-12-12,https://carejobs.now/occupations/pharmacist/vermont
+Pharmacist,29-1051,VA,Virginia,85,41,67.14,70.97,74.08,69.26,2.5,2026-12-12,https://carejobs.now/occupations/pharmacist/virginia
+Pharmacist,29-1051,WA,Washington,71,46,76.02,86.46,94.05,77.22,12.0,2026-12-12,https://carejobs.now/occupations/pharmacist/washington
+Pharmacist,29-1051,WV,West Virginia,45,6,64.14,70.5,70.82,64.15,9.9,2026-12-12,https://carejobs.now/occupations/pharmacist/west-virginia
+Pharmacist,29-1051,WI,Wisconsin,142,57,68.63,71.6,74.25,71.51,0.1,2026-12-12,https://carejobs.now/occupations/pharmacist/wisconsin
+Pharmacist,29-1051,WY,Wyoming,12,0,,,,67.09,,2026-12-12,https://carejobs.now/occupations/pharmacist/wyoming
+Pharmacy technician,29-2052,AL,Alabama,58,9,20.13,20.78,24.13,18.77,10.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/alabama
+Pharmacy technician,29-2052,AK,Alaska,28,12,24.09,28.39,30.9,25.31,12.2,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/alaska
+Pharmacy technician,29-2052,AZ,Arizona,94,35,22.5,24.0,25.75,22.9,4.8,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/arizona
+Pharmacy technician,29-2052,AR,Arkansas,34,11,22.25,22.5,23.59,18.6,21.0,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/arkansas
+Pharmacy technician,29-2052,CA,California,232,182,28.48,33.39,37.31,26.5,26.0,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/california
+Pharmacy technician,29-2052,CO,Colorado,62,40,23.83,25.2,26.59,24.02,4.9,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/colorado
+Pharmacy technician,29-2052,CT,Connecticut,45,31,24.97,25.62,25.62,22.62,13.3,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/connecticut
+Pharmacy technician,29-2052,DE,Delaware,19,13,24.13,25.3,25.3,22.32,13.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/delaware
+Pharmacy technician,29-2052,DC,District of Columbia,19,13,24.65,27.5,31.12,22.79,20.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/district-of-columbia
+Pharmacy technician,29-2052,FL,Florida,291,82,22.14,23.81,26.1,20.96,13.6,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/florida
+Pharmacy technician,29-2052,GA,Georgia,114,34,21.76,24.26,25.82,20.15,20.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/georgia
+Pharmacy technician,29-2052,HI,Hawaii,13,8,22.38,23.83,25.43,22.48,6.0,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/hawaii
+Pharmacy technician,29-2052,ID,Idaho,20,5,23.0,24.13,24.65,22.32,8.1,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/idaho
+Pharmacy technician,29-2052,IL,Illinois,154,119,22.73,25.87,28.72,22.43,15.3,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/illinois
+Pharmacy technician,29-2052,IN,Indiana,117,22,20.6,22.5,23.65,21.42,5.0,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/indiana
+Pharmacy technician,29-2052,IA,Iowa,67,12,21.13,22.02,24.03,21.57,2.1,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/iowa
+Pharmacy technician,29-2052,KS,Kansas,45,19,20.76,24.0,25.24,20.82,15.3,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/kansas
+Pharmacy technician,29-2052,KY,Kentucky,74,9,24.13,24.65,29.37,18.84,30.8,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/kentucky
+Pharmacy technician,29-2052,LA,Louisiana,52,9,22.5,22.75,24.13,21.35,6.6,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/louisiana
+Pharmacy technician,29-2052,ME,Maine,23,11,22.54,22.58,24.24,21.83,3.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/maine
+Pharmacy technician,29-2052,MD,Maryland,67,30,24.23,25.15,27.47,21.69,16.0,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/maryland
+Pharmacy technician,29-2052,MA,Massachusetts,143,111,25.0,27.17,30.17,22.34,21.6,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/massachusetts
+Pharmacy technician,29-2052,MI,Michigan,164,18,20.25,22.5,23.91,21.32,5.5,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/michigan
+Pharmacy technician,29-2052,MN,Minnesota,92,76,22.81,25.14,26.81,23.22,8.3,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/minnesota
+Pharmacy technician,29-2052,MS,Mississippi,38,5,22.5,23.0,24.13,18.77,22.5,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/mississippi
+Pharmacy technician,29-2052,MO,Missouri,116,31,21.49,22.5,25.2,19.28,16.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/missouri
+Pharmacy technician,29-2052,MT,Montana,27,11,23.25,24.26,25.58,23.75,2.1,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/montana
+Pharmacy technician,29-2052,NE,Nebraska,34,11,22.5,22.5,24.58,22.41,0.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/nebraska
+Pharmacy technician,29-2052,NV,Nevada,28,16,23.55,24.61,26.55,23.07,6.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/nevada
+Pharmacy technician,29-2052,NH,New Hampshire,32,10,22.53,23.08,24.21,22.77,1.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/new-hampshire
+Pharmacy technician,29-2052,NJ,New Jersey,102,73,23.0,23.73,25.87,19.04,24.6,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/new-jersey
+Pharmacy technician,29-2052,NM,New Mexico,22,4,23.72,24.19,24.35,22.42,7.9,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/new-mexico
+Pharmacy technician,29-2052,NY,New York,108,71,22.67,24.79,28.25,21.12,17.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/new-york
+Pharmacy technician,29-2052,NC,North Carolina,99,32,20.6,23.84,27.33,21.41,11.3,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/north-carolina
+Pharmacy technician,29-2052,ND,North Dakota,17,9,23.5,23.53,24.42,22.86,2.9,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/north-dakota
+Pharmacy technician,29-2052,OH,Ohio,217,43,21.5,23.06,23.98,19.55,18.0,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/ohio
+Pharmacy technician,29-2052,OK,Oklahoma,29,5,22.5,24.13,24.13,19.47,23.9,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/oklahoma
+Pharmacy technician,29-2052,OR,Oregon,51,29,24.8,29.85,31.38,26.39,13.1,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/oregon
+Pharmacy technician,29-2052,PA,Pennsylvania,165,38,24.03,26.07,26.2,19.25,35.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/pennsylvania
+Pharmacy technician,29-2052,RI,Rhode Island,38,8,22.88,24.06,24.81,21.34,12.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/rhode-island
+Pharmacy technician,29-2052,SC,South Carolina,68,6,22.1,22.49,23.72,20.25,11.1,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/south-carolina
+Pharmacy technician,29-2052,SD,South Dakota,16,11,23.38,24.0,24.32,22.2,8.1,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/south-dakota
+Pharmacy technician,29-2052,TN,Tennessee,130,18,22.13,23.41,24.52,20.15,16.2,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/tennessee
+Pharmacy technician,29-2052,TX,Texas,342,132,20.0,20.0,23.6,22.07,-9.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/texas
+Pharmacy technician,29-2052,UT,Utah,26,10,24.26,25.83,26.16,23.14,11.6,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/utah
+Pharmacy technician,29-2052,VT,Vermont,12,10,22.91,24.59,27.42,23.05,6.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/vermont
+Pharmacy technician,29-2052,VA,Virginia,80,65,23.69,24.76,28.5,21.45,15.4,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/virginia
+Pharmacy technician,29-2052,WA,Washington,79,62,28.64,33.61,38.41,28.32,18.7,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/washington
+Pharmacy technician,29-2052,WV,West Virginia,42,6,22.5,23.25,24.49,18.37,26.6,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/west-virginia
+Pharmacy technician,29-2052,WI,Wisconsin,94,55,24.06,27.13,27.73,22.1,22.8,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/wisconsin
+Pharmacy technician,29-2052,WY,Wyoming,10,0,,,,23.2,,2026-12-12,https://carejobs.now/occupations/pharmacy-technician/wyoming
+Phlebotomist,31-9097,AL,Alabama,73,7,17.25,18.75,23.38,17.89,4.8,2026-12-12,https://carejobs.now/occupations/phlebotomist/alabama
+Phlebotomist,31-9097,AK,Alaska,17,5,23.38,23.89,25.71,22.07,8.2,2026-12-12,https://carejobs.now/occupations/phlebotomist/alaska
+Phlebotomist,31-9097,AZ,Arizona,76,23,19.0,19.0,22.39,22.24,-14.6,2026-12-12,https://carejobs.now/occupations/phlebotomist/arizona
+Phlebotomist,31-9097,AR,Arkansas,22,3,18.43,19.35,19.93,18.01,7.4,2026-12-12,https://carejobs.now/occupations/phlebotomist/arkansas
+Phlebotomist,31-9097,CA,California,170,126,24.94,26.48,31.27,26.94,-1.7,2026-12-12,https://carejobs.now/occupations/phlebotomist/california
+Phlebotomist,31-9097,CO,Colorado,46,32,21.19,23.39,25.11,22.69,3.1,2026-12-12,https://carejobs.now/occupations/phlebotomist/colorado
+Phlebotomist,31-9097,CT,Connecticut,37,22,21.75,24.37,26.85,22.03,10.6,2026-12-12,https://carejobs.now/occupations/phlebotomist/connecticut
+Phlebotomist,31-9097,DE,Delaware,19,0,,,,23.13,,2026-12-12,https://carejobs.now/occupations/phlebotomist/delaware
+Phlebotomist,31-9097,DC,District of Columbia,14,9,21.88,23.75,26.5,24.99,-5.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/district-of-columbia
+Phlebotomist,31-9097,FL,Florida,186,40,20.75,20.88,22.85,19.34,8.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/florida
+Phlebotomist,31-9097,GA,Georgia,88,11,17.34,20.1,21.07,22.04,-8.8,2026-12-12,https://carejobs.now/occupations/phlebotomist/georgia
+Phlebotomist,31-9097,HI,Hawaii,11,10,20.73,21.29,25.39,22.96,-7.3,2026-12-12,https://carejobs.now/occupations/phlebotomist/hawaii
+Phlebotomist,31-9097,ID,Idaho,12,0,,,,20.87,,2026-12-12,https://carejobs.now/occupations/phlebotomist/idaho
+Phlebotomist,31-9097,IL,Illinois,151,75,20.66,21.85,24.23,22.12,-1.2,2026-12-12,https://carejobs.now/occupations/phlebotomist/illinois
+Phlebotomist,31-9097,IN,Indiana,97,17,18.5,20.5,22.99,18.87,8.6,2026-12-12,https://carejobs.now/occupations/phlebotomist/indiana
+Phlebotomist,31-9097,IA,Iowa,32,9,17.75,18.75,21.5,18.38,2.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/iowa
+Phlebotomist,31-9097,KS,Kansas,41,0,,,,18.8,,2026-12-12,https://carejobs.now/occupations/phlebotomist/kansas
+Phlebotomist,31-9097,KY,Kentucky,68,8,17.25,18.0,21.23,20.42,-11.9,2026-12-12,https://carejobs.now/occupations/phlebotomist/kentucky
+Phlebotomist,31-9097,LA,Louisiana,52,0,,,,17.36,,2026-12-12,https://carejobs.now/occupations/phlebotomist/louisiana
+Phlebotomist,31-9097,ME,Maine,24,8,21.97,22.36,23.0,21.94,1.9,2026-12-12,https://carejobs.now/occupations/phlebotomist/maine
+Phlebotomist,31-9097,MD,Maryland,72,46,19.0,21.75,21.88,20.91,4.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/maryland
+Phlebotomist,31-9097,MA,Massachusetts,141,110,22.91,24.59,25.81,24.12,1.9,2026-12-12,https://carejobs.now/occupations/phlebotomist/massachusetts
+Phlebotomist,31-9097,MI,Michigan,70,5,16.5,18.75,19.48,19.16,-2.1,2026-12-12,https://carejobs.now/occupations/phlebotomist/michigan
+Phlebotomist,31-9097,MN,Minnesota,42,31,20.5,22.72,24.43,22.12,2.7,2026-12-12,https://carejobs.now/occupations/phlebotomist/minnesota
+Phlebotomist,31-9097,MS,Mississippi,27,0,,,,17.45,,2026-12-12,https://carejobs.now/occupations/phlebotomist/mississippi
+Phlebotomist,31-9097,MO,Missouri,62,14,17.13,18.75,20.31,20.73,-9.6,2026-12-12,https://carejobs.now/occupations/phlebotomist/missouri
+Phlebotomist,31-9097,MT,Montana,21,8,19.06,19.86,21.15,21.86,-9.1,2026-12-12,https://carejobs.now/occupations/phlebotomist/montana
+Phlebotomist,31-9097,NE,Nebraska,25,0,,,,19.01,,2026-12-12,https://carejobs.now/occupations/phlebotomist/nebraska
+Phlebotomist,31-9097,NV,Nevada,32,16,20.61,21.08,23.75,22.0,-4.2,2026-12-12,https://carejobs.now/occupations/phlebotomist/nevada
+Phlebotomist,31-9097,NH,New Hampshire,32,17,22.76,23.89,25.81,23.4,2.1,2026-12-12,https://carejobs.now/occupations/phlebotomist/new-hampshire
+Phlebotomist,31-9097,NJ,New Jersey,122,73,20.88,21.38,23.5,23.39,-8.6,2026-12-12,https://carejobs.now/occupations/phlebotomist/new-jersey
+Phlebotomist,31-9097,NM,New Mexico,12,3,19.1,19.7,21.27,20.63,-4.5,2026-12-12,https://carejobs.now/occupations/phlebotomist/new-mexico
+Phlebotomist,31-9097,NY,New York,146,103,20.02,22.1,24.97,24.29,-9.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/new-york
+Phlebotomist,31-9097,NC,North Carolina,126,20,20.13,20.42,23.62,20.83,-2.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/north-carolina
+Phlebotomist,31-9097,ND,North Dakota,11,6,19.85,20.32,20.32,22.81,-10.9,2026-12-12,https://carejobs.now/occupations/phlebotomist/north-dakota
+Phlebotomist,31-9097,OH,Ohio,170,44,21.6,21.84,23.0,19.12,14.2,2026-12-12,https://carejobs.now/occupations/phlebotomist/ohio
+Phlebotomist,31-9097,OK,Oklahoma,31,0,,,,18.76,,2026-12-12,https://carejobs.now/occupations/phlebotomist/oklahoma
+Phlebotomist,31-9097,OR,Oregon,36,15,25.0,25.38,26.42,23.63,7.4,2026-12-12,https://carejobs.now/occupations/phlebotomist/oregon
+Phlebotomist,31-9097,PA,Pennsylvania,137,31,20.5,24.66,25.14,21.11,16.8,2026-12-12,https://carejobs.now/occupations/phlebotomist/pennsylvania
+Phlebotomist,31-9097,RI,Rhode Island,40,8,19.53,20.5,23.35,22.3,-8.1,2026-12-12,https://carejobs.now/occupations/phlebotomist/rhode-island
+Phlebotomist,31-9097,SC,South Carolina,68,0,,,,18.76,,2026-12-12,https://carejobs.now/occupations/phlebotomist/south-carolina
+Phlebotomist,31-9097,SD,South Dakota,3,0,,,,,,2026-12-12,https://carejobs.now/occupations/phlebotomist
+Phlebotomist,31-9097,TN,Tennessee,92,18,18.5,20.0,21.85,18.53,7.9,2026-12-12,https://carejobs.now/occupations/phlebotomist/tennessee
+Phlebotomist,31-9097,TX,Texas,188,39,17.0,18.0,20.5,19.45,-7.5,2026-12-12,https://carejobs.now/occupations/phlebotomist/texas
+Phlebotomist,31-9097,UT,Utah,18,6,17.75,18.5,21.66,19.54,-5.3,2026-12-12,https://carejobs.now/occupations/phlebotomist/utah
+Phlebotomist,31-9097,VT,Vermont,9,5,21.5,21.5,26.02,22.12,-2.8,2026-12-12,https://carejobs.now/occupations/phlebotomist/vermont
+Phlebotomist,31-9097,VA,Virginia,83,51,21.88,22.72,24.28,22.28,2.0,2026-12-12,https://carejobs.now/occupations/phlebotomist/virginia
+Phlebotomist,31-9097,WA,Washington,76,62,22.33,25.0,25.0,23.5,6.4,2026-12-12,https://carejobs.now/occupations/phlebotomist/washington
+Phlebotomist,31-9097,WV,West Virginia,19,0,,,,18.87,,2026-12-12,https://carejobs.now/occupations/phlebotomist/west-virginia
+Phlebotomist,31-9097,WI,Wisconsin,87,44,17.0,20.69,23.38,22.34,-7.4,2026-12-12,https://carejobs.now/occupations/phlebotomist/wisconsin
+Phlebotomist,31-9097,WY,Wyoming,4,0,,,,,,2026-12-12,https://carejobs.now/occupations/phlebotomist
+Physical therapist,29-1123,AL,Alabama,195,10,47.63,49.31,50.0,46.77,5.4,2026-12-12,https://carejobs.now/occupations/physical-therapist/alabama
+Physical therapist,29-1123,AK,Alaska,51,9,57.44,59.2,63.36,55.43,6.8,2026-12-12,https://carejobs.now/occupations/physical-therapist/alaska
+Physical therapist,29-1123,AZ,Arizona,293,28,49.27,54.28,65.0,49.62,9.4,2026-12-12,https://carejobs.now/occupations/physical-therapist/arizona
+Physical therapist,29-1123,AR,Arkansas,117,8,43.0,46.08,56.91,47.6,-3.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/arkansas
+Physical therapist,29-1123,CA,California,1123,398,59.43,63.94,71.08,59.71,7.1,2026-12-12,https://carejobs.now/occupations/physical-therapist/california
+Physical therapist,29-1123,CO,Colorado,271,75,48.5,51.0,54.78,49.05,4.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/colorado
+Physical therapist,29-1123,CT,Connecticut,221,48,46.85,50.25,56.5,50.17,0.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/connecticut
+Physical therapist,29-1123,DE,Delaware,73,14,47.07,50.5,58.0,49.06,2.9,2026-12-12,https://carejobs.now/occupations/physical-therapist/delaware
+Physical therapist,29-1123,DC,District of Columbia,36,13,53.58,60.0,62.5,48.87,22.8,2026-12-12,https://carejobs.now/occupations/physical-therapist/district-of-columbia
+Physical therapist,29-1123,FL,Florida,1012,168,47.27,52.28,58.67,48.58,7.6,2026-12-12,https://carejobs.now/occupations/physical-therapist/florida
+Physical therapist,29-1123,GA,Georgia,523,42,43.91,48.58,55.0,49.38,-1.6,2026-12-12,https://carejobs.now/occupations/physical-therapist/georgia
+Physical therapist,29-1123,HI,Hawaii,56,11,40.42,52.5,57.02,48.9,7.4,2026-12-12,https://carejobs.now/occupations/physical-therapist/hawaii
+Physical therapist,29-1123,ID,Idaho,60,11,51.03,52.05,55.25,47.6,9.3,2026-12-12,https://carejobs.now/occupations/physical-therapist/idaho
+Physical therapist,29-1123,IL,Illinois,614,186,47.73,50.45,55.31,50.6,-0.3,2026-12-12,https://carejobs.now/occupations/physical-therapist/illinois
+Physical therapist,29-1123,IN,Indiana,401,33,49.0,52.5,53.0,48.83,7.5,2026-12-12,https://carejobs.now/occupations/physical-therapist/indiana
+Physical therapist,29-1123,IA,Iowa,177,13,45.0,48.0,49.75,46.9,2.3,2026-12-12,https://carejobs.now/occupations/physical-therapist/iowa
+Physical therapist,29-1123,KS,Kansas,200,14,46.14,48.0,55.75,47.25,1.6,2026-12-12,https://carejobs.now/occupations/physical-therapist/kansas
+Physical therapist,29-1123,KY,Kentucky,303,17,48.5,53.0,55.0,48.42,9.5,2026-12-12,https://carejobs.now/occupations/physical-therapist/kentucky
+Physical therapist,29-1123,LA,Louisiana,166,4,45.9,48.19,50.5,47.37,1.7,2026-12-12,https://carejobs.now/occupations/physical-therapist/louisiana
+Physical therapist,29-1123,ME,Maine,120,14,45.21,46.59,50.04,47.94,-2.8,2026-12-12,https://carejobs.now/occupations/physical-therapist/maine
+Physical therapist,29-1123,MD,Maryland,314,96,47.26,54.14,60.0,51.39,5.4,2026-12-12,https://carejobs.now/occupations/physical-therapist/maryland
+Physical therapist,29-1123,MA,Massachusetts,558,145,47.5,50.0,54.92,49.9,0.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/massachusetts
+Physical therapist,29-1123,MI,Michigan,352,30,40.0,49.5,61.5,48.51,2.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/michigan
+Physical therapist,29-1123,MN,Minnesota,237,100,46.38,49.79,51.38,49.04,1.5,2026-12-12,https://carejobs.now/occupations/physical-therapist/minnesota
+Physical therapist,29-1123,MS,Mississippi,84,0,,,,48.07,,2026-12-12,https://carejobs.now/occupations/physical-therapist/mississippi
+Physical therapist,29-1123,MO,Missouri,324,23,49.19,52.01,60.0,47.75,8.9,2026-12-12,https://carejobs.now/occupations/physical-therapist/missouri
+Physical therapist,29-1123,MT,Montana,99,18,38.55,49.82,54.78,43.97,13.3,2026-12-12,https://carejobs.now/occupations/physical-therapist/montana
+Physical therapist,29-1123,NE,Nebraska,91,13,49.5,49.75,49.75,46.68,6.6,2026-12-12,https://carejobs.now/occupations/physical-therapist/nebraska
+Physical therapist,29-1123,NV,Nevada,86,21,49.31,55.62,63.0,53.48,4.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/nevada
+Physical therapist,29-1123,NH,New Hampshire,131,18,44.6,50.04,60.63,48.01,4.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/new-hampshire
+Physical therapist,29-1123,NJ,New Jersey,548,157,52.5,57.68,70.95,53.91,7.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/new-jersey
+Physical therapist,29-1123,NM,New Mexico,103,7,53.75,55.0,60.5,51.38,7.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/new-mexico
+Physical therapist,29-1123,NY,New York,615,261,48.0,52.5,62.45,48.39,8.5,2026-12-12,https://carejobs.now/occupations/physical-therapist/new-york
+Physical therapist,29-1123,NC,North Carolina,469,107,46.69,48.58,52.5,48.03,1.1,2026-12-12,https://carejobs.now/occupations/physical-therapist/north-carolina
+Physical therapist,29-1123,ND,North Dakota,49,17,42.5,45.0,46.58,41.02,9.7,2026-12-12,https://carejobs.now/occupations/physical-therapist/north-dakota
+Physical therapist,29-1123,OH,Ohio,449,19,49.5,52.0,54.89,49.54,5.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/ohio
+Physical therapist,29-1123,OK,Oklahoma,195,12,44.59,47.51,56.16,47.4,0.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/oklahoma
+Physical therapist,29-1123,OR,Oregon,182,41,53.51,57.65,61.43,49.77,15.8,2026-12-12,https://carejobs.now/occupations/physical-therapist/oregon
+Physical therapist,29-1123,PA,Pennsylvania,676,92,45.42,48.84,54.84,48.74,0.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/pennsylvania
+Physical therapist,29-1123,RI,Rhode Island,74,11,51.25,55.0,56.25,47.79,15.1,2026-12-12,https://carejobs.now/occupations/physical-therapist/rhode-island
+Physical therapist,29-1123,SC,South Carolina,318,16,42.63,50.69,56.16,48.72,4.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/south-carolina
+Physical therapist,29-1123,SD,South Dakota,54,30,43.56,44.69,46.8,44.55,0.3,2026-12-12,https://carejobs.now/occupations/physical-therapist/south-dakota
+Physical therapist,29-1123,TN,Tennessee,308,23,45.75,50.0,52.5,48.15,3.8,2026-12-12,https://carejobs.now/occupations/physical-therapist/tennessee
+Physical therapist,29-1123,TX,Texas,978,64,49.5,54.75,65.0,50.87,7.6,2026-12-12,https://carejobs.now/occupations/physical-therapist/texas
+Physical therapist,29-1123,UT,Utah,38,0,,,,48.02,,2026-12-12,https://carejobs.now/occupations/physical-therapist/utah
+Physical therapist,29-1123,VT,Vermont,64,33,46.49,48.97,51.11,47.1,4.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/vermont
+Physical therapist,29-1123,VA,Virginia,533,176,49.0,52.5,55.83,48.78,7.6,2026-12-12,https://carejobs.now/occupations/physical-therapist/virginia
+Physical therapist,29-1123,WA,Washington,339,101,55.6,59.07,64.15,50.94,16.0,2026-12-12,https://carejobs.now/occupations/physical-therapist/washington
+Physical therapist,29-1123,WV,West Virginia,69,7,53.0,57.2,62.5,46.44,23.2,2026-12-12,https://carejobs.now/occupations/physical-therapist/west-virginia
+Physical therapist,29-1123,WI,Wisconsin,292,57,48.5,51.38,52.0,48.96,4.9,2026-12-12,https://carejobs.now/occupations/physical-therapist/wisconsin
+Physical therapist,29-1123,WY,Wyoming,44,5,48.14,49.0,49.5,48.27,1.5,2026-12-12,https://carejobs.now/occupations/physical-therapist/wyoming
+Physical therapist assistant,31-2021,AL,Alabama,87,7,30.25,31.58,33.0,29.53,6.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/alabama
+Physical therapist assistant,31-2021,AK,Alaska,14,0,,,,37.33,,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/alaska
+Physical therapist assistant,31-2021,AZ,Arizona,81,16,33.25,35.0,37.13,31.08,12.6,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/arizona
+Physical therapist assistant,31-2021,AR,Arkansas,79,6,32.69,34.96,39.13,31.02,12.7,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/arkansas
+Physical therapist assistant,31-2021,CA,California,432,173,39.5,42.5,47.5,39.96,6.4,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/california
+Physical therapist assistant,31-2021,CO,Colorado,126,63,32.75,35.0,37.5,31.16,12.3,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/colorado
+Physical therapist assistant,31-2021,CT,Connecticut,80,37,28.85,35.0,38.5,36.48,-4.1,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/connecticut
+Physical therapist assistant,31-2021,DE,Delaware,30,8,31.0,32.25,33.75,35.87,-10.1,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/delaware
+Physical therapist assistant,31-2021,DC,District of Columbia,4,0,,,,,,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant
+Physical therapist assistant,31-2021,FL,Florida,596,143,33.0,35.0,37.5,34.87,0.4,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/florida
+Physical therapist assistant,31-2021,GA,Georgia,191,40,31.59,34.0,36.5,35.0,-2.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/georgia
+Physical therapist assistant,31-2021,HI,Hawaii,74,21,34.5,80.0,80.0,32.46,146.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/hawaii
+Physical therapist assistant,31-2021,ID,Idaho,27,6,36.38,38.0,38.5,29.34,29.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/idaho
+Physical therapist assistant,31-2021,IL,Illinois,233,77,31.25,32.87,35.5,31.37,4.8,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/illinois
+Physical therapist assistant,31-2021,IN,Indiana,171,30,26.58,30.0,32.88,31.39,-4.4,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/indiana
+Physical therapist assistant,31-2021,IA,Iowa,83,7,26.08,26.44,31.88,29.34,-9.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/iowa
+Physical therapist assistant,31-2021,KS,Kansas,119,14,31.75,32.5,34.94,31.01,4.8,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/kansas
+Physical therapist assistant,31-2021,KY,Kentucky,127,34,24.81,30.75,35.0,29.56,4.0,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/kentucky
+Physical therapist assistant,31-2021,LA,Louisiana,76,7,31.5,32.62,35.8,31.43,3.8,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/louisiana
+Physical therapist assistant,31-2021,ME,Maine,17,5,27.14,30.94,32.5,31.85,-2.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/maine
+Physical therapist assistant,31-2021,MD,Maryland,126,65,31.72,35.1,40.5,37.34,-6.0,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/maryland
+Physical therapist assistant,31-2021,MA,Massachusetts,222,80,32.59,35.1,37.63,38.2,-8.1,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/massachusetts
+Physical therapist assistant,31-2021,MI,Michigan,123,16,29.0,30.2,33.0,29.65,1.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/michigan
+Physical therapist assistant,31-2021,MN,Minnesota,74,50,30.6,32.88,34.32,32.1,2.4,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/minnesota
+Physical therapist assistant,31-2021,MS,Mississippi,42,4,32.46,34.85,38.65,29.7,17.3,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/mississippi
+Physical therapist assistant,31-2021,MO,Missouri,163,32,32.78,36.75,37.34,30.66,19.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/missouri
+Physical therapist assistant,31-2021,MT,Montana,48,7,28.38,36.0,38.75,30.12,19.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/montana
+Physical therapist assistant,31-2021,NE,Nebraska,45,5,31.25,31.25,32.0,29.5,5.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/nebraska
+Physical therapist assistant,31-2021,NV,Nevada,32,4,30.05,32.03,34.25,36.31,-11.8,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/nevada
+Physical therapist assistant,31-2021,NH,New Hampshire,37,11,35.5,37.5,38.75,34.35,9.2,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/new-hampshire
+Physical therapist assistant,31-2021,NJ,New Jersey,178,96,34.52,34.52,39.5,37.71,-8.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/new-jersey
+Physical therapist assistant,31-2021,NM,New Mexico,66,16,36.5,37.0,37.63,29.94,23.6,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/new-mexico
+Physical therapist assistant,31-2021,NY,New York,248,187,32.0,34.5,38.0,30.82,11.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/new-york
+Physical therapist assistant,31-2021,NC,North Carolina,238,58,31.63,33.67,36.5,32.47,3.7,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/north-carolina
+Physical therapist assistant,31-2021,ND,North Dakota,14,8,26.68,30.76,32.25,30.54,0.7,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/north-dakota
+Physical therapist assistant,31-2021,OH,Ohio,238,21,30.0,33.5,35.0,30.68,9.2,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/ohio
+Physical therapist assistant,31-2021,OK,Oklahoma,106,18,30.41,31.5,35.88,28.6,10.1,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/oklahoma
+Physical therapist assistant,31-2021,OR,Oregon,73,21,37.11,38.1,40.0,35.19,8.3,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/oregon
+Physical therapist assistant,31-2021,PA,Pennsylvania,231,35,29.63,33.6,36.0,30.09,11.7,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/pennsylvania
+Physical therapist assistant,31-2021,RI,Rhode Island,44,9,34.0,36.75,37.5,33.0,11.4,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/rhode-island
+Physical therapist assistant,31-2021,SC,South Carolina,129,26,30.0,32.03,34.88,33.9,-5.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/south-carolina
+Physical therapist assistant,31-2021,SD,South Dakota,34,11,29.21,29.41,30.83,23.71,24.0,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/south-dakota
+Physical therapist assistant,31-2021,TN,Tennessee,139,22,30.41,32.0,33.25,30.05,6.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/tennessee
+Physical therapist assistant,31-2021,TX,Texas,559,58,32.0,36.0,40.0,37.5,-4.0,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/texas
+Physical therapist assistant,31-2021,UT,Utah,15,4,32.63,35.21,40.56,29.8,18.2,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/utah
+Physical therapist assistant,31-2021,VT,Vermont,21,9,35.0,37.5,41.14,34.42,8.9,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/vermont
+Physical therapist assistant,31-2021,VA,Virginia,216,117,33.5,35.0,39.81,35.46,-1.3,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/virginia
+Physical therapist assistant,31-2021,WA,Washington,120,53,35.71,38.5,41.5,31.95,20.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/washington
+Physical therapist assistant,31-2021,WV,West Virginia,42,6,35.45,38.19,39.98,29.05,31.5,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/west-virginia
+Physical therapist assistant,31-2021,WI,Wisconsin,107,16,28.47,31.81,34.35,30.81,3.2,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/wisconsin
+Physical therapist assistant,31-2021,WY,Wyoming,31,4,31.5,34.0,36.13,30.56,11.3,2026-12-12,https://carejobs.now/occupations/physical-therapist-assistant/wyoming
+Radiologic technologist,29-2034,AL,Alabama,218,0,,,,29.18,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/alabama
+Radiologic technologist,29-2034,AK,Alaska,39,13,39.54,52.11,56.31,47.56,9.6,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/alaska
+Radiologic technologist,29-2034,AZ,Arizona,226,28,44.95,47.55,50.19,42.89,10.9,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/arizona
+Radiologic technologist,29-2034,AR,Arkansas,115,5,37.5,45.27,46.34,30.6,47.9,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/arkansas
+Radiologic technologist,29-2034,CA,California,794,532,47.37,55.82,66.0,58.3,-4.3,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/california
+Radiologic technologist,29-2034,CO,Colorado,234,145,36.78,42.86,46.98,42.19,1.6,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/colorado
+Radiologic technologist,29-2034,CT,Connecticut,201,103,38.38,42.75,48.19,44.22,-3.3,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/connecticut
+Radiologic technologist,29-2034,DE,Delaware,41,18,35.91,43.46,50.68,40.49,7.3,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/delaware
+Radiologic technologist,29-2034,DC,District of Columbia,28,19,42.26,50.19,53.24,49.41,1.6,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/district-of-columbia
+Radiologic technologist,29-2034,FL,Florida,1002,197,34.24,41.02,43.0,36.9,11.2,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/florida
+Radiologic technologist,29-2034,GA,Georgia,505,55,34.67,37.77,40.11,35.84,5.4,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/georgia
+Radiologic technologist,29-2034,HI,Hawaii,50,18,48.58,51.35,55.47,48.89,5.0,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/hawaii
+Radiologic technologist,29-2034,ID,Idaho,31,0,,,,38.5,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/idaho
+Radiologic technologist,29-2034,IL,Illinois,471,324,35.68,39.85,43.81,38.43,3.7,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/illinois
+Radiologic technologist,29-2034,IN,Indiana,252,25,36.66,40.0,42.75,37.33,7.2,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/indiana
+Radiologic technologist,29-2034,IA,Iowa,144,12,30.57,35.9,41.5,31.7,13.2,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/iowa
+Radiologic technologist,29-2034,KS,Kansas,138,33,34.67,36.96,42.19,36.57,1.1,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/kansas
+Radiologic technologist,29-2034,KY,Kentucky,226,16,30.9,37.32,42.14,33.5,11.4,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/kentucky
+Radiologic technologist,29-2034,LA,Louisiana,196,0,,,,30.61,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/louisiana
+Radiologic technologist,29-2034,ME,Maine,54,10,30.97,35.78,40.74,38.5,-7.1,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/maine
+Radiologic technologist,29-2034,MD,Maryland,188,103,40.15,45.88,52.5,41.29,11.1,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/maryland
+Radiologic technologist,29-2034,MA,Massachusetts,479,337,43.51,46.75,54.96,49.82,-6.2,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/massachusetts
+Radiologic technologist,29-2034,MI,Michigan,269,5,42.72,73.0,73.0,36.74,98.7,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/michigan
+Radiologic technologist,29-2034,MN,Minnesota,157,101,39.16,43.19,46.43,40.1,7.7,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/minnesota
+Radiologic technologist,29-2034,MS,Mississippi,94,0,,,,28.51,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/mississippi
+Radiologic technologist,29-2034,MO,Missouri,293,62,34.42,40.3,42.17,35.14,14.7,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/missouri
+Radiologic technologist,29-2034,MT,Montana,65,7,34.81,40.0,47.49,37.05,8.0,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/montana
+Radiologic technologist,29-2034,NE,Nebraska,81,9,31.62,39.41,40.0,35.03,12.5,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/nebraska
+Radiologic technologist,29-2034,NV,Nevada,57,21,40.58,44.74,49.31,39.86,12.2,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/nevada
+Radiologic technologist,29-2034,NH,New Hampshire,119,24,41.43,44.12,45.04,40.82,8.1,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/new-hampshire
+Radiologic technologist,29-2034,NJ,New Jersey,401,281,39.57,44.06,48.04,45.67,-3.5,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/new-jersey
+Radiologic technologist,29-2034,NM,New Mexico,133,6,36.71,42.92,52.08,38.44,11.7,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/new-mexico
+Radiologic technologist,29-2034,NY,New York,564,331,39.53,45.09,55.14,47.34,-4.8,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/new-york
+Radiologic technologist,29-2034,NC,North Carolina,413,131,34.14,41.33,42.0,35.79,15.5,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/north-carolina
+Radiologic technologist,29-2034,ND,North Dakota,49,32,33.18,35.75,40.24,32.59,9.7,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/north-dakota
+Radiologic technologist,29-2034,OH,Ohio,533,25,31.97,37.98,39.5,37.65,0.9,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/ohio
+Radiologic technologist,29-2034,OK,Oklahoma,148,11,35.89,42.74,47.64,35.65,19.9,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/oklahoma
+Radiologic technologist,29-2034,OR,Oregon,152,66,45.81,50.36,56.87,49.18,2.4,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/oregon
+Radiologic technologist,29-2034,PA,Pennsylvania,495,67,35.02,39.49,43.85,36.56,8.0,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/pennsylvania
+Radiologic technologist,29-2034,RI,Rhode Island,52,0,,,,41.02,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/rhode-island
+Radiologic technologist,29-2034,SC,South Carolina,346,4,27.5,34.25,36.0,33.46,2.4,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/south-carolina
+Radiologic technologist,29-2034,SD,South Dakota,67,41,32.11,33.75,40.0,31.36,7.6,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/south-dakota
+Radiologic technologist,29-2034,TN,Tennessee,275,18,30.25,40.79,43.86,31.07,31.3,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/tennessee
+Radiologic technologist,29-2034,TX,Texas,738,64,33.16,37.75,44.18,37.8,-0.1,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/texas
+Radiologic technologist,29-2034,UT,Utah,71,0,,,,38.94,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/utah
+Radiologic technologist,29-2034,VT,Vermont,53,37,38.25,40.5,43.64,45.45,-10.9,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/vermont
+Radiologic technologist,29-2034,VA,Virginia,377,270,37.52,42.47,47.76,38.78,9.5,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/virginia
+Radiologic technologist,29-2034,WA,Washington,243,175,50.17,53.96,63.88,49.08,9.9,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/washington
+Radiologic technologist,29-2034,WV,West Virginia,89,0,,,,35.65,,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/west-virginia
+Radiologic technologist,29-2034,WI,Wisconsin,278,120,35.7,41.01,43.15,38.05,7.8,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/wisconsin
+Radiologic technologist,29-2034,WY,Wyoming,32,3,35.01,35.14,35.36,37.43,-6.1,2026-12-12,https://carejobs.now/occupations/radiologic-technologist/wyoming
+Respiratory therapist,29-1126,AL,Alabama,123,0,,,,31.81,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/alabama
+Respiratory therapist,29-1126,AK,Alaska,13,4,45.73,48.21,50.57,47.09,2.4,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/alaska
+Respiratory therapist,29-1126,AZ,Arizona,124,15,40.55,44.3,45.0,38.36,15.5,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/arizona
+Respiratory therapist,29-1126,AR,Arkansas,76,4,35.55,40.37,50.0,35.51,13.7,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/arkansas
+Respiratory therapist,29-1126,CA,California,226,155,43.0,49.97,57.32,50.4,-0.9,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/california
+Respiratory therapist,29-1126,CO,Colorado,58,38,38.92,41.14,44.32,41.45,-0.7,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/colorado
+Respiratory therapist,29-1126,CT,Connecticut,66,43,38.9,42.32,43.53,40.98,3.3,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/connecticut
+Respiratory therapist,29-1126,DE,Delaware,12,0,,,,43.79,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/delaware
+Respiratory therapist,29-1126,DC,District of Columbia,22,16,48.42,49.95,53.25,53.82,-7.2,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/district-of-columbia
+Respiratory therapist,29-1126,FL,Florida,427,99,37.66,40.38,41.43,39.02,3.5,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/florida
+Respiratory therapist,29-1126,GA,Georgia,220,19,35.0,38.38,39.9,40.24,-4.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/georgia
+Respiratory therapist,29-1126,HI,Hawaii,13,0,,,,45.3,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/hawaii
+Respiratory therapist,29-1126,ID,Idaho,27,4,42.03,51.16,60.25,37.72,35.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/idaho
+Respiratory therapist,29-1126,IL,Illinois,278,173,38.96,42.28,45.25,40.43,4.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/illinois
+Respiratory therapist,29-1126,IN,Indiana,128,21,37.6,39.58,39.58,38.33,3.3,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/indiana
+Respiratory therapist,29-1126,IA,Iowa,88,20,34.26,38.5,41.1,35.94,7.1,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/iowa
+Respiratory therapist,29-1126,KS,Kansas,51,20,37.13,38.13,43.76,37.01,3.0,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/kansas
+Respiratory therapist,29-1126,KY,Kentucky,91,3,28.96,35.72,35.73,34.98,2.1,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/kentucky
+Respiratory therapist,29-1126,LA,Louisiana,131,0,,,,36.17,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/louisiana
+Respiratory therapist,29-1126,ME,Maine,34,8,34.55,35.75,37.93,39.65,-9.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/maine
+Respiratory therapist,29-1126,MD,Maryland,78,44,41.2,42.5,45.0,42.77,-0.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/maryland
+Respiratory therapist,29-1126,MA,Massachusetts,147,98,43.4,46.38,50.21,49.12,-5.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/massachusetts
+Respiratory therapist,29-1126,MI,Michigan,186,8,38.45,41.0,43.0,38.39,6.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/michigan
+Respiratory therapist,29-1126,MN,Minnesota,41,28,45.1,49.0,53.09,47.46,3.2,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/minnesota
+Respiratory therapist,29-1126,MS,Mississippi,74,3,35.85,41.0,53.0,30.42,34.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/mississippi
+Respiratory therapist,29-1126,MO,Missouri,168,29,35.0,36.64,38.94,37.69,-2.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/missouri
+Respiratory therapist,29-1126,MT,Montana,42,17,33.14,40.31,52.5,39.03,3.3,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/montana
+Respiratory therapist,29-1126,NE,Nebraska,39,4,39.16,40.7,42.62,39.22,3.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/nebraska
+Respiratory therapist,29-1126,NV,Nevada,32,12,35.79,40.88,42.61,41.1,-0.5,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/nevada
+Respiratory therapist,29-1126,NH,New Hampshire,69,17,41.86,41.96,43.51,46.13,-9.0,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/new-hampshire
+Respiratory therapist,29-1126,NJ,New Jersey,173,115,44.77,47.89,51.09,48.47,-1.2,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/new-jersey
+Respiratory therapist,29-1126,NM,New Mexico,40,0,,,,33.11,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/new-mexico
+Respiratory therapist,29-1126,NY,New York,178,96,41.5,45.17,50.0,51.83,-12.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/new-york
+Respiratory therapist,29-1126,NC,North Carolina,208,71,37.94,38.38,41.33,38.51,-0.3,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/north-carolina
+Respiratory therapist,29-1126,ND,North Dakota,28,11,36.69,40.24,40.82,39.06,3.0,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/north-dakota
+Respiratory therapist,29-1126,OH,Ohio,398,49,35.32,41.0,45.0,38.42,6.7,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/ohio
+Respiratory therapist,29-1126,OK,Oklahoma,94,9,33.89,35.0,36.03,37.88,-7.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/oklahoma
+Respiratory therapist,29-1126,OR,Oregon,68,23,46.94,48.67,50.5,48.34,0.7,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/oregon
+Respiratory therapist,29-1126,PA,Pennsylvania,273,51,40.09,42.38,44.27,37.74,12.3,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/pennsylvania
+Respiratory therapist,29-1126,RI,Rhode Island,20,4,38.97,42.0,45.38,41.78,0.5,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/rhode-island
+Respiratory therapist,29-1126,SC,South Carolina,93,0,,,,37.38,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/south-carolina
+Respiratory therapist,29-1126,SD,South Dakota,19,0,,,,32.81,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/south-dakota
+Respiratory therapist,29-1126,TN,Tennessee,136,19,34.91,36.96,38.76,34.68,6.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/tennessee
+Respiratory therapist,29-1126,TX,Texas,328,21,33.5,38.86,47.67,38.24,1.6,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/texas
+Respiratory therapist,29-1126,UT,Utah,22,9,41.14,41.14,44.52,38.77,6.1,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/utah
+Respiratory therapist,29-1126,VT,Vermont,25,15,36.63,39.5,39.88,40.3,-2.0,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/vermont
+Respiratory therapist,29-1126,VA,Virginia,158,84,38.09,42.47,46.95,39.86,6.5,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/virginia
+Respiratory therapist,29-1126,WA,Washington,77,43,45.69,50.0,54.97,48.62,2.8,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/washington
+Respiratory therapist,29-1126,WV,West Virginia,70,0,,,,33.01,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/west-virginia
+Respiratory therapist,29-1126,WI,Wisconsin,133,44,37.9,41.33,42.69,40.48,2.1,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/wisconsin
+Respiratory therapist,29-1126,WY,Wyoming,29,0,,,,38.14,,2026-12-12,https://carejobs.now/occupations/respiratory-therapist/wyoming
+Sonographer,29-2032,AL,Alabama,99,0,,,,32.78,,2026-12-12,https://carejobs.now/occupations/sonographer/alabama
+Sonographer,29-2032,AK,Alaska,17,0,,,,50.81,,2026-12-12,https://carejobs.now/occupations/sonographer/alaska
+Sonographer,29-2032,AZ,Arizona,64,11,44.75,50.0,51.09,48.1,4.0,2026-12-12,https://carejobs.now/occupations/sonographer/arizona
+Sonographer,29-2032,AR,Arkansas,57,0,,,,39.18,,2026-12-12,https://carejobs.now/occupations/sonographer/arkansas
+Sonographer,29-2032,CA,California,205,146,56.18,66.0,78.08,61.79,6.8,2026-12-12,https://carejobs.now/occupations/sonographer/california
+Sonographer,29-2032,CO,Colorado,81,41,46.82,49.79,50.17,52.12,-4.5,2026-12-12,https://carejobs.now/occupations/sonographer/colorado
+Sonographer,29-2032,CT,Connecticut,49,18,47.65,48.15,50.19,49.63,-3.0,2026-12-12,https://carejobs.now/occupations/sonographer/connecticut
+Sonographer,29-2032,DE,Delaware,7,0,,,,47.37,,2026-12-12,https://carejobs.now/occupations/sonographer/delaware
+Sonographer,29-2032,DC,District of Columbia,13,9,49.95,51.33,65.52,53.86,-4.7,2026-12-12,https://carejobs.now/occupations/sonographer/district-of-columbia
+Sonographer,29-2032,FL,Florida,347,89,41.18,43.25,45.57,39.88,8.5,2026-12-12,https://carejobs.now/occupations/sonographer/florida
+Sonographer,29-2032,GA,Georgia,160,15,39.54,43.34,44.73,40.02,8.3,2026-12-12,https://carejobs.now/occupations/sonographer/georgia
+Sonographer,29-2032,HI,Hawaii,22,0,,,,59.82,,2026-12-12,https://carejobs.now/occupations/sonographer/hawaii
+Sonographer,29-2032,ID,Idaho,15,0,,,,48.04,,2026-12-12,https://carejobs.now/occupations/sonographer/idaho
+Sonographer,29-2032,IL,Illinois,170,109,44.81,47.03,49.5,48.4,-2.8,2026-12-12,https://carejobs.now/occupations/sonographer/illinois
+Sonographer,29-2032,IN,Indiana,107,10,48.0,49.35,49.86,40.89,20.7,2026-12-12,https://carejobs.now/occupations/sonographer/indiana
+Sonographer,29-2032,IA,Iowa,60,6,36.84,40.05,43.12,41.58,-3.7,2026-12-12,https://carejobs.now/occupations/sonographer/iowa
+Sonographer,29-2032,KS,Kansas,52,8,43.8,45.67,49.05,46.3,-1.4,2026-12-12,https://carejobs.now/occupations/sonographer/kansas
+Sonographer,29-2032,KY,Kentucky,57,0,,,,43.86,,2026-12-12,https://carejobs.now/occupations/sonographer/kentucky
+Sonographer,29-2032,LA,Louisiana,64,0,,,,38.8,,2026-12-12,https://carejobs.now/occupations/sonographer/louisiana
+Sonographer,29-2032,ME,Maine,46,15,41.39,45.13,46.63,45.78,-1.4,2026-12-12,https://carejobs.now/occupations/sonographer/maine
+Sonographer,29-2032,MD,Maryland,68,38,43.33,45.6,50.28,47.7,-4.4,2026-12-12,https://carejobs.now/occupations/sonographer/maryland
+Sonographer,29-2032,MA,Massachusetts,211,145,47.12,51.88,57.18,51.67,0.4,2026-12-12,https://carejobs.now/occupations/sonographer/massachusetts
+Sonographer,29-2032,MI,Michigan,72,0,,,,39.66,,2026-12-12,https://carejobs.now/occupations/sonographer/michigan
+Sonographer,29-2032,MN,Minnesota,61,40,47.26,49.78,52.97,49.45,0.7,2026-12-12,https://carejobs.now/occupations/sonographer/minnesota
+Sonographer,29-2032,MS,Mississippi,58,0,,,,36.79,,2026-12-12,https://carejobs.now/occupations/sonographer/mississippi
+Sonographer,29-2032,MO,Missouri,132,34,43.2,45.12,47.32,48.14,-6.3,2026-12-12,https://carejobs.now/occupations/sonographer/missouri
+Sonographer,29-2032,MT,Montana,40,9,47.28,49.79,49.79,48.56,2.5,2026-12-12,https://carejobs.now/occupations/sonographer/montana
+Sonographer,29-2032,NE,Nebraska,36,0,,,,39.74,,2026-12-12,https://carejobs.now/occupations/sonographer/nebraska
+Sonographer,29-2032,NV,Nevada,14,5,46.96,49.31,51.0,46.15,6.8,2026-12-12,https://carejobs.now/occupations/sonographer/nevada
+Sonographer,29-2032,NH,New Hampshire,62,14,44.03,48.47,48.62,49.89,-2.8,2026-12-12,https://carejobs.now/occupations/sonographer/new-hampshire
+Sonographer,29-2032,NJ,New Jersey,117,88,42.6,47.33,50.94,49.59,-4.6,2026-12-12,https://carejobs.now/occupations/sonographer/new-jersey
+Sonographer,29-2032,NM,New Mexico,45,0,,,,41.93,,2026-12-12,https://carejobs.now/occupations/sonographer/new-mexico
+Sonographer,29-2032,NY,New York,221,127,44.67,48.24,60.0,49.96,-3.4,2026-12-12,https://carejobs.now/occupations/sonographer/new-york
+Sonographer,29-2032,NC,North Carolina,210,65,42.0,43.91,44.38,41.35,6.2,2026-12-12,https://carejobs.now/occupations/sonographer/north-carolina
+Sonographer,29-2032,ND,North Dakota,23,14,41.5,42.62,47.77,40.55,5.1,2026-12-12,https://carejobs.now/occupations/sonographer/north-dakota
+Sonographer,29-2032,OH,Ohio,166,0,,,,39.84,,2026-12-12,https://carejobs.now/occupations/sonographer/ohio
+Sonographer,29-2032,OK,Oklahoma,51,8,44.72,45.0,45.75,40.23,11.9,2026-12-12,https://carejobs.now/occupations/sonographer/oklahoma
+Sonographer,29-2032,OR,Oregon,37,19,46.26,54.94,59.82,57.8,-4.9,2026-12-12,https://carejobs.now/occupations/sonographer/oregon
+Sonographer,29-2032,PA,Pennsylvania,116,16,41.63,46.58,49.58,39.77,17.1,2026-12-12,https://carejobs.now/occupations/sonographer/pennsylvania
+Sonographer,29-2032,RI,Rhode Island,23,0,,,,44.63,,2026-12-12,https://carejobs.now/occupations/sonographer/rhode-island
+Sonographer,29-2032,SC,South Carolina,91,0,,,,40.04,,2026-12-12,https://carejobs.now/occupations/sonographer/south-carolina
+Sonographer,29-2032,SD,South Dakota,19,13,39.12,40.63,42.0,38.85,4.6,2026-12-12,https://carejobs.now/occupations/sonographer/south-dakota
+Sonographer,29-2032,TN,Tennessee,84,0,,,,38.77,,2026-12-12,https://carejobs.now/occupations/sonographer/tennessee
+Sonographer,29-2032,TX,Texas,270,42,40.5,44.5,48.63,44.51,-0.0,2026-12-12,https://carejobs.now/occupations/sonographer/texas
+Sonographer,29-2032,UT,Utah,25,0,,,,48.13,,2026-12-12,https://carejobs.now/occupations/sonographer/utah
+Sonographer,29-2032,VT,Vermont,37,16,44.52,48.22,50.6,50.05,-3.7,2026-12-12,https://carejobs.now/occupations/sonographer/vermont
+Sonographer,29-2032,VA,Virginia,133,104,43.75,45.67,50.79,45.99,-0.7,2026-12-12,https://carejobs.now/occupations/sonographer/virginia
+Sonographer,29-2032,WA,Washington,111,80,57.75,63.57,69.39,58.34,9.0,2026-12-12,https://carejobs.now/occupations/sonographer/washington
+Sonographer,29-2032,WV,West Virginia,36,0,,,,36.93,,2026-12-12,https://carejobs.now/occupations/sonographer/west-virginia
+Sonographer,29-2032,WI,Wisconsin,77,40,46.02,47.77,51.38,49.08,-2.7,2026-12-12,https://carejobs.now/occupations/sonographer/wisconsin
+Sonographer,29-2032,WY,Wyoming,7,0,,,,48.39,,2026-12-12,https://carejobs.now/occupations/sonographer/wyoming
+Speech-language pathologist,29-1127,AL,Alabama,84,7,46.66,50.0,53.5,35.41,41.2,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/alabama
+Speech-language pathologist,29-1127,AK,Alaska,26,7,55.92,59.74,62.38,49.36,21.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/alaska
+Speech-language pathologist,29-1127,AZ,Arizona,108,18,47.75,51.69,57.69,47.02,9.9,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/arizona
+Speech-language pathologist,29-1127,AR,Arkansas,72,7,50.93,53.75,57.63,40.18,33.8,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/arkansas
+Speech-language pathologist,29-1127,CA,California,614,267,58.34,61.59,69.73,57.2,7.7,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/california
+Speech-language pathologist,29-1127,CO,Colorado,134,53,46.0,50.0,55.0,53.25,-6.1,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/colorado
+Speech-language pathologist,29-1127,CT,Connecticut,65,16,46.8,51.77,55.42,48.13,7.6,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/connecticut
+Speech-language pathologist,29-1127,DE,Delaware,40,12,50.25,58.75,59.0,49.4,18.9,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/delaware
+Speech-language pathologist,29-1127,DC,District of Columbia,9,5,55.93,65.0,72.5,52.59,23.6,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/district-of-columbia
+Speech-language pathologist,29-1127,FL,Florida,445,99,45.57,51.0,57.0,48.07,6.1,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/florida
+Speech-language pathologist,29-1127,GA,Georgia,159,24,47.66,48.44,55.13,46.52,4.1,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/georgia
+Speech-language pathologist,29-1127,HI,Hawaii,21,0,,,,46.9,,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/hawaii
+Speech-language pathologist,29-1127,ID,Idaho,38,7,51.75,54.78,54.78,40.57,35.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/idaho
+Speech-language pathologist,29-1127,IL,Illinois,247,82,45.26,48.15,51.0,45.71,5.3,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/illinois
+Speech-language pathologist,29-1127,IN,Indiana,173,24,45.0,47.25,52.0,42.0,12.5,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/indiana
+Speech-language pathologist,29-1127,IA,Iowa,93,9,41.25,42.25,45.5,38.97,8.4,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/iowa
+Speech-language pathologist,29-1127,KS,Kansas,84,7,45.0,45.94,48.82,38.52,19.3,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/kansas
+Speech-language pathologist,29-1127,KY,Kentucky,106,10,47.88,52.62,56.93,40.17,31.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/kentucky
+Speech-language pathologist,29-1127,LA,Louisiana,62,0,,,,33.46,,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/louisiana
+Speech-language pathologist,29-1127,ME,Maine,37,8,42.17,45.95,50.31,39.74,15.6,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/maine
+Speech-language pathologist,29-1127,MD,Maryland,137,53,46.47,57.5,60.0,47.69,20.6,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/maryland
+Speech-language pathologist,29-1127,MA,Massachusetts,173,74,46.74,51.22,55.06,48.71,5.2,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/massachusetts
+Speech-language pathologist,29-1127,MI,Michigan,164,24,42.92,47.5,50.0,42.84,10.9,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/michigan
+Speech-language pathologist,29-1127,MN,Minnesota,85,46,44.0,47.92,52.5,42.97,11.5,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/minnesota
+Speech-language pathologist,29-1127,MS,Mississippi,39,0,,,,37.56,,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/mississippi
+Speech-language pathologist,29-1127,MO,Missouri,168,21,45.29,47.0,53.5,42.92,9.5,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/missouri
+Speech-language pathologist,29-1127,MT,Montana,31,8,37.43,44.97,53.13,37.86,18.8,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/montana
+Speech-language pathologist,29-1127,NE,Nebraska,60,6,40.94,42.25,46.19,40.55,4.2,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/nebraska
+Speech-language pathologist,29-1127,NV,Nevada,54,11,47.32,54.78,69.2,50.25,9.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/nevada
+Speech-language pathologist,29-1127,NH,New Hampshire,61,17,45.0,51.5,55.0,39.92,29.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/new-hampshire
+Speech-language pathologist,29-1127,NJ,New Jersey,169,97,56.5,62.5,75.0,48.83,28.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/new-jersey
+Speech-language pathologist,29-1127,NM,New Mexico,46,8,47.45,50.0,52.0,47.45,5.4,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/new-mexico
+Speech-language pathologist,29-1127,NY,New York,307,179,46.27,52.5,60.0,48.37,8.5,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/new-york
+Speech-language pathologist,29-1127,NC,North Carolina,204,55,46.5,49.0,54.5,41.57,17.9,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/north-carolina
+Speech-language pathologist,29-1127,ND,North Dakota,18,0,,,,36.17,,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/north-dakota
+Speech-language pathologist,29-1127,OH,Ohio,228,40,49.0,57.5,57.5,44.86,28.2,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/ohio
+Speech-language pathologist,29-1127,OK,Oklahoma,97,8,51.88,55.5,63.13,40.61,36.7,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/oklahoma
+Speech-language pathologist,29-1127,OR,Oregon,51,15,49.65,53.34,58.53,49.35,8.1,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/oregon
+Speech-language pathologist,29-1127,PA,Pennsylvania,209,24,47.18,52.5,61.5,44.69,17.5,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/pennsylvania
+Speech-language pathologist,29-1127,RI,Rhode Island,27,3,39.5,44.0,47.0,50.0,-12.0,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/rhode-island
+Speech-language pathologist,29-1127,SC,South Carolina,108,12,43.25,48.25,55.13,43.52,10.9,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/south-carolina
+Speech-language pathologist,29-1127,SD,South Dakota,34,21,40.25,41.25,42.63,31.58,30.6,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/south-dakota
+Speech-language pathologist,29-1127,TN,Tennessee,130,10,44.25,45.03,53.7,40.69,10.7,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/tennessee
+Speech-language pathologist,29-1127,TX,Texas,509,62,48.75,55.13,65.0,48.03,14.8,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/texas
+Speech-language pathologist,29-1127,UT,Utah,19,7,54.78,54.78,54.78,44.02,24.4,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/utah
+Speech-language pathologist,29-1127,VT,Vermont,26,19,47.5,48.38,51.44,39.47,22.6,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/vermont
+Speech-language pathologist,29-1127,VA,Virginia,214,80,47.88,52.5,58.4,46.27,13.5,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/virginia
+Speech-language pathologist,29-1127,WA,Washington,94,58,54.63,55.88,59.93,50.74,10.1,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/washington
+Speech-language pathologist,29-1127,WV,West Virginia,44,6,48.5,50.0,54.13,38.93,28.4,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/west-virginia
+Speech-language pathologist,29-1127,WI,Wisconsin,135,21,47.75,50.0,56.5,39.9,25.3,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/wisconsin
+Speech-language pathologist,29-1127,WY,Wyoming,20,4,45.42,46.46,49.38,39.44,17.8,2026-12-12,https://carejobs.now/occupations/speech-language-pathologist/wyoming
+Surgical technologist,29-2055,AL,Alabama,53,0,,,,23.76,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/alabama
+Surgical technologist,29-2055,AK,Alaska,20,0,,,,38.65,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/alaska
+Surgical technologist,29-2055,AZ,Arizona,97,16,37.15,38.21,38.21,34.74,10.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/arizona
+Surgical technologist,29-2055,AR,Arkansas,42,0,,,,27.6,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/arkansas
+Surgical technologist,29-2055,CA,California,291,196,38.07,42.19,47.33,39.09,7.9,2026-12-12,https://carejobs.now/occupations/surgical-technologist/california
+Surgical technologist,29-2055,CO,Colorado,86,42,33.98,35.3,38.31,36.41,-3.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/colorado
+Surgical technologist,29-2055,CT,Connecticut,58,31,39.59,42.32,42.89,38.41,10.2,2026-12-12,https://carejobs.now/occupations/surgical-technologist/connecticut
+Surgical technologist,29-2055,DE,Delaware,6,0,,,,29.93,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/delaware
+Surgical technologist,29-2055,DC,District of Columbia,6,0,,,,37.27,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/district-of-columbia
+Surgical technologist,29-2055,FL,Florida,250,48,29.48,31.13,34.24,30.02,3.7,2026-12-12,https://carejobs.now/occupations/surgical-technologist/florida
+Surgical technologist,29-2055,GA,Georgia,140,14,31.51,33.2,33.96,30.77,7.9,2026-12-12,https://carejobs.now/occupations/surgical-technologist/georgia
+Surgical technologist,29-2055,HI,Hawaii,10,0,,,,39.73,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/hawaii
+Surgical technologist,29-2055,ID,Idaho,22,0,,,,34.88,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/idaho
+Surgical technologist,29-2055,IL,Illinois,137,97,29.96,33.15,33.92,31.08,6.7,2026-12-12,https://carejobs.now/occupations/surgical-technologist/illinois
+Surgical technologist,29-2055,IN,Indiana,90,9,31.05,31.05,32.5,30.89,0.5,2026-12-12,https://carejobs.now/occupations/surgical-technologist/indiana
+Surgical technologist,29-2055,IA,Iowa,62,0,,,,29.11,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/iowa
+Surgical technologist,29-2055,KS,Kansas,35,15,30.88,34.67,34.67,29.13,19.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/kansas
+Surgical technologist,29-2055,KY,Kentucky,62,0,,,,29.08,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/kentucky
+Surgical technologist,29-2055,LA,Louisiana,62,0,,,,27.58,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/louisiana
+Surgical technologist,29-2055,ME,Maine,28,6,28.3,29.63,30.82,30.22,-2.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/maine
+Surgical technologist,29-2055,MD,Maryland,62,33,32.5,34.59,36.0,33.16,4.3,2026-12-12,https://carejobs.now/occupations/surgical-technologist/maryland
+Surgical technologist,29-2055,MA,Massachusetts,149,100,37.57,40.41,42.89,38.88,3.9,2026-12-12,https://carejobs.now/occupations/surgical-technologist/massachusetts
+Surgical technologist,29-2055,MI,Michigan,114,5,29.84,42.5,44.0,30.44,39.6,2026-12-12,https://carejobs.now/occupations/surgical-technologist/michigan
+Surgical technologist,29-2055,MN,Minnesota,46,34,37.02,40.82,44.04,38.56,5.9,2026-12-12,https://carejobs.now/occupations/surgical-technologist/minnesota
+Surgical technologist,29-2055,MS,Mississippi,31,0,,,,23.95,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/mississippi
+Surgical technologist,29-2055,MO,Missouri,93,8,34.16,34.19,35.71,29.39,16.3,2026-12-12,https://carejobs.now/occupations/surgical-technologist/missouri
+Surgical technologist,29-2055,MT,Montana,23,4,23.02,24.16,26.59,29.31,-17.6,2026-12-12,https://carejobs.now/occupations/surgical-technologist/montana
+Surgical technologist,29-2055,NE,Nebraska,29,0,,,,30.71,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/nebraska
+Surgical technologist,29-2055,NV,Nevada,20,7,37.24,39.13,40.7,36.29,7.8,2026-12-12,https://carejobs.now/occupations/surgical-technologist/nevada
+Surgical technologist,29-2055,NH,New Hampshire,54,5,37.33,37.33,41.64,36.08,3.5,2026-12-12,https://carejobs.now/occupations/surgical-technologist/new-hampshire
+Surgical technologist,29-2055,NJ,New Jersey,120,96,33.78,35.16,39.84,37.12,-5.3,2026-12-12,https://carejobs.now/occupations/surgical-technologist/new-jersey
+Surgical technologist,29-2055,NM,New Mexico,45,0,,,,24.9,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/new-mexico
+Surgical technologist,29-2055,NY,New York,161,67,31.52,38.0,47.58,38.25,-0.7,2026-12-12,https://carejobs.now/occupations/surgical-technologist/new-york
+Surgical technologist,29-2055,NC,North Carolina,134,39,31.63,31.63,31.63,29.29,8.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/north-carolina
+Surgical technologist,29-2055,ND,North Dakota,27,12,24.0,24.0,31.82,29.63,-19.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/north-dakota
+Surgical technologist,29-2055,OH,Ohio,153,0,,,,30.01,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/ohio
+Surgical technologist,29-2055,OK,Oklahoma,44,0,,,,29.42,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/oklahoma
+Surgical technologist,29-2055,OR,Oregon,73,40,38.53,41.43,44.86,39.13,5.9,2026-12-12,https://carejobs.now/occupations/surgical-technologist/oregon
+Surgical technologist,29-2055,PA,Pennsylvania,166,23,27.6,28.86,33.42,30.14,-4.2,2026-12-12,https://carejobs.now/occupations/surgical-technologist/pennsylvania
+Surgical technologist,29-2055,RI,Rhode Island,15,0,,,,35.64,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/rhode-island
+Surgical technologist,29-2055,SC,South Carolina,107,0,,,,29.89,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/south-carolina
+Surgical technologist,29-2055,SD,South Dakota,21,14,31.38,31.75,32.5,28.79,10.3,2026-12-12,https://carejobs.now/occupations/surgical-technologist/south-dakota
+Surgical technologist,29-2055,TN,Tennessee,75,13,30.13,31.05,34.78,29.1,6.7,2026-12-12,https://carejobs.now/occupations/surgical-technologist/tennessee
+Surgical technologist,29-2055,TX,Texas,287,29,30.0,35.89,39.58,31.35,14.5,2026-12-12,https://carejobs.now/occupations/surgical-technologist/texas
+Surgical technologist,29-2055,UT,Utah,14,0,,,,30.15,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/utah
+Surgical technologist,29-2055,VT,Vermont,11,9,27.0,28.52,30.71,29.17,-2.2,2026-12-12,https://carejobs.now/occupations/surgical-technologist/vermont
+Surgical technologist,29-2055,VA,Virginia,92,70,32.21,37.51,38.93,32.49,15.5,2026-12-12,https://carejobs.now/occupations/surgical-technologist/virginia
+Surgical technologist,29-2055,WA,Washington,94,51,40.91,43.08,48.62,37.15,16.0,2026-12-12,https://carejobs.now/occupations/surgical-technologist/washington
+Surgical technologist,29-2055,WV,West Virginia,54,0,,,,23.61,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/west-virginia
+Surgical technologist,29-2055,WI,Wisconsin,116,58,29.64,33.2,36.9,35.64,-6.8,2026-12-12,https://carejobs.now/occupations/surgical-technologist/wisconsin
+Surgical technologist,29-2055,WY,Wyoming,10,0,,,,28.29,,2026-12-12,https://carejobs.now/occupations/surgical-technologist/wyoming

@@ -1,0 +1,52 @@
+state_code,state,bls_rn_employment_may2025,bls_rn_location_quotient,bls_rn_median_usd_per_hour,open_rn_jobs_on_carejobs,open_rn_jobs_per_1000_employed_rns,posted_rn_median_usd_per_hour,posted_rn_median_vs_bls_pct,hospitals_in_cms_survey,hospitals_in_a_primary_care_or_mental_health_hpsa,hospitals_in_hpsa_pct,nurse_licensure_compact,state_staffing_laws,measured_on,carejobs_page
+AL,Alabama,54340,1.18,37.06,3355,61.74,39.0,5.2,62,8,12.9,member,,2026-12-12,https://carejobs.now/states/alabama
+AK,Alaska,7510,1.06,52.64,534,71.11,53.3,1.3,6,1,16.7,none,mandatory overtime ban,2026-12-12,https://carejobs.now/states/alaska
+AZ,Arizona,73150,1.04,47.84,3255,44.5,45.51,-4.9,54,0,0.0,member,,2026-12-12,https://carejobs.now/states/arizona
+AR,Arkansas,29400,1.04,37.95,1535,52.21,39.0,2.8,38,2,5.3,member,,2026-12-12,https://carejobs.now/states/arkansas
+CA,California,338940,0.86,67.44,9505,28.04,66.97,-0.7,259,11,4.2,none,mandated ratios; icu ratio,2026-12-12,https://carejobs.now/states/california
+CO,Colorado,54490,0.87,48.2,2461,45.16,47.22,-2.0,50,13,26.0,member,staffing committee,2026-12-12,https://carejobs.now/states/colorado
+CT,Connecticut,40110,1.09,49.39,2126,53.0,57.04,15.5,25,0,0.0,member,staffing committee; disclosure; mandatory overtime ban,2026-12-12,https://carejobs.now/states/connecticut
+DE,Delaware,14290,1.36,47.85,645,45.14,54.74,14.4,6,0,0.0,member,,2026-12-12,https://carejobs.now/states/delaware
+DC,District of Columbia,11440,0.75,49.3,556,48.6,52.48,6.5,6,0,0.0,pending,,2026-12-12,https://carejobs.now/states/district-of-columbia
+FL,Florida,229940,1.07,40.48,11460,49.84,42.31,4.5,159,9,5.7,member,,2026-12-12,https://carejobs.now/states/florida
+GA,Georgia,100950,0.95,44.98,6086,60.29,43.0,-4.4,89,20,22.5,member,,2026-12-12,https://carejobs.now/states/georgia
+HI,Hawaii,12940,0.95,65.54,282,21.79,65.63,0.1,11,0,0.0,none,,2026-12-12,https://carejobs.now/states/hawaii
+ID,Idaho,16880,0.91,44.45,573,33.95,43.08,-3.1,15,1,6.7,member,,2026-12-12,https://carejobs.now/states/idaho
+IL,Illinois,138910,1.05,46.15,6510,46.86,44.9,-2.7,109,10,9.2,none,staffing committee; disclosure,2026-12-12,https://carejobs.now/states/illinois
+IN,Indiana,68980,0.99,40.14,3988,57.81,40.63,1.2,77,38,49.4,member,,2026-12-12,https://carejobs.now/states/indiana
+IA,Iowa,34420,1.02,37.8,2446,71.06,38.81,2.7,29,3,10.3,member,,2026-12-12,https://carejobs.now/states/iowa
+KS,Kansas,33800,1.08,38.14,2061,60.98,44.95,17.9,41,8,19.5,member,,2026-12-12,https://carejobs.now/states/kansas
+KY,Kentucky,50300,1.16,38.96,2246,44.65,38.59,-0.9,57,16,28.1,member,,2026-12-12,https://carejobs.now/states/kentucky
+LA,Louisiana,48970,1.16,38.57,2491,50.87,42.5,10.2,69,10,14.5,member,,2026-12-12,https://carejobs.now/states/louisiana
+ME,Maine,16540,1.19,41.82,1060,64.09,44.14,5.5,13,0,0.0,member,,2026-12-12,https://carejobs.now/states/maine
+MD,Maryland,52910,0.88,47.98,2695,50.94,46.0,-4.1,43,5,11.6,member,staffing committee; mandatory overtime ban,2026-12-12,https://carejobs.now/states/maryland
+MA,Massachusetts,88200,1.12,50.27,4879,55.32,56.69,12.8,51,1,2.0,enacted,icu ratio,2026-12-12,https://carejobs.now/states/massachusetts
+MI,Michigan,104950,1.1,45.34,3556,33.88,42.38,-6.5,88,11,12.5,pending,,2026-12-12,https://carejobs.now/states/michigan
+MN,Minnesota,70110,1.09,48.8,2016,28.75,48.53,-0.6,44,15,34.1,none,disclosure; mandatory overtime ban,2026-12-12,https://carejobs.now/states/minnesota
+MS,Mississippi,29060,1.15,37.06,2083,71.68,35.53,-4.1,51,25,49.0,member,,2026-12-12,https://carejobs.now/states/mississippi
+MO,Missouri,76310,1.2,39.32,4985,65.33,40.14,2.1,61,8,13.1,member,,2026-12-12,https://carejobs.now/states/missouri
+MT,Montana,10950,0.99,41,786,71.78,43.57,6.3,9,7,77.8,member,,2026-12-12,https://carejobs.now/states/montana
+NE,Nebraska,24720,1.11,40.74,1228,49.68,43.46,6.7,22,7,31.8,member,,2026-12-12,https://carejobs.now/states/nebraska
+NV,Nevada,27070,0.8,49.84,705,26.04,49.0,-1.7,20,1,5.0,none,,2026-12-12,https://carejobs.now/states/nevada
+NH,New Hampshire,15390,1.04,47.93,1610,104.61,47.0,-1.9,13,0,0.0,member,,2026-12-12,https://carejobs.now/states/new-hampshire
+NJ,New Jersey,92680,0.99,51.2,5197,56.07,53.78,5.0,61,6,9.8,member,disclosure; mandatory overtime ban,2026-12-12,https://carejobs.now/states/new-jersey
+NM,New Mexico,17980,0.95,45.36,1462,81.31,45.0,-0.8,19,8,42.1,member,,2026-12-12,https://carejobs.now/states/new-mexico
+NY,New York,205810,0.98,52.62,6230,30.27,47.5,-9.7,124,0,0.0,none,icu ratio; staffing committee; disclosure; mandatory overtime ban,2026-12-12,https://carejobs.now/states/new-york
+NC,North Carolina,111120,1.03,40.56,5940,53.46,44.38,9.4,76,5,6.6,member,,2026-12-12,https://carejobs.now/states/north-carolina
+ND,North Dakota,11340,1.21,38.81,905,79.81,41.0,5.6,6,2,33.3,member,,2026-12-12,https://carejobs.now/states/north-dakota
+OH,Ohio,143730,1.19,39.67,6422,44.68,39.5,-0.4,114,17,14.9,member,staffing committee,2026-12-12,https://carejobs.now/states/ohio
+OK,Oklahoma,38270,1.03,39.87,2373,62.01,43.37,8.8,62,8,12.9,member,,2026-12-12,https://carejobs.now/states/oklahoma
+OR,Oregon,39730,0.93,62.02,1530,38.51,65.27,5.2,31,2,6.5,none,mandated ratios; staffing committee,2026-12-12,https://carejobs.now/states/oregon
+PA,Pennsylvania,146520,1.11,46.36,6120,41.77,44.83,-3.3,124,4,3.2,member,mandatory overtime ban,2026-12-12,https://carejobs.now/states/pennsylvania
+RI,Rhode Island,10090,0.93,48.39,552,54.71,46.25,-4.4,10,3,30.0,member,disclosure; mandatory overtime ban,2026-12-12,https://carejobs.now/states/rhode-island
+SC,South Carolina,49750,0.99,39.6,3100,62.31,39.75,0.4,49,29,59.2,member,,2026-12-12,https://carejobs.now/states/south-carolina
+SD,South Dakota,14710,1.48,37.53,910,61.86,39.38,4.9,15,9,60.0,member,,2026-12-12,https://carejobs.now/states/south-dakota
+TN,Tennessee,72200,1.01,39.18,3840,53.19,44.37,13.2,72,4,5.6,member,,2026-12-12,https://carejobs.now/states/tennessee
+TX,Texas,271380,0.89,46.14,11283,41.58,45.41,-1.6,251,35,13.9,member,staffing committee; mandatory overtime ban,2026-12-12,https://carejobs.now/states/texas
+UT,Utah,27420,0.73,40.67,522,19.04,44.26,8.8,32,8,25.0,member,,2026-12-12,https://carejobs.now/states/utah
+VT,Vermont,7410,1.12,46.86,620,83.67,48.26,3.0,6,0,0.0,member,disclosure,2026-12-12,https://carejobs.now/states/vermont
+VA,Virginia,77490,0.87,45,4788,61.79,45.84,1.9,68,12,17.6,member,unit formula,2026-12-12,https://carejobs.now/states/virginia
+WA,Washington,69260,0.9,59.71,2631,37.99,65.11,9.0,44,4,9.1,member,staffing committee; mandatory overtime ban,2026-12-12,https://carejobs.now/states/washington
+WV,West Virginia,23430,1.54,38.52,1542,65.81,41.44,7.6,23,1,4.3,member,mandatory overtime ban,2026-12-12,https://carejobs.now/states/west-virginia
+WI,Wisconsin,68060,1.06,45.93,3826,56.22,45.9,-0.1,61,3,4.9,member,,2026-12-12,https://carejobs.now/states/wisconsin
+WY,Wyoming,5330,0.87,40.27,352,66.04,36.61,-9.1,8,4,50.0,member,,2026-12-12,https://carejobs.now/states/wyoming

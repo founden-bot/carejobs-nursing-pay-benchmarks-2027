@@ -1,0 +1,347 @@
+state_code,state,gsa_destination,counties,lodging_2026-10,lodging_2026-11,lodging_2026-12,lodging_2027-01,lodging_2027-02,lodging_2027-03,lodging_2027-04,lodging_2027-05,lodging_2027-06,lodging_2027-07,lodging_2027-08,lodging_2027-09,mie_per_day,weekly_ceiling_jan2027_usd,ceiling_13_weeks_from_2027_01_04_usd,carejobs_page
+AL,Alabama,Birmingham,Jefferson County,135,135,135,135,135,135,135,135,135,135,135,135,80,1505,19565,https://carejobs.now/travel-nurse-stipends/alabama
+AL,Alabama,Gulf Shores,Baldwin County,144,144,144,144,144,177,177,177,221,221,144,144,74,1526,20993,https://carejobs.now/travel-nurse-stipends/alabama
+AL,Alabama,Huntsville,Madison County,146,146,146,146,146,146,146,146,146,146,146,146,74,1540,20020,https://carejobs.now/travel-nurse-stipends/alabama
+AL,Alabama,Mobile,Mobile County,126,126,126,126,126,126,126,126,126,126,126,126,74,1400,18200,https://carejobs.now/travel-nurse-stipends/alabama
+AR,Arkansas,Hot Springs,Garland County,115,115,115,115,115,115,115,115,115,115,115,115,68,1281,16653,https://carejobs.now/travel-nurse-stipends/arkansas
+AZ,Arizona,Grand Canyon / Flagstaff,Yavapai County; Coconino County,152,113,113,113,113,152,152,152,152,152,152,152,80,1351,18928,https://carejobs.now/travel-nurse-stipends/arizona
+AZ,Arizona,Kayenta,Navajo County,147,147,147,147,147,147,147,147,147,147,147,147,74,1547,20111,https://carejobs.now/travel-nurse-stipends/arizona
+AZ,Arizona,Phoenix / Scottsdale,Maricopa County,165,165,165,165,232,232,171,171,122,122,122,165,86,1757,26818,https://carejobs.now/travel-nurse-stipends/arizona
+AZ,Arizona,Sedona,Yavapai County,220,220,220,172,172,282,282,189,189,189,189,220,92,1848,27874,https://carejobs.now/travel-nurse-stipends/arizona
+AZ,Arizona,Tucson,Pima County,154,154,154,208,208,208,154,154,154,154,154,154,80,2016,25992,https://carejobs.now/travel-nurse-stipends/arizona
+CA,California,Antioch / Brentwood / Concord,Contra Costa County,147,147,147,147,147,147,147,147,147,147,147,147,86,1631,21203,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Bakersfield / Ridgecrest,Kern County,164,164,164,164,164,164,164,164,164,164,164,164,74,1666,21658,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Barstow / Ontario / Victorville,San Bernardino County,129,129,129,129,129,129,129,129,129,129,129,129,86,1505,19565,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Death Valley,Inyo County,154,154,154,154,154,154,154,154,154,154,154,154,80,1638,21294,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Eureka / Arcata / McKinleyville,Humboldt County,130,130,130,130,130,130,130,130,181,181,181,130,86,1512,19656,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Fresno,Fresno County,136,136,136,136,136,136,136,136,136,136,136,136,86,1554,20202,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Los Angeles,Los Angeles County; Orange County; Ventura County; San Bernardino County; Kern County,199,199,199,199,199,199,199,199,199,199,199,199,86,1995,25935,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Mammoth Lakes,Mono County,146,146,208,208,208,208,146,146,146,146,146,146,86,2058,26506,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Mill Valley / San Rafael / Novato,Marin County,169,169,169,169,169,169,169,169,169,169,169,169,92,1827,23751,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Monterey,Monterey County,196,196,196,196,209,209,209,209,209,293,293,196,92,2016,27027,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Napa,Napa County,266,266,194,194,194,194,266,266,266,266,266,266,92,2002,26314,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Oakhurst,Madera County,137,137,137,137,137,137,137,137,137,137,137,137,80,1519,19747,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Oakland,Alameda County,152,152,152,152,152,152,152,152,152,152,152,152,92,1708,22204,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Palm Springs,Riverside County,186,186,186,186,192,192,192,141,141,141,141,141,86,1904,25130,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Point Arena / Gualala,Mendocino County,134,134,134,134,134,134,134,134,134,134,134,134,86,1540,20020,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Sacramento,Sacramento County,156,156,156,156,156,156,156,156,156,156,156,156,86,1694,22022,https://carejobs.now/travel-nurse-stipends/california
+CA,California,San Diego,San Diego County,208,208,208,208,208,208,208,208,249,249,208,208,86,2058,26754,https://carejobs.now/travel-nurse-stipends/california
+CA,California,San Francisco,San Francisco County,279,279,279,325,325,325,232,232,232,232,232,279,92,2919,37575,https://carejobs.now/travel-nurse-stipends/california
+CA,California,San Luis Obispo,San Luis Obispo County,170,170,170,170,170,170,170,170,213,213,170,170,86,1792,23296,https://carejobs.now/travel-nurse-stipends/california
+CA,California,San Mateo / Foster City / Belmont,San Mateo County,217,217,194,194,194,194,194,194,194,194,194,217,86,1960,25480,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Santa Barbara,Santa Barbara County,214,214,214,214,214,214,214,214,214,277,277,214,92,2142,27846,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Santa Cruz,Santa Cruz County,149,149,149,149,149,149,149,149,181,181,181,149,86,1645,21385,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Santa Monica,Los Angeles County,283,283,283,283,283,283,283,283,283,283,283,283,92,2625,34125,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Santa Rosa,Sonoma County,163,163,163,163,163,163,163,163,163,163,163,163,86,1743,22659,https://carejobs.now/travel-nurse-stipends/california
+CA,California,South Lake Tahoe,El Dorado County,198,198,262,262,262,262,168,168,198,198,198,198,86,2436,31292,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Stockton,San Joaquin County,137,137,137,137,137,137,137,137,137,137,137,137,74,1477,19201,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Sunnyvale / Palo Alto / San Jose,Santa Clara County,218,218,218,218,218,218,218,218,218,218,218,218,92,2170,28210,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Tahoe City,Placer County,132,132,132,132,132,132,132,132,132,132,132,132,86,1526,19838,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Truckee,Nevada County,148,148,178,178,178,151,151,151,174,174,174,174,86,1848,23079,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Visalia,Tulare County,136,136,136,136,136,136,136,136,136,136,136,136,80,1512,19656,https://carejobs.now/travel-nurse-stipends/california
+CA,California,West Sacramento / Davis,Yolo County,148,148,148,148,148,148,148,148,148,148,148,148,80,1596,20748,https://carejobs.now/travel-nurse-stipends/california
+CA,California,Yosemite National Park,Mariposa County,184,184,212,212,212,212,212,184,184,184,184,184,86,2086,27118,https://carejobs.now/travel-nurse-stipends/california
+CO,Colorado,Aspen,Pitkin County,173,173,419,419,419,419,217,217,217,217,217,217,92,3577,45693,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Boulder / Broomfield,Broomfield County; Boulder County,173,125,125,125,125,125,125,173,173,173,173,173,80,1435,18655,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Colorado Springs,El Paso County,128,128,128,128,128,128,128,128,176,176,176,128,86,1498,19474,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Cortez,Montezuma County,140,113,113,113,113,113,113,140,140,140,140,140,74,1309,17017,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Crested Butte / Gunnison,Gunnison County,179,150,150,150,150,150,140,140,179,179,179,179,86,1652,21436,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Denver / Aurora,Jefferson County; Arapahoe County; Adams County; Denver County,227,170,170,170,170,170,227,227,227,227,227,227,92,1834,24070,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Douglas,Douglas County,113,113,113,113,113,113,113,113,139,139,139,113,80,1351,17563,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Durango,La Plata County,122,122,122,122,122,122,122,122,190,190,190,190,80,1414,18382,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Fort Collins / Loveland,Larimer County,120,120,120,120,120,120,120,120,157,157,157,120,80,1400,18200,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Grand Lake,Grand County,152,152,182,182,182,182,128,128,152,152,152,152,86,1876,24172,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Montrose,Montrose County,194,143,143,143,143,143,143,143,194,194,194,194,74,1519,19747,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Silverthorne / Breckenridge,Summit County,164,164,296,296,296,296,164,164,164,164,164,164,92,2716,34780,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Steamboat Springs,Routt County,135,135,299,299,299,299,126,126,188,188,188,188,92,2737,34889,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Telluride,San Miguel County,186,186,367,367,367,367,186,186,186,186,186,186,92,3213,41045,https://carejobs.now/travel-nurse-stipends/colorado
+CO,Colorado,Vail,Eagle County,205,205,417,417,417,417,205,205,205,205,205,205,92,3563,45471,https://carejobs.now/travel-nurse-stipends/colorado
+CT,Connecticut,Bridgeport / Danbury,Fairfield County,156,156,156,156,156,156,156,156,156,156,156,156,86,1694,22022,https://carejobs.now/travel-nurse-stipends/connecticut
+CT,Connecticut,Hartford,Hartford County,146,146,146,146,146,146,146,146,146,146,146,146,80,1582,20566,https://carejobs.now/travel-nurse-stipends/connecticut
+CT,Connecticut,New Haven,New Haven County,132,132,132,132,132,132,132,132,132,132,132,132,80,1484,19292,https://carejobs.now/travel-nurse-stipends/connecticut
+CT,Connecticut,New London / Groton,New London County,149,149,149,149,149,149,149,149,149,149,149,149,86,1645,21385,https://carejobs.now/travel-nurse-stipends/connecticut
+DC,District of Columbia,District of Columbia,District of Columbia County; Fairfax County; Prince George's County; Montgomery County; Fairfax City; Falls Church County; Arlington County; Alexandria County,287,203,203,203,203,295,295,295,295,192,192,287,92,2065,30065,https://carejobs.now/travel-nurse-stipends/district-of-columbia
+DE,Delaware,Lewes,Sussex County,126,126,126,126,126,126,126,126,216,216,216,126,74,1400,18200,https://carejobs.now/travel-nurse-stipends/delaware
+DE,Delaware,Wilmington,New Castle County,127,127,127,127,127,127,127,127,127,127,127,127,74,1407,18291,https://carejobs.now/travel-nurse-stipends/delaware
+FL,Florida,Boca Raton / Delray Beach / Jupiter,Palm Beach County; Hendry County,186,186,186,265,265,265,265,157,157,157,157,157,86,2457,31941,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Bradenton,Manatee County,157,157,157,157,237,237,151,151,151,151,151,151,80,1659,26263,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Cocoa Beach,Brevard County,166,166,166,166,212,212,166,166,166,166,166,166,74,1680,24554,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Daytona Beach,Volusia County,128,128,128,158,158,158,158,138,138,138,128,128,80,1666,21658,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Fort Lauderdale,Broward County,180,180,180,232,232,232,232,150,150,150,150,150,86,2226,28938,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Fort Myers,Lee County,141,141,141,213,213,213,213,141,141,141,141,141,80,2051,26663,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Fort Walton Beach / De Funiak Springs,Walton County; Okaloosa County,171,113,113,113,113,190,190,190,274,274,171,171,86,1393,20804,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Gulf Breeze,Santa Rosa County,131,131,131,131,131,164,164,164,210,210,131,131,74,1435,19810,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Key West,Monroe County,279,279,383,383,452,452,452,267,267,267,267,267,86,3283,47026,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Miami,Miami/Dade County,151,151,219,219,244,244,194,194,151,151,151,151,92,2177,29676,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Naples,Collier County,170,170,267,267,326,326,326,170,170,170,170,170,80,2429,35294,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Orlando,Orange County,145,145,145,178,178,178,145,145,145,145,145,145,80,1806,23346,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Panama City,Bay County,115,115,115,115,115,149,149,149,195,195,115,115,80,1365,18935,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Pensacola,Escambia County,127,127,127,127,127,154,154,154,188,188,127,127,74,1407,19236,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Punta Gorda,Charlotte County,127,127,127,127,202,202,127,127,127,127,127,127,74,1407,22716,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Sarasota,Sarasota County,146,146,146,146,205,205,205,131,131,131,131,131,86,1624,24829,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Sebring,Highlands County,148,148,148,148,236,236,148,148,148,148,148,148,74,1554,25394,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,St. Augustine,St. Johns County,157,157,178,178,178,178,157,157,157,157,157,157,80,1806,23394,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Stuart,Martin County,154,154,154,154,238,238,154,154,154,154,154,154,80,1638,26250,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Tallahassee,Leon County,113,113,113,138,138,138,138,113,113,113,113,113,80,1526,19838,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Tampa / St. Petersburg,Hillsborough County; Pinellas County,155,155,155,155,212,212,212,155,155,155,155,155,80,1645,24976,https://carejobs.now/travel-nurse-stipends/florida
+FL,Florida,Vero Beach,Indian River County,181,181,259,259,259,259,259,181,181,181,181,181,74,2331,30303,https://carejobs.now/travel-nurse-stipends/florida
+GA,Georgia,Athens,Clarke County,154,154,154,154,154,154,154,154,154,154,154,154,74,1596,20748,https://carejobs.now/travel-nurse-stipends/georgia
+GA,Georgia,Atlanta,DeKalb County; Fulton County,188,188,188,207,207,207,188,188,188,188,188,188,86,2051,26587,https://carejobs.now/travel-nurse-stipends/georgia
+GA,Georgia,Augusta,Richmond County,131,131,131,131,131,131,131,113,113,131,131,131,74,1435,18655,https://carejobs.now/travel-nurse-stipends/georgia
+GA,Georgia,Jekyll Island / Brunswick,Glynn County,176,176,176,176,176,230,230,230,230,230,176,176,86,1834,25732,https://carejobs.now/travel-nurse-stipends/georgia
+GA,Georgia,Marietta,Cobb County,131,131,131,131,131,131,131,131,131,131,131,131,74,1435,18655,https://carejobs.now/travel-nurse-stipends/georgia
+GA,Georgia,Savannah,Chatham County,153,153,153,153,153,186,186,153,153,153,153,153,80,1631,22358,https://carejobs.now/travel-nurse-stipends/georgia
+IA,Iowa,Dallas,Dallas County,117,117,117,117,117,117,117,117,117,117,117,117,80,1379,17927,https://carejobs.now/travel-nurse-stipends/iowa
+IA,Iowa,Des Moines,Polk County,122,122,122,122,122,122,122,122,122,122,122,122,80,1414,18382,https://carejobs.now/travel-nurse-stipends/iowa
+ID,Idaho,Boise,Ada County,201,176,176,176,176,176,176,176,201,201,201,201,86,1834,23842,https://carejobs.now/travel-nurse-stipends/idaho
+ID,Idaho,Coeur d'Alene,Kootenai County,148,148,148,148,148,148,148,148,227,227,227,148,74,1554,20202,https://carejobs.now/travel-nurse-stipends/idaho
+ID,Idaho,Sun Valley / Ketchum,Blaine County; Elmore County,184,184,316,316,316,316,183,183,293,293,293,293,80,2772,35504,https://carejobs.now/travel-nurse-stipends/idaho
+IL,Illinois,Bolingbrook / Romeoville / Lemont,Will County,119,119,119,119,119,119,119,119,119,119,119,119,74,1351,17563,https://carejobs.now/travel-nurse-stipends/illinois
+IL,Illinois,Chicago,Lake County; Cook County,232,232,148,148,148,148,238,238,238,213,213,232,92,1680,22200,https://carejobs.now/travel-nurse-stipends/illinois
+IL,Illinois,East St. Louis / O'Fallon / Fairview Heights,St. Clair County,156,156,156,156,156,156,156,156,156,156,156,156,86,1694,22022,https://carejobs.now/travel-nurse-stipends/illinois
+IL,Illinois,Oakbrook Terrace,DuPage County,123,123,123,123,123,123,123,123,123,123,123,123,80,1421,18473,https://carejobs.now/travel-nurse-stipends/illinois
+IN,Indiana,Bloomington,Monroe County,121,121,121,121,121,121,121,154,154,154,154,121,74,1365,17745,https://carejobs.now/travel-nurse-stipends/indiana
+IN,Indiana,Indianapolis / Carmel,Hamilton County; Marion County,140,140,140,140,140,140,140,140,140,140,140,140,80,1540,20020,https://carejobs.now/travel-nurse-stipends/indiana
+IN,Indiana,Lafayette / West Lafayette,Tippecanoe County,132,132,132,132,132,132,132,132,132,132,132,132,74,1442,18746,https://carejobs.now/travel-nurse-stipends/indiana
+KS,Kansas,Kansas City / Overland Park,Leavenworth County; Wyandotte County; Johnson County,139,139,139,139,139,139,139,139,139,139,139,139,80,1533,19929,https://carejobs.now/travel-nurse-stipends/kansas
+KY,Kentucky,Boone,Boone County,119,119,119,119,119,119,119,119,119,119,119,119,68,1309,17017,https://carejobs.now/travel-nurse-stipends/kentucky
+KY,Kentucky,Kenton,Kenton County,170,170,170,170,170,170,170,170,170,170,170,170,86,1792,23296,https://carejobs.now/travel-nurse-stipends/kentucky
+KY,Kentucky,Lexington,Fayette County,125,125,125,125,125,125,125,125,125,125,125,125,80,1435,18655,https://carejobs.now/travel-nurse-stipends/kentucky
+KY,Kentucky,Louisville,Jefferson County,180,132,132,132,185,185,185,185,158,158,158,180,80,1484,22631,https://carejobs.now/travel-nurse-stipends/kentucky
+LA,Louisiana,Alexandria / Leesville / Natchitoches,Jeff n Davis Parish; Vernon Parish; Allen Parish; Natchitoches Parish; Rapides Parish,118,118,118,118,118,118,118,118,118,118,118,118,68,1302,16926,https://carejobs.now/travel-nurse-stipends/louisiana
+LA,Louisiana,New Orleans,Jefferson Parish; Orleans Parish,162,162,162,162,188,188,188,188,138,138,138,162,80,1694,23660,https://carejobs.now/travel-nurse-stipends/louisiana
+MA,Massachusetts,Andover,Essex County,137,137,137,137,137,137,137,137,137,137,137,137,80,1519,19747,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Boston / Cambridge,Suffolk County; Middlesex County,365,213,213,213,213,305,305,305,305,305,305,365,92,2135,30975,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Burlington / Woburn,Middlesex County,187,152,152,152,152,152,152,187,187,187,187,187,86,1666,21658,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Falmouth,Barnstable County,138,138,138,138,138,138,138,138,247,247,247,138,86,1568,20384,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Hyannis,Barnstable County,131,131,131,131,131,131,131,131,131,220,220,131,92,1561,20293,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Martha's Vineyard,Dukes County,199,199,199,199,199,199,199,199,473,473,473,473,92,2037,26481,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Nantucket,Nantucket County,171,171,171,171,171,171,171,171,487,487,487,487,92,1841,23933,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Northampton,Hampshire County,157,157,157,157,157,157,157,157,157,157,157,157,80,1659,21567,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Pittsfield,Berkshire County,142,142,142,142,142,142,142,142,142,188,188,142,86,1596,20748,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Plymouth / Taunton / New Bedford,Plymouth County; Bristol County,127,127,127,127,127,127,127,127,127,127,127,127,80,1449,18837,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Quincy,Norfolk County,190,146,146,146,146,146,146,190,190,190,190,190,80,1582,20566,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Springfield,Hampden County,131,131,131,131,131,131,131,131,131,131,131,131,74,1435,18655,https://carejobs.now/travel-nurse-stipends/massachusetts
+MA,Massachusetts,Worcester,Worcester County,140,140,140,140,140,140,140,140,140,140,140,140,80,1540,20020,https://carejobs.now/travel-nurse-stipends/massachusetts
+MD,Maryland,Aberdeen / Bel Air / Belcamp,Harford County,117,117,117,117,117,117,117,117,117,117,117,117,74,1337,17381,https://carejobs.now/travel-nurse-stipends/maryland
+MD,Maryland,Annapolis,Anne Arundel County,169,130,130,130,130,130,130,169,169,169,169,169,80,1470,19110,https://carejobs.now/travel-nurse-stipends/maryland
+MD,Maryland,Baltimore City,Baltimore City,166,166,166,166,166,166,166,166,166,166,166,166,86,1764,22932,https://carejobs.now/travel-nurse-stipends/maryland
+MD,Maryland,Cambridge / St. Michaels,Dorchester County; Talbot County,147,147,147,147,147,147,147,147,195,195,195,147,80,1589,20657,https://carejobs.now/travel-nurse-stipends/maryland
+MD,Maryland,Centreville,Queen Annes County,164,127,127,127,127,127,127,164,164,164,164,164,74,1407,18291,https://carejobs.now/travel-nurse-stipends/maryland
+MD,Maryland,Columbia,Howard County,116,116,116,116,116,116,116,116,116,116,116,116,86,1414,18382,https://carejobs.now/travel-nurse-stipends/maryland
+MD,Maryland,Ocean City,Worcester County,115,115,115,115,115,115,115,115,306,306,306,115,80,1365,17745,https://carejobs.now/travel-nurse-stipends/maryland
+ME,Maine,Bar Harbor / Rockport,Hancock County; Knox County,276,137,137,137,137,137,137,212,212,320,320,276,92,1603,20839,https://carejobs.now/travel-nurse-stipends/maine
+ME,Maine,Kennebunk / Kittery / Sanford,York County,184,130,130,130,130,130,130,130,130,229,229,184,86,1512,19656,https://carejobs.now/travel-nurse-stipends/maine
+ME,Maine,Portland,Cumberland County; Sagadahoc County,216,119,119,119,119,119,119,119,216,216,216,216,80,1393,18109,https://carejobs.now/travel-nurse-stipends/maine
+MI,Michigan,Ann Arbor,Washtenaw County,140,140,140,140,140,140,140,140,140,140,140,140,80,1540,20020,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Detroit,Wayne County,160,160,160,160,160,160,160,160,160,160,160,160,74,1638,21294,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Grand Rapids,Kent County,120,120,120,120,120,120,120,120,120,120,120,120,80,1400,18200,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Holland,Ottawa County,118,118,118,118,118,118,118,158,158,158,158,118,74,1344,17472,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Mackinac Island,Mackinac County,142,122,122,122,122,122,122,122,122,197,197,142,86,1456,18928,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Midland,Midland County,138,138,138,138,138,138,138,138,138,138,138,138,74,1484,19292,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Muskegon,Muskegon County,113,113,113,113,113,113,113,113,157,157,157,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Petoskey,Emmet County,179,123,123,123,123,123,123,123,230,230,230,179,86,1463,19019,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Pontiac / Auburn Hills,Oakland County,120,120,120,120,120,120,120,120,120,120,120,120,80,1400,18200,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,South Haven,Van Buren County,113,113,113,113,113,113,113,113,148,148,148,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/michigan
+MI,Michigan,Traverse City,Grand Traverse County,158,134,134,134,134,134,134,134,134,235,235,158,80,1498,19474,https://carejobs.now/travel-nurse-stipends/michigan
+MN,Minnesota,Duluth,St Louis County,220,159,159,159,159,159,159,159,220,220,220,220,86,1715,22295,https://carejobs.now/travel-nurse-stipends/minnesota
+MN,Minnesota,Minneapolis / St. Paul,Ramsey County; Hennepin County,153,153,153,153,153,153,153,153,153,153,153,153,92,1715,22295,https://carejobs.now/travel-nurse-stipends/minnesota
+MN,Minnesota,Rochester,Olmsted County,139,139,139,139,139,139,139,139,139,139,139,139,80,1533,19929,https://carejobs.now/travel-nurse-stipends/minnesota
+MO,Missouri,Kansas City,Jackson County; Cass County; Platte County; Clay County,139,139,139,139,139,139,139,139,139,139,139,139,80,1533,19929,https://carejobs.now/travel-nurse-stipends/missouri
+MO,Missouri,St. Louis,St. Louis County; St. Louis City; St. Charles County,156,156,156,156,156,156,156,156,156,156,156,156,86,1694,22022,https://carejobs.now/travel-nurse-stipends/missouri
+MS,Mississippi,Oxford,Lafayette County,146,146,146,146,146,146,146,146,146,146,146,146,68,1498,19474,https://carejobs.now/travel-nurse-stipends/mississippi
+MS,Mississippi,Southaven,DeSoto County,132,132,132,132,132,132,132,132,132,132,132,132,68,1400,18200,https://carejobs.now/travel-nurse-stipends/mississippi
+MS,Mississippi,Starkville,Oktibbeha County,133,133,133,133,133,133,133,133,133,133,133,133,68,1407,18291,https://carejobs.now/travel-nurse-stipends/mississippi
+MT,Montana,Big Sky / West Yellowstone/Gardiner,Park County; Gallatin County,169,169,169,169,169,169,169,169,326,326,326,326,80,1743,22659,https://carejobs.now/travel-nurse-stipends/montana
+MT,Montana,Helena,Lewis & Clark County,140,140,140,140,140,140,140,140,140,140,140,140,74,1498,19474,https://carejobs.now/travel-nurse-stipends/montana
+MT,Montana,Kalispell/Whitefish,Flathead County,126,126,126,126,126,126,126,126,126,244,244,244,80,1442,18746,https://carejobs.now/travel-nurse-stipends/montana
+MT,Montana,Missoula,Missoula County,135,135,135,135,135,135,135,135,199,199,199,199,74,1463,19019,https://carejobs.now/travel-nurse-stipends/montana
+NC,North Carolina,Asheville,Buncombe County,145,145,145,125,125,125,125,125,125,125,125,125,80,1435,18655,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Atlantic Beach / Morehead City,Carteret County,141,123,123,123,123,123,123,178,178,178,178,141,74,1379,17927,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Chapel Hill,Orange County,153,153,153,153,153,153,153,153,153,153,153,153,80,1631,21203,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Charlotte,Mecklenburg County,143,143,143,143,143,143,143,143,143,143,143,143,80,1561,20293,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Durham,Durham County,124,124,124,124,124,124,124,124,124,124,124,124,74,1386,18018,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Fayetteville,Cumberland County,129,129,129,129,129,129,129,129,129,129,129,129,68,1379,17927,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Greensboro,Guilford County,130,116,116,116,116,116,130,130,130,130,130,130,74,1330,17346,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Kill Devil Hills,Dare County,166,120,120,120,120,120,190,190,267,267,267,166,74,1358,17934,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Raleigh,Wake County,142,142,142,142,142,142,142,142,142,142,142,142,74,1512,19656,https://carejobs.now/travel-nurse-stipends/north-carolina
+NC,North Carolina,Wilmington,New Hanover County,144,113,113,113,113,145,145,145,170,170,144,144,74,1309,18137,https://carejobs.now/travel-nurse-stipends/north-carolina
+NE,Nebraska,Omaha,Douglas County,128,128,128,128,128,128,128,128,128,128,128,128,80,1456,18928,https://carejobs.now/travel-nurse-stipends/nebraska
+NH,New Hampshire,Concord,Merrimack County,127,127,127,127,127,127,127,127,127,127,127,127,74,1407,18291,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NH,New Hampshire,Conway,Carroll County,168,131,131,131,131,131,131,131,168,168,168,168,80,1477,19201,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NH,New Hampshire,Durham,Strafford County,127,127,127,127,127,127,127,127,156,156,156,127,74,1407,18291,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NH,New Hampshire,Laconia,Belknap County,191,145,145,145,145,145,145,145,191,191,191,191,74,1533,19929,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NH,New Hampshire,Lebanon / Lincoln / West Lebanon,Grafton County,186,150,150,150,150,150,150,150,186,186,186,186,74,1568,20384,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NH,New Hampshire,Manchester,Hillsborough County,136,136,136,136,136,136,136,136,136,136,136,136,74,1470,19110,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NH,New Hampshire,Portsmouth,Rockingham County,186,129,129,129,129,129,129,129,186,186,186,186,74,1421,18473,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NJ,New Jersey,Cherry Hill / Moorestown,Camden County; Burlington County,115,115,115,115,115,115,115,115,115,115,115,115,80,1365,17745,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Eatontown / Freehold,Monmouth County,148,148,148,148,148,148,148,148,148,148,148,148,86,1638,21294,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Edison / Piscataway,Middlesex County,123,123,123,123,123,123,123,123,123,123,123,123,80,1421,18473,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Flemington,Hunterdon County,128,128,128,128,128,128,128,128,128,128,128,128,80,1456,18928,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Newark,Hudson County; Essex County; Bergen County; Passaic County,175,175,175,164,164,164,164,164,164,164,164,175,86,1750,22750,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Parsippany,Morris County,148,148,148,148,148,148,148,148,148,148,148,148,80,1596,20748,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Princeton / Trenton,Mercer County,151,151,151,151,151,151,151,151,151,151,151,151,86,1659,21567,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Somerset,Somerset County,147,147,147,147,147,147,147,147,147,147,147,147,80,1589,20657,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Springfield / Cranford / New Providence,Union County,141,141,141,141,141,141,141,141,141,141,141,141,80,1547,20111,https://carejobs.now/travel-nurse-stipends/new-jersey
+NJ,New Jersey,Toms River,Ocean County,169,169,169,169,169,169,169,169,217,217,217,169,74,1701,22113,https://carejobs.now/travel-nurse-stipends/new-jersey
+NM,New Mexico,Albuquerque,Bernalillo County,208,208,208,208,208,208,154,154,154,154,154,154,80,2016,25992,https://carejobs.now/travel-nurse-stipends/new-mexico
+NM,New Mexico,Carlsbad,Eddy County,164,164,164,164,164,164,164,164,164,164,164,164,74,1666,21658,https://carejobs.now/travel-nurse-stipends/new-mexico
+NM,New Mexico,Santa Fe,Santa Fe County,175,148,148,129,129,175,175,175,175,175,175,175,80,1463,20629,https://carejobs.now/travel-nurse-stipends/new-mexico
+NM,New Mexico,Taos,Taos County,128,128,128,128,128,128,128,128,128,128,128,128,74,1414,18382,https://carejobs.now/travel-nurse-stipends/new-mexico
+NV,Nevada,Incline Village / Reno / Sparks,Washoe County,156,156,156,156,156,156,156,156,183,183,183,156,80,1652,21476,https://carejobs.now/travel-nurse-stipends/nevada
+NV,Nevada,Las Vegas,Clark County,147,147,147,173,173,173,120,120,120,120,120,147,86,1813,23357,https://carejobs.now/travel-nurse-stipends/nevada
+NY,New York,Albany,Albany County,133,133,133,133,133,133,133,133,133,133,133,133,86,1533,19929,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Binghamton,Broome County,127,127,127,127,127,127,127,127,127,127,127,127,74,1407,18291,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Buffalo,Erie County,144,144,144,144,144,144,144,144,144,144,144,144,80,1568,20384,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Floral Park / Garden City / Great Neck,Nassau County,172,172,172,172,172,172,172,172,172,172,172,172,86,1806,23478,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Glens Falls,Warren County,121,121,121,121,121,121,121,121,121,195,195,121,86,1449,18837,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Ithaca,Tompkins County,145,145,145,145,145,145,145,145,145,145,145,145,80,1575,20475,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Kingston,Ulster County,141,141,141,141,141,141,141,141,141,141,141,141,86,1589,20657,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Lake Placid,Essex County,170,170,170,170,170,145,145,145,145,225,225,170,86,1792,22421,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,New York City,Manhattan County; Staten Island County; Bronx County; Queens County; Kings County,358,358,358,189,189,296,296,296,296,250,250,358,92,1967,29316,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Niagara Falls,Niagara County,113,113,113,113,113,113,113,113,148,148,148,113,80,1351,17563,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Nyack / Palisades,Rockland County,134,134,134,134,134,134,134,134,134,134,134,134,80,1498,19474,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Poughkeepsie,Dutchess County,124,124,124,124,124,124,124,124,124,124,124,124,80,1428,18564,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Riverhead / Ronkonkoma / Melville,Suffolk County,163,163,163,163,163,163,163,163,163,163,163,163,86,1743,22659,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Rochester,Monroe County,136,136,136,136,136,136,136,136,136,136,136,136,80,1512,19656,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Saratoga Springs / Schenectady,Schenectady County; Saratoga County,137,137,137,137,137,137,137,137,137,219,219,137,80,1519,19747,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Syracuse / Oswego,Onondaga County; Oswego County,136,136,136,136,136,136,136,136,136,136,136,136,80,1512,19656,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Tarrytown / White Plains / New Rochelle,Westchester County,168,168,168,168,168,168,168,168,168,168,168,168,92,1820,23660,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,Troy,Rensselaer County,129,129,129,129,129,129,129,129,129,129,129,129,80,1463,19019,https://carejobs.now/travel-nurse-stipends/new-york
+NY,New York,West Point,Orange County,129,129,129,129,129,129,129,129,129,129,129,129,80,1463,19019,https://carejobs.now/travel-nurse-stipends/new-york
+OH,Ohio,Cincinnati,Hamilton County; Clermont County,170,170,170,170,170,170,170,170,170,170,170,170,86,1792,23296,https://carejobs.now/travel-nurse-stipends/ohio
+OH,Ohio,Cleveland,Cuyahoga County,167,167,167,167,167,167,167,167,167,167,167,167,80,1729,22477,https://carejobs.now/travel-nurse-stipends/ohio
+OH,Ohio,Columbus,Franklin County,138,138,138,138,138,138,138,138,138,138,138,138,80,1526,19838,https://carejobs.now/travel-nurse-stipends/ohio
+OH,Ohio,Dayton / Fairborn,Greene County; Montgomery County,120,120,120,120,120,120,120,120,120,120,120,120,74,1358,17654,https://carejobs.now/travel-nurse-stipends/ohio
+OH,Ohio,Hamilton,Butler County; Warren County,131,131,131,131,131,131,131,131,131,131,131,131,74,1435,18655,https://carejobs.now/travel-nurse-stipends/ohio
+OH,Ohio,Sandusky,Erie County,120,120,127,127,127,127,127,127,174,174,174,120,68,1365,17745,https://carejobs.now/travel-nurse-stipends/ohio
+OK,Oklahoma,Oklahoma City,Oklahoma County,121,121,121,121,121,121,121,121,121,121,121,121,80,1407,18291,https://carejobs.now/travel-nurse-stipends/oklahoma
+OR,Oregon,Beaverton,Washington County,138,138,138,138,138,138,138,138,138,138,138,138,80,1526,19838,https://carejobs.now/travel-nurse-stipends/oregon
+OR,Oregon,Bend,Deschutes County,154,123,123,123,123,123,123,123,195,195,195,154,86,1463,19019,https://carejobs.now/travel-nurse-stipends/oregon
+OR,Oregon,Clackamas,Clackamas County,137,137,137,137,137,137,137,137,137,137,137,137,80,1519,19747,https://carejobs.now/travel-nurse-stipends/oregon
+OR,Oregon,Eugene / Florence,Lane County,146,146,146,146,146,146,146,146,202,202,146,146,80,1582,20566,https://carejobs.now/travel-nurse-stipends/oregon
+OR,Oregon,Lincoln City,Lincoln County,127,127,127,127,127,127,127,127,127,178,178,127,92,1533,19929,https://carejobs.now/travel-nurse-stipends/oregon
+OR,Oregon,Portland,Multnomah County,161,161,161,161,161,161,161,161,161,161,161,161,86,1729,22477,https://carejobs.now/travel-nurse-stipends/oregon
+OR,Oregon,Seaside,Clatsop County,145,145,145,145,145,145,145,145,145,237,237,145,86,1617,21021,https://carejobs.now/travel-nurse-stipends/oregon
+PA,Pennsylvania,Bucks,Bucks County,121,121,121,121,121,121,121,121,121,121,121,121,80,1407,18291,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Chester / Radnor / Essington,Delaware County,129,129,129,129,129,129,129,129,129,129,129,129,80,1463,19019,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Gettysburg,Adams County,120,120,120,120,120,120,120,120,120,120,120,120,68,1316,17108,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Harrisburg,Dauphin County,129,129,129,129,129,129,129,129,129,129,129,129,74,1421,18473,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Hershey,Dauphin County,151,151,151,151,151,151,151,151,207,207,207,151,80,1617,21021,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Lancaster,Lancaster County,125,125,125,125,125,125,125,125,125,125,125,125,74,1393,18109,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Malvern / Frazer / Berwyn,Chester County,132,132,132,132,132,132,132,132,132,132,132,132,80,1484,19292,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Montgomery,Montgomery County,129,129,129,129,129,129,129,129,129,129,129,129,80,1463,19019,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Philadelphia,Philadelphia County,227,227,185,185,185,185,185,185,185,174,174,227,92,1939,25207,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Pittsburgh,Allegheny County,144,144,144,144,144,144,144,144,144,144,144,144,80,1568,20384,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,Reading,Berks County,122,122,122,122,122,122,122,122,122,122,122,122,74,1372,17836,https://carejobs.now/travel-nurse-stipends/pennsylvania
+PA,Pennsylvania,State College,Centre County,132,132,132,132,132,132,132,132,132,132,132,132,74,1442,18746,https://carejobs.now/travel-nurse-stipends/pennsylvania
+RI,Rhode Island,Jamestown / Middletown / Newport,Newport County,236,150,150,150,150,150,150,150,274,274,274,236,80,1610,20930,https://carejobs.now/travel-nurse-stipends/rhode-island
+RI,Rhode Island,Providence / Bristol,Providence County; Bristol County,161,161,161,161,161,161,161,161,161,161,161,161,80,1687,21931,https://carejobs.now/travel-nurse-stipends/rhode-island
+SC,South Carolina,Charleston,Dorchester County; Berkeley County; Charleston County,244,218,218,218,218,288,288,288,244,244,244,244,92,2170,30660,https://carejobs.now/travel-nurse-stipends/south-carolina
+SC,South Carolina,Columbia,Richland County; Lexington County,115,115,115,115,115,115,115,115,115,115,115,115,74,1323,17199,https://carejobs.now/travel-nurse-stipends/south-carolina
+SC,South Carolina,Hilton Head,Beaufort County,171,132,132,132,132,132,207,207,226,226,226,171,80,1484,19592,https://carejobs.now/travel-nurse-stipends/south-carolina
+SC,South Carolina,Myrtle Beach,Horry County,135,113,113,113,113,147,147,147,202,202,202,135,74,1309,18207,https://carejobs.now/travel-nurse-stipends/south-carolina
+SD,South Dakota,Deadwood / Spearfish,Lawrence County,113,113,113,113,113,113,113,113,168,168,168,168,80,1351,17563,https://carejobs.now/travel-nurse-stipends/south-dakota
+SD,South Dakota,Hot Springs,Custer County; Fall River County,113,113,113,113,113,113,113,113,161,161,161,161,74,1309,17017,https://carejobs.now/travel-nurse-stipends/south-dakota
+SD,South Dakota,Rapid City,Pennington County,113,113,113,113,113,113,113,113,173,173,173,113,74,1309,17017,https://carejobs.now/travel-nurse-stipends/south-dakota
+TN,Tennessee,Brentwood / Franklin,Williamson County,135,135,135,135,135,135,135,135,135,135,135,135,86,1547,20111,https://carejobs.now/travel-nurse-stipends/tennessee
+TN,Tennessee,Chattanooga,Hamilton County,120,120,120,120,120,120,120,120,120,120,120,120,74,1358,17654,https://carejobs.now/travel-nurse-stipends/tennessee
+TN,Tennessee,Knoxville,Knox County,129,129,129,129,129,129,129,129,129,129,129,129,74,1421,18473,https://carejobs.now/travel-nurse-stipends/tennessee
+TN,Tennessee,Memphis,Shelby County,135,135,135,135,135,135,135,135,135,135,135,135,74,1463,19019,https://carejobs.now/travel-nurse-stipends/tennessee
+TN,Tennessee,Nashville,Davidson County,230,230,230,230,230,230,230,230,230,230,230,230,86,2212,28756,https://carejobs.now/travel-nurse-stipends/tennessee
+TX,Texas,Arlington / Fort Worth / Grapevine,Tarrant County,192,192,192,192,192,192,192,192,192,192,192,192,80,1904,24752,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Austin,Travis County,184,184,184,184,184,184,184,184,184,184,184,184,80,1848,24024,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Big Spring,Howard County,133,133,133,133,133,133,133,133,133,133,133,133,68,1407,18291,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Dallas,Dallas County,184,184,184,184,184,184,184,184,184,184,184,184,80,1848,24024,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Galveston,Galveston County,116,116,116,116,116,116,116,116,154,154,116,116,74,1330,17290,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Houston,Harris County; Fort Bend County; Montgomery County,133,133,133,133,133,133,133,133,133,133,133,133,80,1491,19383,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Midland / Odessa,Martin County; Midland County; Andrews County; Ector County,136,136,136,136,136,136,136,136,136,136,136,136,74,1470,19110,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Pecos,Reeves County,125,125,125,125,125,125,125,125,125,125,125,125,74,1393,18109,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,Plano,Collin County,133,133,133,133,133,133,133,133,133,133,133,133,80,1491,19383,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,San Antonio,Bexar County,149,149,149,149,149,149,149,149,149,149,149,149,74,1561,20293,https://carejobs.now/travel-nurse-stipends/texas
+TX,Texas,South Padre Island,Cameron County,123,123,123,123,123,140,140,140,160,160,123,123,74,1379,18522,https://carejobs.now/travel-nurse-stipends/texas
+UT,Utah,Moab,Grand County,223,113,113,113,113,212,212,212,212,165,165,223,86,1393,21574,https://carejobs.now/travel-nurse-stipends/utah
+UT,Utah,Park City,Summit County,227,227,499,499,499,499,227,227,227,227,227,227,92,4137,52693,https://carejobs.now/travel-nurse-stipends/utah
+UT,Utah,Provo,Utah County,130,130,130,130,130,130,130,130,130,130,130,130,74,1428,18564,https://carejobs.now/travel-nurse-stipends/utah
+UT,Utah,Salt Lake City,Salt Lake County; Tooele County,152,152,152,152,152,152,152,152,152,152,152,152,80,1624,21112,https://carejobs.now/travel-nurse-stipends/utah
+VA,Virginia,Blacksburg,Montgomery County,126,126,126,126,126,126,126,126,126,126,126,126,68,1358,17654,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Charlottesville,Albemarle County; Charlottesville County,142,142,142,142,142,142,142,142,142,142,142,142,80,1554,20202,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Loudoun,Loudoun County,121,121,121,121,121,121,121,121,121,121,121,121,80,1407,18291,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Lynchburg,Campbell County; Lynchburg City,124,124,124,124,124,124,124,124,124,124,124,124,68,1344,17472,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Richmond,Richmond City,161,161,161,161,161,161,161,161,161,161,161,161,80,1687,21931,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Roanoke,Roanoke City,125,125,125,125,125,125,125,125,125,125,125,125,74,1393,18109,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Virginia Beach,Virginia Beach County,129,129,129,129,129,129,129,129,212,212,212,129,74,1421,18473,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Wallops Island,Accomack County,132,132,132,132,132,132,132,132,132,262,262,132,68,1400,18200,https://carejobs.now/travel-nurse-stipends/virginia
+VA,Virginia,Williamsburg / York,James City; York County; Williamsburg County,113,113,113,113,113,135,135,135,135,135,135,113,80,1351,18333,https://carejobs.now/travel-nurse-stipends/virginia
+VT,Vermont,Burlington,Chittenden County,214,131,131,131,131,131,131,202,202,202,214,214,86,1519,19747,https://carejobs.now/travel-nurse-stipends/vermont
+VT,Vermont,Manchester,Bennington County,223,171,171,171,171,171,171,171,171,223,223,223,86,1799,23387,https://carejobs.now/travel-nurse-stipends/vermont
+VT,Vermont,Montpelier,Washington County,227,167,167,167,167,167,167,167,209,209,227,227,74,1687,21931,https://carejobs.now/travel-nurse-stipends/vermont
+VT,Vermont,Stowe,Lamoille County,184,184,184,184,184,184,184,184,184,184,184,184,86,1890,24570,https://carejobs.now/travel-nurse-stipends/vermont
+VT,Vermont,White River Junction,Windsor County,172,134,134,134,134,134,134,134,172,172,172,172,86,1540,20020,https://carejobs.now/travel-nurse-stipends/vermont
+WA,Washington,Everett / Lynnwood,Snohomish County,120,120,120,120,120,120,120,120,147,147,147,120,86,1442,18746,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Ocean Shores,Grays Harbor County,136,136,136,136,136,136,136,136,136,155,155,136,86,1554,20202,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Olympia / Tumwater,Thurston County,149,149,149,149,149,149,149,149,176,176,176,149,80,1603,20839,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Port Angeles / Port Townsend,Clallam County; Jefferson County,131,131,131,131,131,131,131,131,252,252,252,252,92,1561,20293,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Richland / Pasco,Benton County; Franklin County,136,136,136,136,136,136,136,136,136,136,136,136,86,1554,20202,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Seattle,King County,255,188,188,188,188,188,188,188,255,255,255,255,92,1960,25480,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Spokane,Spokane County,126,126,126,126,126,126,126,126,126,126,126,126,86,1484,19292,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Tacoma,Pierce County,143,143,143,143,143,143,143,143,143,143,143,143,86,1603,20839,https://carejobs.now/travel-nurse-stipends/washington
+WA,Washington,Vancouver,Cowlitz County; Clark County; Skamania County,161,161,161,161,161,161,161,161,161,161,161,161,86,1729,22477,https://carejobs.now/travel-nurse-stipends/washington
+WI,Wisconsin,Madison,Dane County,138,113,113,113,113,113,138,138,138,138,138,138,80,1351,17663,https://carejobs.now/travel-nurse-stipends/wisconsin
+WI,Wisconsin,Milwaukee,Milwaukee County,144,144,144,144,144,144,144,144,144,144,144,144,80,1568,20384,https://carejobs.now/travel-nurse-stipends/wisconsin
+WI,Wisconsin,Sturgeon Bay,Door County,139,113,113,113,113,113,113,113,139,139,139,139,80,1351,17563,https://carejobs.now/travel-nurse-stipends/wisconsin
+WV,West Virginia,Charles Town,Jefferson County,128,128,128,128,128,128,128,128,128,128,128,128,68,1372,17836,https://carejobs.now/travel-nurse-stipends/west-virginia
+WV,West Virginia,Charleston,Kanawha County,117,117,117,117,117,117,117,117,117,117,117,117,68,1295,16835,https://carejobs.now/travel-nurse-stipends/west-virginia
+WY,Wyoming,Cody,Park County,128,128,128,128,128,128,128,128,213,213,213,213,74,1414,18382,https://carejobs.now/travel-nurse-stipends/wyoming
+WY,Wyoming,Jackson / Pinedale,Sublette County; Teton County,215,215,215,215,215,215,215,215,441,441,441,441,92,2149,27937,https://carejobs.now/travel-nurse-stipends/wyoming
+AK,Alaska,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/alaska
+AL,Alabama,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/alabama
+AR,Arkansas,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/arkansas
+AZ,Arizona,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/arizona
+CA,California,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/california
+CO,Colorado,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/colorado
+CT,Connecticut,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/connecticut
+DC,District of Columbia,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/district-of-columbia
+DE,Delaware,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/delaware
+FL,Florida,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/florida
+GA,Georgia,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/georgia
+HI,Hawaii,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/hawaii
+IA,Iowa,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/iowa
+ID,Idaho,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/idaho
+IL,Illinois,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/illinois
+IN,Indiana,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/indiana
+KS,Kansas,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/kansas
+KY,Kentucky,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/kentucky
+LA,Louisiana,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/louisiana
+MA,Massachusetts,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/massachusetts
+MD,Maryland,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/maryland
+ME,Maine,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/maine
+MI,Michigan,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/michigan
+MN,Minnesota,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/minnesota
+MO,Missouri,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/missouri
+MS,Mississippi,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/mississippi
+MT,Montana,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/montana
+NC,North Carolina,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/north-carolina
+ND,North Dakota,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/north-dakota
+NE,Nebraska,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/nebraska
+NH,New Hampshire,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/new-hampshire
+NJ,New Jersey,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/new-jersey
+NM,New Mexico,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/new-mexico
+NV,Nevada,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/nevada
+NY,New York,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/new-york
+OH,Ohio,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/ohio
+OK,Oklahoma,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/oklahoma
+OR,Oregon,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/oregon
+PA,Pennsylvania,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/pennsylvania
+RI,Rhode Island,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/rhode-island
+SC,South Carolina,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/south-carolina
+SD,South Dakota,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/south-dakota
+TN,Tennessee,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/tennessee
+TX,Texas,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/texas
+UT,Utah,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/utah
+VA,Virginia,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/virginia
+VT,Vermont,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/vermont
+WA,Washington,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/washington
+WI,Wisconsin,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/wisconsin
+WV,West Virginia,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/west-virginia
+WY,Wyoming,Standard rate (every county not listed),,113,113,113,113,113,113,113,113,113,113,113,113,68,1267,16471,https://carejobs.now/travel-nurse-stipends/wyoming
