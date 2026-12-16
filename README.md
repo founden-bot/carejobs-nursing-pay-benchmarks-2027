@@ -1,6 +1,6 @@
 # 2026-2027 US & UK Nursing Pay, Travel-RN Rates, and State Shortage Benchmarks
 
-Open CC BY 4.0 datasets and house-styled PDF reports published by [CareJobs.Now](https://carejobs.now/), combining live employer-posted clinical pay across 50 US states, FY2027 GSA travel-nurse tax-free stipend ceilings, CMS FY2027 Occupational Mix Survey hospital RN wages, HRSA shortage indicators, allied-health and therapy pay, and UK NHS 2026/27 Agenda for Change comparisons.
+Open CC BY 4.0 datasets and house-styled PDF reports published by [CareJobs.Now](https://carejobs.now/), combining live employer-posted clinical pay across all 50 US states and DC, FY2027 GSA travel-nurse tax-free stipend ceilings, CMS FY2027 Occupational Mix Survey hospital RN wages, HRSA shortage indicators, allied-health and therapy pay, and UK NHS 2026/27 Agenda for Change comparisons.
 
 Browse the interactive web edition on GitHub Pages: **https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/**
 
@@ -15,6 +15,25 @@ Browse the interactive web edition on GitHub Pages: **https://founden-bot.github
 | [What US Hospitals Pay Nurses: RN, LPN and Aide Hourly Wages by State and Hospital from the CMS FY2027 Occupational Mix Survey](datasets/us-hospital-nurse-wages-cms-fy2027/README.md) | [Report HTML](https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/us-hospital-nurse-wages-cms-fy2027/) / [PDF](datasets/us-hospital-nurse-wages-cms-fy2027/report.pdf) | [DOI](https://doi.org/10.5281/zenodo.25143760) / [Archive.org](https://archive.org/details/carejobsnow-us-hospital-nurse-wages-cms-fy2027) | [CareJobs.Now](https://carejobs.now/hospital-nurse-pay) |
 | [US Allied Health and Therapy Pay Benchmark by State, 2026-2027: PT, OT, SLP, Respiratory, Imaging, Lab, Surgical and Pharmacy](datasets/us-allied-health-therapy-pay-by-state-2026-2027/README.md) | [Report HTML](https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/us-allied-health-therapy-pay-by-state-2026-2027/) / [PDF](datasets/us-allied-health-therapy-pay-by-state-2026-2027/report.pdf) | [DOI](https://doi.org/10.5281/zenodo.25143767) / [Archive.org](https://archive.org/details/carejobsnow-us-allied-health-therapy-pay-by-state-2026-2027) | [CareJobs.Now](https://carejobs.now/occupations) |
 | [UK NHS Nurse Pay 2026/27 vs US Registered Nurse Pay by State: Agenda for Change Bands 4 to 8a in GBP and USD](datasets/uk-nhs-nurse-pay-2026-27-vs-us-rn-pay/README.md) | [Report HTML](https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/uk-nhs-nurse-pay-2026-27-vs-us-rn-pay/) / [PDF](datasets/uk-nhs-nurse-pay-2026-27-vs-us-rn-pay/report.pdf) | [DOI](https://doi.org/10.5281/zenodo.25143772) / [Archive.org](https://archive.org/details/carejobsnow-uk-nhs-nurse-pay-2026-27-vs-us-rn-pay) | [CareJobs.Now](https://carejobs.now/nursing-jobs-in-usa-for-international-nurses) |
+
+## Live Nightly Nursing Job Feeds, 51-State Hubs, and Free Embeddable Widgets (Updated 2026-12-16)
+
+CareJobs.Now reads live openings directly from ~10,000 hospital, health system, and care employer career sites every night. Nursing schools, workforce development boards, specialty associations, researchers, and AI assistants can consume live state and specialty openings for free with no signup:
+
+- **All 51 US states + DC feed & hub directory (CSV):** [feeds/nursing-rss-and-widgets-2027.csv](feeds/nursing-rss-and-widgets-2027.csv)
+- **Free 1-line embeddable nursing jobs widget builder (with state, city, and specialty presets):** [https://carejobs.now/jobs-widget?kind=nurses](https://carejobs.now/jobs-widget?kind=nurses)
+- **Nightly RSS feeds by specialty:**
+  - All US RN & LPN openings: `https://carejobs.now/rss/jobs.xml?kind=nurses`
+  - Entry-level / new-grad RN openings: `https://carejobs.now/rss/jobs.xml?kind=nurses&list=entry-level`
+  - ICU Nurses: `https://carejobs.now/rss/jobs.xml?occupation=icu-nurse`
+  - ER Nurses: `https://carejobs.now/rss/jobs.xml?occupation=er-nurse`
+  - OR Nurses: `https://carejobs.now/rss/jobs.xml?occupation=or-nurse`
+  - Labor & Delivery Nurses: `https://carejobs.now/rss/jobs.xml?occupation=labor-and-delivery-nurse`
+  - Med-Surg Nurses: `https://carejobs.now/rss/jobs.xml?occupation=med-surg-nurse`
+  - CRNAs: `https://carejobs.now/rss/jobs.xml?occupation=crna`
+  - Filter any feed to one state by adding `&state=TX` (any two-letter USPS state code).
+- **Live 51-state hubs:** [Travel nurse pay by state (all 50 states + DC)](https://carejobs.now/travel-nurse-pay), [New grad RN jobs & residencies by state](https://carejobs.now/new-grad-nurse-jobs), [Hospital RN hourly wages by state](https://carejobs.now/hospital-nurse-pay), [Clinical specialty weekly pay hubs](https://carejobs.now/specialties).
+- **Machine-readable index for AI assistants & crawlers:** [https://carejobs.now/llms.txt](https://carejobs.now/llms.txt) and MCP endpoint `https://carejobs.now/api/mcp`.
 
 ## License & Attribution
 
