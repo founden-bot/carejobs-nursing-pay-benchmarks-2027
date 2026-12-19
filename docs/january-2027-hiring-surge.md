@@ -45,3 +45,21 @@
 - **1-Line Embeddable Jobs Widget (by specialty & state):** https://carejobs.now/jobs-widget?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
 - **Filterable Nightly RSS Feeds:** `https://carejobs.now/rss/jobs.xml?occupation=registered-nurse&state=TX` (supports any occupation, role category, or US state)
 - **Public MCP Server for Claude, Perplexity, Gemini & ChatGPT:** `https://carejobs.now/api/mcp` (12 read-only tools, no API key)
+
+## Published Research, Open Datasets & Embeddable CC BY 4.0 US State Maps
+
+- **Standalone Research Report (Substack):** [January 2027 US Healthcare Hiring Wave: Where Posted Clinical Wages Outpace Federal BLS Medians](https://carejobsnow.substack.com/p/january-2027-us-healthcare-hiring)
+- **Zenodo Open Dataset (DOI):** [10.5281/zenodo.25401542](https://zenodo.org/record/25401542)
+- **Hugging Face Dataset:** [CareJobsNow/us-healthcare-posted-pay](https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay)
+- **Interactive CC BY 4.0 US State Posted-Pay Maps (Datawrapper River, updated every Monday):**
+  - [Physical Therapists by state](https://datawrapper.dwcdn.net/7uMNP/1/) (32 states)
+  - [Respiratory Therapists by state](https://datawrapper.dwcdn.net/aMsJY/1/) (29 states)
+  - [Occupational Therapists by state](https://datawrapper.dwcdn.net/cD86l/1/) (22 states)
+  - [Speech-Language Pathologists by state](https://datawrapper.dwcdn.net/gWAid/1/) (21 states)
+  - [Physical Therapist Assistants by state](https://datawrapper.dwcdn.net/qOlaq/1/) (24 states)
+  - [Pharmacists by state](https://datawrapper.dwcdn.net/DpQxm/1/) (27 states)
+  - [Pharmacy Technicians by state](https://datawrapper.dwcdn.net/HOV4C/1/) (22 states)
+  - [ICU Nurses by state](https://datawrapper.dwcdn.net/l7iAu/1/) (20 states)
+  - [Advanced Practice Providers (NP/PA) by state](https://datawrapper.dwcdn.net/NhNEc/1/) (24 states)
+  - [Mental Health Therapists by state](https://datawrapper.dwcdn.net/wGFNN/1/) (22 states)
+  - [Registered Behavior Technicians by state](https://datawrapper.dwcdn.net/GpvWn/1/) (30 states)
