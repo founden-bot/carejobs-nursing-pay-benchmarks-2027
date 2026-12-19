@@ -1,0 +1,18 @@
+slug,category,open_roles,median_hourly_usd,typical_low_usd,typical_high_usd,posted_rate_samples,employers_stating_pay,measured_date,live_page_url
+nurses,"Registered Nurses & LPNs",191629,45,35,75,43719,3915,2026-12-18,https://carejobs.now/roles/nurses?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+nurse-practitioners,"Nurse Practitioners & Physician Assistants",25464,75,65,150,3903,448,2026-12-18,https://carejobs.now/roles/nurse-practitioners?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+physicians,"Physicians & Surgeons",31251,150,105,310,2442,297,2026-12-18,https://carejobs.now/roles/physicians?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+nursing-assistants,"Nursing Assistants & Patient Care Techs",43560,20,19,30,15085,3460,2026-12-18,https://carejobs.now/roles/nursing-assistants?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+caregivers,"Caregivers & Home Health Aides",52923,18,16,25,23495,2802,2026-12-18,https://carejobs.now/roles/caregivers?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+therapy-rehab,"Physical, Occupational, Speech & Respiratory Therapy",81299,45,35,70,17263,1781,2026-12-18,https://carejobs.now/roles/therapy-rehab?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+mental-health,"Mental Health & Social Work",45677,25,20,70,14367,1490,2026-12-18,https://carejobs.now/roles/mental-health?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+pharmacy,"Pharmacists & Pharmacy Techs",37784,35,25,90,4344,413,2026-12-18,https://carejobs.now/roles/pharmacy?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+imaging,"Radiology & Imaging Techs",36883,45,40,75,9164,509,2026-12-18,https://carejobs.now/roles/imaging?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+lab,"Lab Techs & Phlebotomists",16471,30,20,60,4369,406,2026-12-18,https://carejobs.now/roles/lab?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+surgical-techs,"Surgical Techs & Sterile Processing",9127,35,30,55,2406,300,2026-12-18,https://carejobs.now/roles/surgical-techs?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+emts-paramedics,"EMTs & Paramedics",3441,25,25,45,876,167,2026-12-18,https://carejobs.now/roles/emts-paramedics?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+medical-assistants,"Medical Assistants",18548,25,20,35,5429,747,2026-12-18,https://carejobs.now/roles/medical-assistants?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+dental,"Dentists, Hygienists & Dental Assistants",9708,30,20,60,2526,290,2026-12-18,https://carejobs.now/roles/dental?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+admin,"Patient Access, Coding & Medical Admin",30087,20,20,35,9800,1708,2026-12-18,https://carejobs.now/roles/admin?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+allied-health,"More Allied Health",15492,35,25,60,3897,607,2026-12-18,https://carejobs.now/roles/allied-health?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
+ai-training,"AI Training for Health Professionals",386,85,60,200,180,10,2026-12-18,https://carejobs.now/roles/ai-training?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-wave
