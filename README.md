@@ -38,3 +38,11 @@ CareJobs.Now reads live openings directly from ~10,000 hospital, health system, 
 ## License & Attribution
 
 All tables, charts, and PDFs are licensed **CC BY 4.0**. Reuse freely with attribution to CareJobs.Now and a link to [https://carejobs.now/](https://carejobs.now/). Questions or data corrections: hello@carejobs.now.
+
+## January 2027 US Healthcare Hiring Wave & Interactive Clinical Pay Maps (Dec 18, 2026)
+
+- **649,730** live US clinical job openings across **9,974** employers (**89,259** newly listed in 7 days, 3.4x October pace)
+- **Research report (Substack):** [January 2027 US Healthcare Hiring Wave](https://carejobsnow.substack.com/p/january-2027-us-healthcare-hiring)
+- **Zenodo DOI:** [10.5281/zenodo.25401542](https://zenodo.org/record/25401542)
+- **Hugging Face:** [CareJobsNow/us-healthcare-posted-pay](https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay)
+- **11 new embeddable CC BY 4.0 US state maps (Datawrapper River, updated every Monday):** [PT](https://datawrapper.dwcdn.net/7uMNP/1/), [RT](https://datawrapper.dwcdn.net/aMsJY/1/), [OT](https://datawrapper.dwcdn.net/cD86l/1/), [SLP](https://datawrapper.dwcdn.net/gWAid/1/), [PTA](https://datawrapper.dwcdn.net/qOlaq/1/), [Pharmacist](https://datawrapper.dwcdn.net/DpQxm/1/), [Pharmacy Tech](https://datawrapper.dwcdn.net/HOV4C/1/), [ICU Nurse](https://datawrapper.dwcdn.net/l7iAu/1/), [APP (NP/PA)](https://datawrapper.dwcdn.net/NhNEc/1/), [Mental Health Therapist](https://datawrapper.dwcdn.net/wGFNN/1/), [RBT](https://datawrapper.dwcdn.net/GpvWn/1/)
