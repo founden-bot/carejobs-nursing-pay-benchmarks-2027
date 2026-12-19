@@ -63,3 +63,10 @@
   - [Advanced Practice Providers (NP/PA) by state](https://datawrapper.dwcdn.net/NhNEc/1/) (24 states)
   - [Mental Health Therapists by state](https://datawrapper.dwcdn.net/wGFNN/1/) (22 states)
   - [Registered Behavior Technicians by state](https://datawrapper.dwcdn.net/GpvWn/1/) (30 states)
+
+## Live Q1 2027 Travel-Nurse Starts & Public AI Agent Endpoints
+
+- **January 2027 Travel Nurse Contract Starts (Top 20 US Metros & FY2027 GSA Stipends):** https://carejobs.now/2027/january-2027-travel-nurse-contract-starts?utm_source=github&utm_medium=gh-pages&utm_campaign=jan2027-wave
+- **2027 Travel Nurse Pay by Specialty & State:** https://carejobs.now/travel-nurse-pay?utm_source=github&utm_medium=gh-pages&utm_campaign=jan2027-wave
+- **Public MCP Server (`now.carejobs/healthcare-jobs` v1.1.0, 12 read-only tools):** `https://carejobs.now/api/mcp` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=now.carejobs) | [MCP Marketplace](https://mcp-marketplace.io/server/carejobs-now-healthcare-jobs-6c20))
+- **Public A2A Agent (multi-tool live posted pay + BLS + FY2027 GSA stipends):** `https://carejobs.now/api/a2a` ([AgentCard v1.1.0](https://carejobs.now/.well-known/agent-card.json) | [A2A Registry](https://www.a2a-registry.org/agent/now.carejobs.carejobsnow_healthcare_jobs_agent) | [AgentPeering](https://agentpeering.com/agents/carejobs.now/carejobs-now-healthcare-jobs-agent))
