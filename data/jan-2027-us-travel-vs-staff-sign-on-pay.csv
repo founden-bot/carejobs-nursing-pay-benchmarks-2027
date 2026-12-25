@@ -1,0 +1,154 @@
+track,track_label,state_code,state_name,open_travel_contracts,travel_median_weekly_usd,travel_median_hourly_worked_usd,travel_median_weekly_hours,january_2027_starts,february_2027_starts,bls_soc,bls_oews_period,bls_staff_hourly_median_usd,staff_sign_on_bonus_jobs_in_state,staff_sign_on_bonus_median_usd,carejobs_travel_or_staff_url,measured_date
+nurses,Registered Nurses and LPNs,AK,Alaska,98,2520,66.9,40,21,1,29-1141,May 2025,52.64,45,15000,https://carejobs.now/travel-or-staff/nurses/alaska,2026-12-25
+nurses,Registered Nurses and LPNs,AL,Alabama,115,1905,52.52,36,18,0,29-1141,May 2025,37.06,58,10000,https://carejobs.now/travel-or-staff/nurses/alabama,2026-12-25
+nurses,Registered Nurses and LPNs,AR,Arkansas,98,1954,52.97,36,24,0,29-1141,May 2025,37.95,78,10000,https://carejobs.now/travel-or-staff/nurses/arkansas,2026-12-25
+nurses,Registered Nurses and LPNs,AZ,Arizona,391,2193,60.19,36,104,2,29-1141,May 2025,47.84,135,10000,https://carejobs.now/travel-or-staff/nurses/arizona,2026-12-25
+nurses,Registered Nurses and LPNs,CA,California,1399,2475,67.13,36,411,12,29-1141,May 2025,67.44,143,9000,https://carejobs.now/travel-or-staff/nurses/california,2026-12-25
+nurses,Registered Nurses and LPNs,CO,Colorado,362,2257,62.1,36,91,5,29-1141,May 2025,48.2,112,15000,https://carejobs.now/travel-or-staff/nurses/colorado,2026-12-25
+nurses,Registered Nurses and LPNs,CT,Connecticut,163,2496,64.47,36,30,6,29-1141,May 2025,49.39,51,5000,https://carejobs.now/travel-or-staff/nurses/connecticut,2026-12-25
+nurses,Registered Nurses and LPNs,FL,Florida,711,1869,53.42,36,153,3,29-1141,May 2025,40.48,459,15000,https://carejobs.now/travel-or-staff/nurses/florida,2026-12-25
+nurses,Registered Nurses and LPNs,GA,Georgia,387,1968,53.99,36,96,0,29-1141,May 2025,44.98,169,7500,https://carejobs.now/travel-or-staff/nurses/georgia,2026-12-25
+nurses,Registered Nurses and LPNs,HI,Hawaii,82,2257,60.97,36,21,2,29-1141,May 2025,65.54,5,5000,https://carejobs.now/travel-or-staff/nurses/hawaii,2026-12-25
+nurses,Registered Nurses and LPNs,IA,Iowa,359,2184,59.33,36,77,12,29-1141,May 2025,37.8,420,10000,https://carejobs.now/travel-or-staff/nurses/iowa,2026-12-25
+nurses,Registered Nurses and LPNs,ID,Idaho,66,2231,60.64,36,15,0,29-1141,May 2025,44.45,13,10000,https://carejobs.now/travel-or-staff/nurses/idaho,2026-12-25
+nurses,Registered Nurses and LPNs,IL,Illinois,440,2311,62.81,36,128,1,29-1141,May 2025,46.15,271,10000,https://carejobs.now/travel-or-staff/nurses/illinois,2026-12-25
+nurses,Registered Nurses and LPNs,IN,Indiana,277,2122,58.72,36,73,1,29-1141,May 2025,40.14,129,10000,https://carejobs.now/travel-or-staff/nurses/indiana,2026-12-25
+nurses,Registered Nurses and LPNs,KS,Kansas,208,2107,57.86,36,41,1,29-1141,May 2025,38.14,99,7500,https://carejobs.now/travel-or-staff/nurses/kansas,2026-12-25
+nurses,Registered Nurses and LPNs,KY,Kentucky,207,2139,59.42,36,50,2,29-1141,May 2025,38.96,94,10000,https://carejobs.now/travel-or-staff/nurses/kentucky,2026-12-25
+nurses,Registered Nurses and LPNs,LA,Louisiana,80,2000,55.36,36,20,1,29-1141,May 2025,38.57,46,10000,https://carejobs.now/travel-or-staff/nurses/louisiana,2026-12-25
+nurses,Registered Nurses and LPNs,MA,Massachusetts,353,2579,70.1,36,114,0,29-1141,May 2025,50.27,259,5000,https://carejobs.now/travel-or-staff/nurses/massachusetts,2026-12-25
+nurses,Registered Nurses and LPNs,MD,Maryland,161,2275,62.19,36,42,0,29-1141,May 2025,47.98,94,6000,https://carejobs.now/travel-or-staff/nurses/maryland,2026-12-25
+nurses,Registered Nurses and LPNs,ME,Maine,177,2377,64.78,36,40,2,29-1141,May 2025,41.82,23,5000,https://carejobs.now/travel-or-staff/nurses/maine,2026-12-25
+nurses,Registered Nurses and LPNs,MI,Michigan,269,2184,60.61,36,47,1,29-1141,May 2025,45.34,172,8000,https://carejobs.now/travel-or-staff/nurses/michigan,2026-12-25
+nurses,Registered Nurses and LPNs,MN,Minnesota,112,2189,,40,18,2,29-1141,May 2025,48.8,140,7500,https://carejobs.now/travel-or-staff/nurses/minnesota,2026-12-25
+nurses,Registered Nurses and LPNs,MO,Missouri,284,2113,58.36,36,84,0,29-1141,May 2025,39.32,316,10000,https://carejobs.now/travel-or-staff/nurses/missouri,2026-12-25
+nurses,Registered Nurses and LPNs,MS,Mississippi,85,1852,50.94,36,12,0,29-1141,May 2025,37.06,29,15000,https://carejobs.now/travel-or-staff/nurses/mississippi,2026-12-25
+nurses,Registered Nurses and LPNs,MT,Montana,130,2384,64.67,36,17,1,29-1141,May 2025,41,20,10000,https://carejobs.now/travel-or-staff/nurses/montana,2026-12-25
+nurses,Registered Nurses and LPNs,NC,North Carolina,671,2011,55.85,36,115,7,29-1141,May 2025,40.56,223,10000,https://carejobs.now/travel-or-staff/nurses/north-carolina,2026-12-25
+nurses,Registered Nurses and LPNs,ND,North Dakota,138,2220,58.15,36,20,4,29-1141,May 2025,38.81,59,10000,https://carejobs.now/travel-or-staff/nurses/north-dakota,2026-12-25
+nurses,Registered Nurses and LPNs,NE,Nebraska,136,2204,61.11,36,26,0,29-1141,May 2025,40.74,73,6000,https://carejobs.now/travel-or-staff/nurses/nebraska,2026-12-25
+nurses,Registered Nurses and LPNs,NH,New Hampshire,250,2335,64.47,36,49,1,29-1141,May 2025,47.93,54,7000,https://carejobs.now/travel-or-staff/nurses/new-hampshire,2026-12-25
+nurses,Registered Nurses and LPNs,NJ,New Jersey,230,2308,63.72,36,45,1,29-1141,May 2025,51.2,110,5000,https://carejobs.now/travel-or-staff/nurses/new-jersey,2026-12-25
+nurses,Registered Nurses and LPNs,NM,New Mexico,209,2205,57.94,36,44,6,29-1141,May 2025,45.36,46,15000,https://carejobs.now/travel-or-staff/nurses/new-mexico,2026-12-25
+nurses,Registered Nurses and LPNs,NV,Nevada,55,2304,63.9,36,17,0,29-1141,May 2025,49.84,17,5000,https://carejobs.now/travel-or-staff/nurses/nevada,2026-12-25
+nurses,Registered Nurses and LPNs,NY,New York,520,2371,64,36,114,17,29-1141,May 2025,52.62,354,7500,https://carejobs.now/travel-or-staff/nurses/new-york,2026-12-25
+nurses,Registered Nurses and LPNs,OH,Ohio,344,2149,58.53,36,73,0,29-1141,May 2025,39.67,210,6000,https://carejobs.now/travel-or-staff/nurses/ohio,2026-12-25
+nurses,Registered Nurses and LPNs,OK,Oklahoma,208,2095,56.85,36,42,0,29-1141,May 2025,39.87,96,10000,https://carejobs.now/travel-or-staff/nurses/oklahoma,2026-12-25
+nurses,Registered Nurses and LPNs,OR,Oregon,156,2458,66.82,36,55,7,29-1141,May 2025,62.02,43,7500,https://carejobs.now/travel-or-staff/nurses/oregon,2026-12-25
+nurses,Registered Nurses and LPNs,PA,Pennsylvania,344,2217,59.56,36,74,0,29-1141,May 2025,46.36,386,10000,https://carejobs.now/travel-or-staff/nurses/pennsylvania,2026-12-25
+nurses,Registered Nurses and LPNs,RI,Rhode Island,28,2454,,36,5,0,29-1141,May 2025,48.39,26,6000,https://carejobs.now/travel-or-staff/nurses/rhode-island,2026-12-25
+nurses,Registered Nurses and LPNs,SC,South Carolina,223,1937,53.39,36,21,1,29-1141,May 2025,39.6,107,12000,https://carejobs.now/travel-or-staff/nurses/south-carolina,2026-12-25
+nurses,Registered Nurses and LPNs,SD,South Dakota,82,2128,49.33,36,20,0,29-1141,May 2025,37.53,77,10000,https://carejobs.now/travel-or-staff/nurses/south-dakota,2026-12-25
+nurses,Registered Nurses and LPNs,TN,Tennessee,426,2002,56.47,36,95,4,29-1141,May 2025,39.18,150,7500,https://carejobs.now/travel-or-staff/nurses/tennessee,2026-12-25
+nurses,Registered Nurses and LPNs,TX,Texas,1224,1861,52.17,36,261,4,29-1141,May 2025,46.14,250,5000,https://carejobs.now/travel-or-staff/nurses/texas,2026-12-25
+nurses,Registered Nurses and LPNs,UT,Utah,57,1931,53.92,36,10,0,29-1141,May 2025,40.67,4,20000,https://carejobs.now/travel-or-staff/nurses/utah,2026-12-25
+nurses,Registered Nurses and LPNs,VA,Virginia,441,2099,58.47,36,107,1,29-1141,May 2025,45,282,10000,https://carejobs.now/travel-or-staff/nurses/virginia,2026-12-25
+nurses,Registered Nurses and LPNs,VT,Vermont,121,2470,66.74,36,24,3,29-1141,May 2025,46.86,22,6250,https://carejobs.now/travel-or-staff/nurses/vermont,2026-12-25
+nurses,Registered Nurses and LPNs,WA,Washington,438,2302,62.94,36,140,5,29-1141,May 2025,59.71,116,10000,https://carejobs.now/travel-or-staff/nurses/washington,2026-12-25
+nurses,Registered Nurses and LPNs,WI,Wisconsin,416,2345,62.92,36,99,4,29-1141,May 2025,45.93,121,8000,https://carejobs.now/travel-or-staff/nurses/wisconsin,2026-12-25
+nurses,Registered Nurses and LPNs,WV,West Virginia,202,2278,60.83,36,42,5,29-1141,May 2025,38.52,23,10000,https://carejobs.now/travel-or-staff/nurses/west-virginia,2026-12-25
+nurses,Registered Nurses and LPNs,WY,Wyoming,53,2308,64.11,36,15,0,29-1141,May 2025,40.27,4,3750,https://carejobs.now/travel-or-staff/nurses/wyoming,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",AK,Alaska,66,2534,64.65,40,17,3,29-1123,May 2025,55.43,,,https://carejobs.now/travel-or-staff/therapists/alaska,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",AL,Alabama,40,2044,,40,0,0,29-1123,May 2025,46.77,,,https://carejobs.now/travel-or-staff/therapists/alabama,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",AR,Arkansas,45,1945,,40,2,0,29-1123,May 2025,47.6,,,https://carejobs.now/travel-or-staff/therapists/arkansas,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",AZ,Arizona,134,2201,55.94,40,31,3,29-1123,May 2025,49.62,,,https://carejobs.now/travel-or-staff/therapists/arizona,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",CA,California,534,2400,61.29,40,81,7,29-1123,May 2025,59.71,,,https://carejobs.now/travel-or-staff/therapists/california,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",CO,Colorado,153,2092,53.4,40,33,3,29-1123,May 2025,49.05,,,https://carejobs.now/travel-or-staff/therapists/colorado,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",CT,Connecticut,59,2090,,40,13,1,29-1123,May 2025,50.17,,,https://carejobs.now/travel-or-staff/therapists/connecticut,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",FL,Florida,238,1808,47.39,40,42,0,29-1123,May 2025,48.58,,,https://carejobs.now/travel-or-staff/therapists/florida,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",GA,Georgia,151,1931,50.99,40,26,0,29-1123,May 2025,49.38,,,https://carejobs.now/travel-or-staff/therapists/georgia,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",HI,Hawaii,30,2369,,40,5,3,29-1123,May 2025,48.9,,,https://carejobs.now/travel-or-staff/therapists/hawaii,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",IA,Iowa,67,2177,56.88,40,7,2,29-1123,May 2025,46.9,,,https://carejobs.now/travel-or-staff/therapists/iowa,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",IL,Illinois,148,2176,59.81,40,25,1,29-1123,May 2025,50.6,,,https://carejobs.now/travel-or-staff/therapists/illinois,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",IN,Indiana,145,2127,53.33,40,33,2,29-1123,May 2025,48.83,,,https://carejobs.now/travel-or-staff/therapists/indiana,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",KS,Kansas,77,2012,,40,4,0,29-1123,May 2025,47.25,,,https://carejobs.now/travel-or-staff/therapists/kansas,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",KY,Kentucky,84,2165,,40,20,1,29-1123,May 2025,48.42,,,https://carejobs.now/travel-or-staff/therapists/kentucky,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",LA,Louisiana,35,1949,48.59,40,10,0,29-1123,May 2025,47.37,,,https://carejobs.now/travel-or-staff/therapists/louisiana,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MA,Massachusetts,240,2307,,40,40,7,29-1123,May 2025,49.9,,,https://carejobs.now/travel-or-staff/therapists/massachusetts,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MD,Maryland,120,2087,56.88,40,13,12,29-1123,May 2025,51.39,,,https://carejobs.now/travel-or-staff/therapists/maryland,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",ME,Maine,79,2247,59.65,40,20,1,29-1123,May 2025,47.94,,,https://carejobs.now/travel-or-staff/therapists/maine,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MI,Michigan,122,2227,58.03,40,20,0,29-1123,May 2025,48.51,,,https://carejobs.now/travel-or-staff/therapists/michigan,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MN,Minnesota,80,2299,,40,14,2,29-1123,May 2025,49.04,,,https://carejobs.now/travel-or-staff/therapists/minnesota,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MO,Missouri,130,2307,58.7,40,31,2,29-1123,May 2025,47.75,,,https://carejobs.now/travel-or-staff/therapists/missouri,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MS,Mississippi,37,1889,50.08,40,4,0,29-1123,May 2025,48.07,,,https://carejobs.now/travel-or-staff/therapists/mississippi,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",MT,Montana,113,2178,55.55,40,5,0,29-1123,May 2025,43.97,,,https://carejobs.now/travel-or-staff/therapists/montana,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NC,North Carolina,121,2072,52.1,40,20,2,29-1123,May 2025,48.03,,,https://carejobs.now/travel-or-staff/therapists/north-carolina,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",ND,North Dakota,33,2420,63.23,36,6,2,29-1123,May 2025,41.02,,,https://carejobs.now/travel-or-staff/therapists/north-dakota,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NE,Nebraska,33,2227,57.72,40,6,1,29-1123,May 2025,46.68,,,https://carejobs.now/travel-or-staff/therapists/nebraska,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NH,New Hampshire,108,2270,57.7,40,20,1,29-1123,May 2025,48.01,,,https://carejobs.now/travel-or-staff/therapists/new-hampshire,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NJ,New Jersey,138,2099,53.6,40,19,1,29-1123,May 2025,53.91,,,https://carejobs.now/travel-or-staff/therapists/new-jersey,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NM,New Mexico,62,2263,56.45,40,13,2,29-1123,May 2025,51.38,,,https://carejobs.now/travel-or-staff/therapists/new-mexico,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NV,Nevada,32,2371,59.43,40,5,2,29-1123,May 2025,53.48,,,https://carejobs.now/travel-or-staff/therapists/nevada,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",NY,New York,56,2222,64,36,7,2,29-1123,May 2025,48.39,,,https://carejobs.now/travel-or-staff/therapists/new-york,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",OH,Ohio,153,2192,55.59,40,26,0,29-1123,May 2025,49.54,,,https://carejobs.now/travel-or-staff/therapists/ohio,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",OK,Oklahoma,95,1866,51.83,40,16,0,29-1123,May 2025,47.4,,,https://carejobs.now/travel-or-staff/therapists/oklahoma,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",OR,Oregon,122,2248,57.08,40,21,1,29-1123,May 2025,49.77,,,https://carejobs.now/travel-or-staff/therapists/oregon,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",PA,Pennsylvania,164,2079,53.38,40,29,0,29-1123,May 2025,48.74,,,https://carejobs.now/travel-or-staff/therapists/pennsylvania,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",SC,South Carolina,89,2087,54.5,40,10,2,29-1123,May 2025,48.72,,,https://carejobs.now/travel-or-staff/therapists/south-carolina,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",SD,South Dakota,22,1962,,40,1,0,29-1123,May 2025,44.55,,,https://carejobs.now/travel-or-staff/therapists/south-dakota,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",TN,Tennessee,84,1910,49.25,40,4,0,29-1123,May 2025,48.15,,,https://carejobs.now/travel-or-staff/therapists/tennessee,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",TX,Texas,375,1878,48.96,40,64,0,29-1123,May 2025,50.87,,,https://carejobs.now/travel-or-staff/therapists/texas,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",UT,Utah,25,1786,,36,7,0,29-1123,May 2025,48.02,,,https://carejobs.now/travel-or-staff/therapists/utah,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",VA,Virginia,189,1995,52.31,40,25,0,29-1123,May 2025,48.78,,,https://carejobs.now/travel-or-staff/therapists/virginia,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",VT,Vermont,58,2280,61.15,40,15,0,29-1123,May 2025,47.1,,,https://carejobs.now/travel-or-staff/therapists/vermont,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",WA,Washington,284,2334,59.26,40,64,1,29-1123,May 2025,50.94,,,https://carejobs.now/travel-or-staff/therapists/washington,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",WI,Wisconsin,80,2358,63.66,40,9,8,29-1123,May 2025,48.96,,,https://carejobs.now/travel-or-staff/therapists/wisconsin,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",WV,West Virginia,45,2160,58.81,36,7,1,29-1123,May 2025,46.44,,,https://carejobs.now/travel-or-staff/therapists/west-virginia,2026-12-25
+therapists,"Physical, Occupational, Speech and Respiratory Therapists",WY,Wyoming,34,2127,,36,5,1,29-1123,May 2025,48.27,,,https://carejobs.now/travel-or-staff/therapists/wyoming,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",AR,Arkansas,21,2151,55.58,36,6,0,29-2034,May 2025,30.6,,,https://carejobs.now/travel-or-staff/imaging/arkansas,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",AZ,Arizona,51,2675,70.5,40,24,0,29-2034,May 2025,42.89,,,https://carejobs.now/travel-or-staff/imaging/arizona,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",CA,California,252,2828,74.02,40,70,3,29-2034,May 2025,58.3,,,https://carejobs.now/travel-or-staff/imaging/california,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",CO,Colorado,122,2469,63.15,40,40,1,29-2034,May 2025,42.19,,,https://carejobs.now/travel-or-staff/imaging/colorado,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",CT,Connecticut,51,2974,,40,12,3,29-2034,May 2025,44.22,,,https://carejobs.now/travel-or-staff/imaging/connecticut,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",FL,Florida,309,2045,54.2,36,63,2,29-2034,May 2025,36.9,,,https://carejobs.now/travel-or-staff/imaging/florida,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",GA,Georgia,128,2288,60.83,40,32,1,29-2034,May 2025,35.84,,,https://carejobs.now/travel-or-staff/imaging/georgia,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",HI,Hawaii,40,2540,66.22,40,10,3,29-2034,May 2025,48.89,,,https://carejobs.now/travel-or-staff/imaging/hawaii,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",IA,Iowa,68,2529,64.4,40,25,1,29-2034,May 2025,31.7,,,https://carejobs.now/travel-or-staff/imaging/iowa,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",ID,Idaho,25,2488,65.31,40,8,0,29-2034,May 2025,38.5,,,https://carejobs.now/travel-or-staff/imaging/idaho,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",IL,Illinois,101,2722,70.86,40,33,0,29-2034,May 2025,38.43,,,https://carejobs.now/travel-or-staff/imaging/illinois,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",IN,Indiana,61,2471,64.28,40,23,1,29-2034,May 2025,37.33,,,https://carejobs.now/travel-or-staff/imaging/indiana,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",KS,Kansas,58,2459,61.61,36,13,0,29-2034,May 2025,36.57,,,https://carejobs.now/travel-or-staff/imaging/kansas,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",KY,Kentucky,28,2565,64.2,40,4,1,29-2034,May 2025,33.5,,,https://carejobs.now/travel-or-staff/imaging/kentucky,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",MA,Massachusetts,120,2842,74.08,40,49,2,29-2034,May 2025,49.82,,,https://carejobs.now/travel-or-staff/imaging/massachusetts,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",MD,Maryland,54,2841,73.83,40,18,0,29-2034,May 2025,41.29,,,https://carejobs.now/travel-or-staff/imaging/maryland,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",ME,Maine,62,2639,72.49,36,13,0,29-2034,May 2025,38.5,,,https://carejobs.now/travel-or-staff/imaging/maine,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",MI,Michigan,130,2532,67.08,40,37,0,29-2034,May 2025,36.74,,,https://carejobs.now/travel-or-staff/imaging/michigan,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",MN,Minnesota,47,2787,72.22,40,19,0,29-2034,May 2025,40.1,,,https://carejobs.now/travel-or-staff/imaging/minnesota,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",MO,Missouri,50,2475,62.99,36,20,0,29-2034,May 2025,35.14,,,https://carejobs.now/travel-or-staff/imaging/missouri,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",MT,Montana,44,2467,63.09,40,7,0,29-2034,May 2025,37.05,,,https://carejobs.now/travel-or-staff/imaging/montana,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",NC,North Carolina,105,2342,59.28,40,32,2,29-2034,May 2025,35.79,,,https://carejobs.now/travel-or-staff/imaging/north-carolina,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",NE,Nebraska,28,2898,,40,11,1,29-2034,May 2025,35.03,,,https://carejobs.now/travel-or-staff/imaging/nebraska,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",NH,New Hampshire,114,2749,72.9,40,27,0,29-2034,May 2025,40.82,,,https://carejobs.now/travel-or-staff/imaging/new-hampshire,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",NJ,New Jersey,74,2986,73.92,40,20,0,29-2034,May 2025,45.67,,,https://carejobs.now/travel-or-staff/imaging/new-jersey,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",NM,New Mexico,69,2384,62.97,36,15,0,29-2034,May 2025,38.44,,,https://carejobs.now/travel-or-staff/imaging/new-mexico,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",NY,New York,135,2878,75.36,40,37,1,29-2034,May 2025,47.34,,,https://carejobs.now/travel-or-staff/imaging/new-york,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",OH,Ohio,138,2564,65.78,40,36,1,29-2034,May 2025,37.65,,,https://carejobs.now/travel-or-staff/imaging/ohio,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",OK,Oklahoma,50,2434,64.78,40,16,0,29-2034,May 2025,35.65,,,https://carejobs.now/travel-or-staff/imaging/oklahoma,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",OR,Oregon,87,2674,66.53,40,31,0,29-2034,May 2025,49.18,,,https://carejobs.now/travel-or-staff/imaging/oregon,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",PA,Pennsylvania,186,2756,69.97,40,40,1,29-2034,May 2025,36.56,,,https://carejobs.now/travel-or-staff/imaging/pennsylvania,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",SC,South Carolina,75,2266,61.71,36,13,0,29-2034,May 2025,33.46,,,https://carejobs.now/travel-or-staff/imaging/south-carolina,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",SD,South Dakota,21,2817,,36,6,0,29-2034,May 2025,31.36,,,https://carejobs.now/travel-or-staff/imaging/south-dakota,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",TN,Tennessee,66,2236,57.91,36,15,0,29-2034,May 2025,31.07,,,https://carejobs.now/travel-or-staff/imaging/tennessee,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",TX,Texas,178,2368,61.74,40,50,0,29-2034,May 2025,37.8,,,https://carejobs.now/travel-or-staff/imaging/texas,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",VA,Virginia,94,2503,66.06,36,29,1,29-2034,May 2025,38.78,,,https://carejobs.now/travel-or-staff/imaging/virginia,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",VT,Vermont,55,2799,72.44,40,12,0,29-2034,May 2025,45.45,,,https://carejobs.now/travel-or-staff/imaging/vermont,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",WA,Washington,112,2622,66.38,40,40,1,29-2034,May 2025,49.08,,,https://carejobs.now/travel-or-staff/imaging/washington,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",WI,Wisconsin,104,2832,73.02,40,30,3,29-2034,May 2025,38.05,,,https://carejobs.now/travel-or-staff/imaging/wisconsin,2026-12-25
+imaging,"Radiology, CT, MRI, Ultrasound and Cath Lab Techs",WV,West Virginia,51,2889,72.06,40,17,2,29-2034,May 2025,35.65,,,https://carejobs.now/travel-or-staff/imaging/west-virginia,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,CA,California,47,1745,46.9,40,12,0,29-2055,May 2025,39.09,,,https://carejobs.now/travel-or-staff/surgical-techs/california,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,CO,Colorado,35,1954,49.29,40,11,1,29-2055,May 2025,36.41,,,https://carejobs.now/travel-or-staff/surgical-techs/colorado,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,FL,Florida,38,2069,54.03,40,13,1,29-2055,May 2025,30.02,,,https://carejobs.now/travel-or-staff/surgical-techs/florida,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,IN,Indiana,24,1964,,40,9,0,29-2055,May 2025,30.89,,,https://carejobs.now/travel-or-staff/surgical-techs/indiana,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,MA,Massachusetts,33,2031,54.63,40,20,0,29-2055,May 2025,38.88,,,https://carejobs.now/travel-or-staff/surgical-techs/massachusetts,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,MI,Michigan,31,2236,,40,10,0,29-2055,May 2025,30.44,,,https://carejobs.now/travel-or-staff/surgical-techs/michigan,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,NC,North Carolina,20,2110,47.48,36,3,1,29-2055,May 2025,29.29,,,https://carejobs.now/travel-or-staff/surgical-techs/north-carolina,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,NH,New Hampshire,21,2043,52.83,40,8,0,29-2055,May 2025,36.08,,,https://carejobs.now/travel-or-staff/surgical-techs/new-hampshire,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,NY,New York,29,2022,53.21,36,8,1,29-2055,May 2025,38.25,,,https://carejobs.now/travel-or-staff/surgical-techs/new-york,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,OH,Ohio,21,2079,51.98,40,7,0,29-2055,May 2025,30.01,,,https://carejobs.now/travel-or-staff/surgical-techs/ohio,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,PA,Pennsylvania,22,2331,,40,5,0,29-2055,May 2025,30.14,,,https://carejobs.now/travel-or-staff/surgical-techs/pennsylvania,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,SC,South Carolina,20,1966,51.15,40,3,0,29-2055,May 2025,29.89,,,https://carejobs.now/travel-or-staff/surgical-techs/south-carolina,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,TX,Texas,29,1780,44.5,40,12,1,29-2055,May 2025,31.35,,,https://carejobs.now/travel-or-staff/surgical-techs/texas,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,VA,Virginia,23,2078,,40,11,0,29-2055,May 2025,32.49,,,https://carejobs.now/travel-or-staff/surgical-techs/virginia,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,WA,Washington,30,2113,54.3,40,9,0,29-2055,May 2025,37.15,,,https://carejobs.now/travel-or-staff/surgical-techs/washington,2026-12-25
+surgical-techs,Surgical Techs and Sterile Processing,WI,Wisconsin,24,2113,54,40,9,0,29-2055,May 2025,35.64,,,https://carejobs.now/travel-or-staff/surgical-techs/wisconsin,2026-12-25
+lab,Medical Lab Scientists and Technicians,TX,Texas,36,1484,,36,16,0,29-2010,May 2025,28.51,,,https://carejobs.now/travel-or-staff/lab/texas,2026-12-25
