@@ -54,8 +54,20 @@ All tables, charts, and PDFs are licensed **CC BY 4.0**. Reuse freely with attri
 - **Hugging Face:** [CareJobsNow/us-healthcare-posted-pay](https://huggingface.co/datasets/CareJobsNow/us-healthcare-posted-pay)
 - **15 new embeddable CC BY 4.0 US state maps (Datawrapper River, updated every Monday):** [PT](https://datawrapper.dwcdn.net/7uMNP/1/), [RT](https://datawrapper.dwcdn.net/aMsJY/1/), [OT](https://datawrapper.dwcdn.net/cD86l/1/), [SLP](https://datawrapper.dwcdn.net/gWAid/1/), [PTA](https://datawrapper.dwcdn.net/qOlaq/1/), [Pharmacist](https://datawrapper.dwcdn.net/DpQxm/1/), [Pharmacy Tech](https://datawrapper.dwcdn.net/HOV4C/1/), [ICU Nurse](https://datawrapper.dwcdn.net/l7iAu/1/), [APP (NP/PA)](https://datawrapper.dwcdn.net/NhNEc/1/), [Mental Health Therapist](https://datawrapper.dwcdn.net/wGFNN/1/), [RBT](https://datawrapper.dwcdn.net/GpvWn/1/), [ER Nurse](https://datawrapper.dwcdn.net/TKrrw/1/), [CT Tech](https://datawrapper.dwcdn.net/iuBJg/1/), [PCT](https://datawrapper.dwcdn.net/lKYNj/1/), [Physician](https://datawrapper.dwcdn.net/N4Q2v/1/)
 
-## Live AI Agent & Q1 2027 Endpoints (MCP, A2A, JSON)
+## Live AI Agent & Q1 2027 Endpoints (MCP, A2A, LLMs, JSON)
 
-- **January 2027 Travel Nurse Contract Starts (Top 20 US Metros & FY2027 GSA Stipends):** https://carejobs.now/2027/january-2027-travel-nurse-contract-starts?utm_source=github&utm_medium=benchmarks&utm_campaign=jan2027-wave
-- **Public MCP Server (`now.carejobs/healthcare-jobs` v1.1.0, 12 read-only tools):** `https://carejobs.now/api/mcp` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=now.carejobs) | [MCP Marketplace](https://mcp-marketplace.io/server/carejobs-now-healthcare-jobs-6c20))
-- **Public A2A Agent (multi-tool live posted pay + BLS + FY2027 GSA stipends):** `https://carejobs.now/api/a2a` (AgentCard v1.1.0: https://carejobs.now/.well-known/agent-card.json | [A2A Registry](https://www.a2a-registry.org/agent/now.carejobs.carejobsnow_healthcare_jobs_agent))
+- **Public MCP Server (`now.carejobs/healthcare-jobs` v1.1.0, 14 read-only Streamable HTTP tools, no API key):** `https://carejobs.now/api/mcp` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=now.carejobs) | [MCP Marketplace](https://mcp-marketplace.io/server/carejobs-now-healthcare-jobs-6c20) | [Setup & OpenAPI docs](https://carejobs.now/data))
+- **Public A2A Agent (multi-tool live posted pay, shift differentials, BLS & FY2027 GSA stipends):** `https://carejobs.now/api/a2a` (AgentCard: https://carejobs.now/.well-known/agent-card.json | [A2A Registry](https://www.a2a-registry.org/agent/now.carejobs.carejobsnow_healthcare_jobs_agent))
+- **AI Crawler & Grounding References (Claude, Perplexity, Gemini, ChatGPT):** [llms.txt](https://carejobs.now/llms.txt) | [llms-full.txt](https://carejobs.now/llms-full.txt) | [shift-differentials.json](https://carejobs.now/shift-differentials.json) | [pay.json](https://carejobs.now/pay.json)
+
+### Q1 2027 US Healthcare Hiring & Pay Hubs (Updated Dec 26, 2026)
+
+- **Extra PRN, Per-Diem & Weekend Shifts (255 state x role hubs):** https://carejobs.now/extra-shifts | [Per-diem nursing apps directory](https://carejobs.now/per-diem-nursing-apps)
+- **Hospital Shift Differentials & FLSA Overtime Calculator:** https://carejobs.now/shift-differentials
+- **Travel Contract vs Staff Job + Sign-On Bonus (153 state x work hubs):** https://carejobs.now/travel-or-staff | [January 2027 Travel RN Contract Starts](https://carejobs.now/2027/january-2027-travel-nurse-contract-starts)
+- **2027 New-Grad Hospital Residencies & First Clinical Roles (255 hubs):** https://carejobs.now/new-grad-2027
+- **Returning to Clinical Practice & State Board Reactivation Rules:** https://carejobs.now/return-to-practice
+- **Remote Clinical AI Trainer & Medical Reviewer Jobs ($60-$150/hr):** https://carejobs.now/remote-clinical-ai-jobs
+- **January 1, 2027 Caregiver & CNA Minimum-Wage Floors (State & City Checker):** https://carejobs.now/caregiver-minimum-wage
+- **Family Home Care Costs & Licensed Agency Directory by State and Town:** https://carejobs.now/home-care-costs
+- **Foreign-Trained Clinicians in the US & Care Jobs Abroad (95 origin countries):** https://carejobs.now/trained-abroad | https://carejobs.now/care-jobs-abroad
