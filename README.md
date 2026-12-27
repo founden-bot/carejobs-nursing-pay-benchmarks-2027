@@ -10,6 +10,10 @@ Browse the interactive web edition on GitHub Pages: **https://founden-bot.github
 
 [See how 67 hospitals and care employers interview](docs/how-us-hospitals-interview.md): their hiring steps, how long they take and what to prepare, from each employer's own careers pages, with [a free practice round](https://carejobs.now/hospital-interviews?utm_source=github&utm_medium=interviews).
 
+[Which hospitals test new hires for nicotine and drugs](docs/which-hospitals-test-for-nicotine-and-drugs.md): what 56 employers say about nicotine, marijuana, drug tests and vaccines before you start, with [a table](data/us-hospital-new-hire-tests.csv).
+
+[401(k) match and PTO by hospital](docs/hospital-401k-match-and-pto.md): what 85 employers say they add to a retirement plan and how much paid time off they give, with [a table](data/us-hospital-401k-match-and-pto.csv).
+
 ## Datasets Included (Version 2026-12-13)
 
 | Benchmark | Report & PDF | Permanent Mirrors | Live CareJobs.Now Hub |
