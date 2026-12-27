@@ -8,6 +8,8 @@ Browse the interactive web edition on GitHub Pages: **https://founden-bot.github
 
 [See nurse residencies, externships and new graduate jobs with posted pay](docs/2027-new-grad-rn-residencies-and-externships.md). The list shows what employers advertised on December 20, 2026. For openings available now, [choose a state](https://carejobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=nursing-directory).
 
+[See how 67 hospitals and care employers interview](docs/how-us-hospitals-interview.md): their hiring steps, how long they take and what to prepare, from each employer's own careers pages, with [a free practice round](https://carejobs.now/hospital-interviews?utm_source=github&utm_medium=interviews).
+
 ## Datasets Included (Version 2026-12-13)
 
 | Benchmark | Report & PDF | Permanent Mirrors | Live CareJobs.Now Hub |
