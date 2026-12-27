@@ -61,9 +61,10 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Interview: Akron Children's asks candidates to answer behavioral questions in a process it describes as Targeted Selection.
 - Getting ready: Applicants are asked to bring a copy of their resume and to dress professionally.
 - After an offer: Akron Children's requires final candidates to pass drug and background screenings before employment.
+- After an offer: Akron Children's answers page says final candidates must pass nicotine, drug and background screenings.
 - Following up: Applicants can check the status of their application online.
 
-[Akron Children's interview process, questions and a free practice round](https://carejobs.now/employers/akron-childrens/interview?utm_source=github&utm_medium=interviews). Source: [Hiring Process, Akron Children's careers](https://careers.akronchildrens.org/hiring-process).
+[Akron Children's interview process, questions and a free practice round](https://carejobs.now/employers/akron-childrens/interview?utm_source=github&utm_medium=interviews). Source: [Hiring Process, Akron Children's careers](https://careers.akronchildrens.org/hiring-process), [Does Akron Children's require drug testing for employment?](https://akronchildrens.org/faqs/Does-Akron-Children-s-require-drug-testing-for-employment.html).
 
 ## Ascension
 
@@ -94,6 +95,8 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Hiring step: Atlantic Health invites applicants whose experience matches its requirements to come in for an interview.
 - Interview: Atlantic Health interviews can take one visit or several visits.
 - How long it takes: Atlantic Health says supporting roles may move faster than licensed roles.
+- After an offer: Atlantic Health requires new hires to pass a drug test and a background check.
+- After an offer: Atlantic Health asks new hires for their immunization records and a health assessment.
 - Following up: Atlantic Health emails every applicant once the position they applied for is filled.
 
 [Atlantic Health interview process, questions and a free practice round](https://carejobs.now/employers/atlantic-health/interview?utm_source=github&utm_medium=interviews). Source: [Our hiring process, Atlantic Health careers](https://www.atlantichealth.org/careers/working-at-atlantic-health/our-hiring-process).
@@ -127,6 +130,7 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - After an offer: New hires start the HireRight background check within 48 business hours of accepting the offer.
 - After an offer: The Employee Health visit includes a drug test and a blood tuberculosis test.
 - After an offer: New hires confirm their medical information with pre-placement questionnaires and upload vaccination records.
+- After an offer: Baylor Scott & White Health requires a flu vaccine during flu season, typically October to March.
 
 [Baylor Scott & White Health interview process, questions and a free practice round](https://carejobs.now/employers/baylor-scott-and-white-health/interview?utm_source=github&utm_medium=interviews). Source: [Interview process, Baylor Scott & White Health](https://jobs.bswhealth.com/us/en/interview-process), [Pre-hire process, Baylor Scott & White Health](https://jobs.bswhealth.com/us/en/pre-hire-process).
 
@@ -139,8 +143,9 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Getting ready: BID Needham requires original documents proving eligibility to work in the United States.
 - Getting ready: Candidates should include contact information for their professional references on their resume or another document.
 - After an offer: BID Needham requires a criminal background check, pre-employment health screening, reference checks and verification of certification, licensure or registration.
+- After an offer: Beth Israel Lahey Health requires all staff to have a flu vaccine as a condition of employment.
 
-[Beth Israel Lahey Health interview process, questions and a free practice round](https://carejobs.now/employers/beth-israel-lahey-health/interview?utm_source=github&utm_medium=interviews). Source: [Our Hiring Process, BID Needham (a Beth Israel Lahey Health hospital)](https://www.bidneedham.org/careers/hiring-process).
+[Beth Israel Lahey Health interview process, questions and a free practice round](https://carejobs.now/employers/beth-israel-lahey-health/interview?utm_source=github&utm_medium=interviews). Source: [Our Hiring Process, BID Needham (a Beth Israel Lahey Health hospital)](https://www.bidneedham.org/careers/hiring-process), [Careers, Beth Israel Lahey Health](https://bilh.org/careers).
 
 ## Brookdale Senior Living
 
@@ -199,9 +204,11 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - What it looks for: It says it looks for people who can adapt to work well with others who are different or have unique needs. Practice: "Describe a time when you had to adapt your work to someone with unique needs. How did it go?"
 - After an offer: It asks for references during either the interview stage or the offer stage.
 - After an offer: It says employees who work in patient care buildings must receive the influenza vaccine every year.
+- After an offer: Children's Hospital of Philadelphia asks applicants to confirm that they do not use tobacco, except for jobs with regular hours in New Jersey.
+- After an offer: Someone who used tobacco in the past 30 days must agree to join a program to quit before starting there.
 - Following up: Applicants can view their application status by logging into their Candidate Home.
 
-[Children's Hospital of Philadelphia interview process, questions and a free practice round](https://carejobs.now/employers/childrens-hospital-of-philadelphia/interview?utm_source=github&utm_medium=interviews). Source: [How We Hire, Children's Hospital of Philadelphia](https://careers.chop.edu/us/en/how-we-hire).
+[Children's Hospital of Philadelphia interview process, questions and a free practice round](https://carejobs.now/employers/childrens-hospital-of-philadelphia/interview?utm_source=github&utm_medium=interviews). Source: [How We Hire, Children's Hospital of Philadelphia](https://careers.chop.edu/us/en/how-we-hire), [Tobacco statement, CHOP careers](https://careers.chop.edu/us/en/tobacco-statement).
 
 ## CHRISTUS Health
 
@@ -283,8 +290,9 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - How long it takes: Denver Health says applicants who hear nothing within a week should contact it directly.
 - How long it takes: Denver Health hires throughout the year and starts each new hire in the residency cohort nearest their start date.
 - After an offer: Denver Health uses a vendor to send electronic reference surveys as part of its selection process.
+- After an offer: Denver Health requires applicants for safety-sensitive jobs to pass a drug test after a conditional offer.
 
-[Denver Health interview process, questions and a free practice round](https://carejobs.now/employers/denver-health/interview?utm_source=github&utm_medium=interviews). Source: [Nursing residency and hiring process, Denver Health](https://www.denverhealth.org/for-professionals/careers/nurse-recruitment/nursing-residency).
+[Denver Health interview process, questions and a free practice round](https://carejobs.now/employers/denver-health/interview?utm_source=github&utm_medium=interviews). Source: [Nursing residency and hiring process, Denver Health](https://www.denverhealth.org/for-professionals/careers/nurse-recruitment/nursing-residency), [its open job postings (171 of 171 say it)](https://carejobs.now/jobs/denver-health/adult-outpatient-psychologist).
 
 ## Duke Health
 
@@ -295,10 +303,13 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Hiring step: Duke Health first makes a verbal offer, then sends an official email offer with more details.
 - After an offer: After the email offer is accepted, the new hire completes onboarding to join the team.
 - After an offer: New hires are invited to a system-wide virtual orientation, usually on their first day.
+- After an offer: Duke requires a health assessment and a drug screen before you start in a patient care building.
+- After an offer: Duke requires a flu vaccine every year.
+- After an offer: Duke requires whooping cough immunity for anyone who may care for children of 18 months or younger.
 - Following up: Applicants can check their application status by logging in to the careers site.
 - Following up: Questions the onboarding materials do not answer go to the hiring manager directly.
 
-[Duke Health interview process, questions and a free practice round](https://carejobs.now/employers/duke-health/interview?utm_source=github&utm_medium=interviews). Source: [Our Hiring Process, Duke Health](https://careers.dukehealth.org/us/en/hiring-process).
+[Duke Health interview process, questions and a free practice round](https://carejobs.now/employers/duke-health/interview?utm_source=github&utm_medium=interviews). Source: [Our Hiring Process, Duke Health](https://careers.dukehealth.org/us/en/hiring-process), [Placement Health Review Requirements, Duke Human Resources](https://hr.duke.edu/wellness/eohw/placement-health-review-requirements/).
 
 ## Emory Healthcare
 
@@ -386,11 +397,12 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - After an offer: After an offer, Houston Methodist runs a background check and a post-offer physical.
 - After an offer: After an offer, candidates are screened for drug and tobacco use, including nicotine gum and patches.
 - After an offer: Houston Methodist employees must receive the annual flu vaccine during flu season or obtain an approved exemption.
+- After an offer: Houston Methodist withdraws a job offer when the nicotine test is positive, and you can apply again 90 days later.
 - Following up: Applicants check their application status by clicking Returning Job Seekers at the top of the career website.
 - Fake offers: Houston Methodist says it never asks for gift cards or money during its application or hiring process.
 - Fake offers: Houston Methodist says it never requests sensitive information through social media or messaging apps.
 
-[Houston Methodist interview process, questions and a free practice round](https://carejobs.now/employers/houston-methodist/interview?utm_source=github&utm_medium=interviews). Source: [Hiring process, Houston Methodist careers](https://houstonmethodistcareers.org/hiring-process.html).
+[Houston Methodist interview process, questions and a free practice round](https://carejobs.now/employers/houston-methodist/interview?utm_source=github&utm_medium=interviews). Source: [Hiring process, Houston Methodist careers](https://houstonmethodistcareers.org/hiring-process.html), [Hiring process, Houston Methodist careers](https://www.houstonmethodistcareers.org/hiring-process.html).
 
 ## Humana
 
@@ -452,10 +464,11 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Getting ready: Lifepoint tells candidates to choose clothing and accessories suited to the role that make them feel confident.
 - After an offer: Lifepoint asks candidates to undergo a pre-employment background check.
 - After an offer: After an offer is accepted, Lifepoint's team guides the new hire through paperwork and preparation for the first day.
+- After an offer: Lifepoint Health requires a drug screen for every position.
 - Following up: Lifepoint candidates follow each application's progress by logging into their candidate profile.
 - Fake offers: Lifepoint says it never requests Social Security numbers, bank account details or payment during recruitment.
 
-[LifePoint Health interview process, questions and a free practice round](https://carejobs.now/employers/lifepoint-health/interview?utm_source=github&utm_medium=interviews). Source: [How We Hire, Lifepoint Health](https://jobs.lifepointhealth.net/how-we-hire), [Recruitment Fraud Notice, Lifepoint Health](https://jobs.lifepointhealth.net/recruitment-fraud).
+[LifePoint Health interview process, questions and a free practice round](https://carejobs.now/employers/lifepoint-health/interview?utm_source=github&utm_medium=interviews). Source: [How We Hire, Lifepoint Health](https://jobs.lifepointhealth.net/how-we-hire), [Recruitment Fraud Notice, Lifepoint Health](https://jobs.lifepointhealth.net/recruitment-fraud), [How we hire, Lifepoint Health careers](https://jobs.lifepointhealth.net/how-we-hire/).
 
 ## LifeStance Health
 
@@ -540,6 +553,7 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Getting ready: Mercy Health asks applicants to watch their email and text messages for updates and instructions.
 - What it looks for: Mercy Health says its ministry rests on the belief that every individual has inherent worth. Practice: "Tell me about a time a patient or family member was upset with you. What did you do to restore their trust?"
 - After an offer: Mercy Health accepts offers through the candidate home account, where new hires complete acceptance steps.
+- After an offer: Mercy Health requires everyone it employs to meet its standard vaccination requirements.
 - Following up: Applicants check their status by logging in to their candidate home account and opening Manage Applications.
 
 [Mercy Health (Ohio and Kentucky) interview process, questions and a free practice round](https://carejobs.now/employers/mercy-health-ohio-kentucky/interview?utm_source=github&utm_medium=interviews). Source: [Let Us Make Your Candidate Experience Remarkable, Mercy Health](https://careers.mercy.com/us/en/hiringprocess), [Frequently Asked Questions, Mercy Health careers](https://careers.mercy.com/us/en/frequently-asked-questions).
@@ -593,8 +607,11 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Getting ready: Nationwide Children's recommends listing your full employment history and explaining any gaps on the application.
 - After an offer: Nationwide Children's requires new hires to complete a background check, a drug screen and any needed immunizations.
 - After an offer: Nationwide Children's requires every nurse it hires to attend a one-day hospital orientation.
+- After an offer: Nationwide Children's health assessment for new hires includes a urine drug screen.
+- After an offer: Nationwide Children's requires the flu vaccine for new hires from November through March.
+- After an offer: Nationwide Children's asks new hires for one adult dose of the Tdap vaccine.
 
-[Nationwide Children's Hospital interview process, questions and a free practice round](https://carejobs.now/employers/nationwide-childrens-hospital/interview?utm_source=github&utm_medium=interviews). Source: [Next Steps and FAQs, Nationwide Children's Hospital](https://www.nationwidechildrens.org/careers/whats-your-passion/application-faqs), [Applications and Orientation, Nationwide Children's Hospital](https://www.nationwidechildrens.org/applications-and-orientation).
+[Nationwide Children's Hospital interview process, questions and a free practice round](https://carejobs.now/employers/nationwide-childrens-hospital/interview?utm_source=github&utm_medium=interviews). Source: [Next Steps and FAQs, Nationwide Children's Hospital](https://www.nationwidechildrens.org/careers/whats-your-passion/application-faqs), [Applications and Orientation, Nationwide Children's Hospital](https://www.nationwidechildrens.org/applications-and-orientation), [New Employee Resources, Nationwide Children's Hospital](https://www.nationwidechildrens.org/new-employee-orientation-resources), [Employee Health Services New Hire Screening Requirements, Nationwide Children's Hospital](https://www.nationwidechildrens.org/-/media/nch/careers/documents/ehs--new-hire-health-assessment-screening-requirements-03042022.pdf).
 
 ## Nemours Children's Health
 
@@ -829,9 +846,10 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Getting ready: UChicago Medicine tells candidates to bring one to four questions to ask during the interview.
 - Getting ready: UChicago Medicine asks candidates to have their resume on hand for reference.
 - After an offer: On the first day, new hires attend a full-day orientation that covers HR information and IT access.
+- After an offer: UChicago Medicine requires a physical, a background check, a drug screen and its flu vaccine rules to be met before anyone is hired.
 - Following up: Applicants can check the status of a current application in UCM Careers under Manage My Profile.
 
-[UChicago Medicine interview process, questions and a free practice round](https://carejobs.now/employers/uchicago-medicine/interview?utm_source=github&utm_medium=interviews). Source: [Hiring Process, UChicago Medicine careers](https://www.uchicagomedicine.org/about-us/careers/hiring-process).
+[UChicago Medicine interview process, questions and a free practice round](https://carejobs.now/employers/uchicago-medicine/interview?utm_source=github&utm_medium=interviews). Source: [Hiring Process, UChicago Medicine careers](https://www.uchicagomedicine.org/about-us/careers/hiring-process), [its open job postings (158 of 218 say it)](https://carejobs.now/jobs/uchicago-medicine/administrative-assistant-i-full-time-day).
 
 ## UnitedHealth Group
 
@@ -839,13 +857,14 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Hiring step: A recruiter may schedule a phone, video or in-person interview for selected candidates.
 - Getting ready: UnitedHealth Group tells candidates to research the organization and review common interview questions.
 - After an offer: After an offer, a recruiter guides the candidate through the onboarding process.
+- After an offer: UnitedHealth Group requires candidates to pass a drug test before they begin work.
 - Following up: Across the family of businesses, applicants get email updates on their application status during hiring.
 - Following up: Candidates can also check their progress on the Candidate Dashboard.
 - Fake offers: The company says a phone call asking for payment during hiring, onboarding or for equipment is not legitimate.
 - Fake offers: The company does not recruit or communicate with applicants through public email platforms such as Google, Yahoo or Hotmail.
 - Fake offers: The company advises candidates not to hold interviews on messaging platforms or similar apps.
 
-[UnitedHealth Group interview process, questions and a free practice round](https://carejobs.now/employers/unitedhealth-group/interview?utm_source=github&utm_medium=interviews). Source: [Hiring process, UnitedHealth Group](https://www.unitedhealthgroup.com/careers/en/hiring-process.html), [Fraudulent activity, UnitedHealth Group](https://www.unitedhealthgroup.com/careers/en/policies/fraudulent-activity.html).
+[UnitedHealth Group interview process, questions and a free practice round](https://carejobs.now/employers/unitedhealth-group/interview?utm_source=github&utm_medium=interviews). Source: [Hiring process, UnitedHealth Group](https://www.unitedhealthgroup.com/careers/en/hiring-process.html), [Fraudulent activity, UnitedHealth Group](https://www.unitedhealthgroup.com/careers/en/policies/fraudulent-activity.html), [its open job postings (1613 of 1626 say it)](https://carejobs.now/jobs/unitedhealth-group/10k-sob-full-time-registered-nurse-kansas-city).
 
 ## University Hospitals
 
@@ -854,6 +873,9 @@ A manager can run an interview differently, so go by what your recruiter tells y
 - Getting ready: University Hospitals advises applicants to apply only for roles they are well-qualified for and have reviewed.
 - Getting ready: University Hospitals asks candidates to show expertise, courtesy, honesty and a positive attitude in the interview.
 - What it looks for: University Hospitals hires people who embody its core values of service excellence, integrity, compassion, belonging and trust. Practice: "Describe a time you showed compassion to a patient or family member on a busy shift. How did you handle it?"
+- After an offer: University Hospitals in Ohio tests new hires for marijuana after the offer.
+- After an offer: University Hospitals does not allow marijuana use, medical use included, whatever the state's law says.
+- After an offer: University Hospitals includes a drug test in the health assessment that follows an accepted offer.
 - Following up: University Hospitals tells applicants to watch their email for further communications about their application.
 
 [University Hospitals interview process, questions and a free practice round](https://carejobs.now/employers/university-hospitals/interview?utm_source=github&utm_medium=interviews). Source: [Our Hiring Process, University Hospitals careers](https://careers.uhhospitals.org/hiring-process/).
