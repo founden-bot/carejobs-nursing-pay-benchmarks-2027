@@ -4,6 +4,8 @@ Open CC BY 4.0 datasets and house-styled PDF reports published by [CareJobs.Now]
 
 Browse the interactive web edition on GitHub Pages: **https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/**
 
+- **[January 2027 US Caregiver, Home Health Aide, CNA & LPN Openings and Posted Pay Snapshot](docs/jan-2027-us-caregiver-cna-lpn-openings.md)** ([CSV dataset](data/jan-2027-us-caregiver-cna-lpn-openings.csv)): 29,288+ open US Caregiver (71% posting pay), HHA (64%), CNA (52%), and LPN (50%) roles with BLS OEWS state wage percentiles and direct state job hubs.
+
 ## Looking for a nursing job?
 
 [See nurse residencies, externships and new graduate jobs with posted pay](docs/2027-new-grad-rn-residencies-and-externships.md). The list shows what employers advertised on December 20, 2026. For openings available now, [choose a state](https://carejobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=nursing-directory).
