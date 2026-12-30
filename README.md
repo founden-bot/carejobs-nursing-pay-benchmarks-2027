@@ -8,6 +8,8 @@ Browse the interactive web edition on GitHub Pages: **https://founden-bot.github
 
 ## Looking for a nursing job?
 
+**[January 2027 US Travel Nursing, RN, LPN, and CNA Openings (Posted Pay, Verified Dec 30, 2026)](docs/january-2027-travel-nursing-and-clinical-openings.md)**: Verified direct-apply US travel RN ($41-$87/hr), RN, LPN, and CNA roles plus active [GHR Healthcare travel & staffing openings](https://carejobs.now/employers/ghr-healthcare-llc/jobs?utm_source=github&utm_medium=nursing-benchmarks-q1-2027).
+
 [See nurse residencies, externships and new graduate jobs with posted pay](docs/2027-new-grad-rn-residencies-and-externships.md). The list shows what employers advertised on December 20, 2026. For openings available now, [choose a state](https://carejobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=nursing-directory).
 
 [See how 67 hospitals and care employers interview](docs/how-us-hospitals-interview.md): their hiring steps, how long they take and what to prepare, from each employer's own careers pages, with [a free practice round](https://carejobs.now/hospital-interviews?utm_source=github&utm_medium=interviews).
