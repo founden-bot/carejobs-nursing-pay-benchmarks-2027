@@ -1,17 +1,18 @@
-# January 2027 US Travel Nurse & Allied Healthcare Direct-Apply Contracts (Live 51-State Snapshot)
+# US travel nursing and allied health listings on December 31, 2026
 
-Updated **2026-12-31** from CareJobs.Now hourly-refreshed US clinical hiring feeds. License: **CC BY 4.0**.
+[Search assignments by date and compare pay by state](https://founden-bot.github.io/carejobs-nursing-pay-benchmarks-2027/travel-contracts-2027.html)
 
-- **Total live direct-apply travel contracts:** 23,486 across all 51 US states & DC
-- **Contracts with explicit posted pay:** 17,722 (national median **$2,231/wk**)
-- **By hospital unit / specialty:** Med-Surg/Tele (6,549), ICU/Critical Care (3,658), ER/Emergency (3,641), OR/PACU (2,721), L&D/NICU (1,609), Pediatrics/PICU (616), Behavioral/Psych (183)
-- **Live searchable direct-apply contracts:** https://carejobs.now/travel-healthcare-jobs/direct-apply?utm_source=github-travel&utm_medium=referral&utm_campaign=jan-travel-surge-2027
-- **Live hourly RSS 2.0 feed:** https://carejobs.now/travel-healthcare-jobs/feed.xml?source=github-travel
-- **Live MCP tool for AI assistants:** `find_travel_healthcare_contracts` on `https://carejobs.now/api/mcp`
+This snapshot covers all start dates. The number of openings that begin in any given month changes as employers post and fill assignments.
+
+- **23,486 travel listings** across all 50 US states and Washington, DC
+- **17,722 listings with posted pay**, with a median of **$2,231 per week**
+- **[Current US travel contracts](https://carejobs.now/travel-healthcare-jobs/direct-apply?utm_source=github-travel&utm_medium=referral&utm_campaign=contract-starts)** by state, role and unit
+- **[Travel jobs by RSS](https://carejobs.now/travel-healthcare-jobs/feed.xml?source=github-travel)** for readers who want new listings
+- **[Remote clinical AI roles](https://carejobs.now/remote-clinical-ai-jobs?utm_source=github-travel&utm_medium=referral&utm_campaign=clinical-ai)** for clinicians seeking work outside a travel assignment
 
 ## Top 25 US States by Open Travel Contracts (2026-12-31)
 
-| State | Live Contracts | Travel RN/LPN | Travel Allied | With Posted Pay | Median Weekly Pay |
+| State | Listings | Nursing | Other roles | With Posted Pay | Median Weekly Pay |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [Texas (TX)](https://carejobs.now/travel-healthcare-jobs/direct-apply?state=texas&utm_source=github-travel&utm_medium=referral&utm_campaign=jan-travel-surge-2027) | 1,978 | 1,895 | 83 | 1,494 | $1,880/wk |
 | [California (CA)](https://carejobs.now/travel-healthcare-jobs/direct-apply?state=california&utm_source=github-travel&utm_medium=referral&utm_campaign=jan-travel-surge-2027) | 1,925 | 1,891 | 34 | 1,440 | $2,556/wk |
@@ -39,6 +40,6 @@ Updated **2026-12-31** from CareJobs.Now hourly-refreshed US clinical hiring fee
 | [New Hampshire (NH)](https://carejobs.now/travel-healthcare-jobs/direct-apply?state=new-hampshire&utm_source=github-travel&utm_medium=referral&utm_campaign=jan-travel-surge-2027) | 419 | 390 | 29 | 334 | $2,370/wk |
 | [Kansas (KS)](https://carejobs.now/travel-healthcare-jobs/direct-apply?state=kansas&utm_source=github-travel&utm_medium=referral&utm_campaign=jan-travel-surge-2027) | 412 | 380 | 32 | 316 | $2,119/wk |
 
-## Methodology & Attribution
+## Source
 
-Counts reflect deduplicated live US travel nursing and allied clinical contracts aggregated hourly from verified healthcare staffing and hospital feeds, excluding expired postings. Weekly medians represent posted gross weekly compensation (taxable base plus stipends where stated). Cite as: CareJobs.Now (2026-12-31), *January 2027 US Travel Nurse & Allied Healthcare Direct-Apply Contracts*, https://carejobs.now/travel-healthcare-jobs/direct-apply?utm_source=github-travel&utm_medium=referral&utm_campaign=jan-travel-surge-2027.
+CareJobs.Now, December 31, 2026. [Download the state data](../data/jan-2027-us-travel-contracts.json) under CC BY 4.0. Weekly pay includes stipends where listed. Other roles include therapy, imaging, lab, surgical tech, nursing assistant and nurse practitioner jobs.
