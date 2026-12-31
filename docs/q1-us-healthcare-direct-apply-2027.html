@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>January 2027 Q1 US Hospital, Home Health &amp; Allied Health Direct-Apply Directory | CareJobs.Now</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #18181b; background: #ffffff; margin: 0; padding: 24px 16px 48px; line-height: 1.5; }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p.lead { color: #52525b; max-width: 680px; margin: 0 0 20px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 20px; }
+  .pill { display: inline-block; padding: 8px 14px; border: 1px solid #d4d4d8; border-radius: 999px; color: #18181b; text-decoration: none; font-size: 13px; font-weight: 600; }
+  .pill.primary { background: #18181b; color: #ffffff; border-color: #18181b; }
+  input { width: 100%; max-width: 340px; padding: 10px 12px; border: 1px solid #d4d4d8; border-radius: 8px; font-size: 14px; margin-bottom: 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #e4e4e7; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #52525b; }
+  a.btn { color: #18181b; font-weight: 600; text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>January 2027 Q1 US Hospital, Home Health &amp; Allied Health Direct-Apply Directory</h1>
+  <p class="lead">Live 51-state index of direct-apply US hospital systems, home health and senior care teams, and allied health and diagnostic lab openings powered by CareJobs.Now (refreshed hourly, CC BY 4.0).</p>
+  <div class="pills">
+    <a class="pill primary" href="https://carejobs.now/us-healthcare-jobs/direct-apply?utm_source=github-q1-direct&utm_medium=referral&utm_campaign=jan-q1-hiring-2027">All Q1 direct-apply openings</a>
+    <a class="pill" href="https://carejobs.now/us-healthcare-jobs/direct-apply?sector=hospital&utm_source=github-q1-direct&utm_medium=referral&utm_campaign=jan-q1-hiring-2027">Hospitals (7,818)</a>
+    <a class="pill" href="https://carejobs.now/us-healthcare-jobs/direct-apply?sector=home-health&utm_source=github-q1-direct&utm_medium=referral&utm_campaign=jan-q1-hiring-2027">Home health &amp; senior care (1,066)</a>
+    <a class="pill" href="https://carejobs.now/us-healthcare-jobs/direct-apply?sector=allied-health&utm_source=github-q1-direct&utm_medium=referral&utm_campaign=jan-q1-hiring-2027">Allied health &amp; lab (1,715)</a>
+    <a class="pill" href="https://carejobs.now/us-healthcare-jobs/feed.xml?source=github-q1-direct">Live RSS feed</a>
+  </div>
+  <input id="q" type="search" placeholder="Filter by US state code (e.g. PA, AZ, IL, CA, TX)..." aria-label="Filter states" />
+  <table>
+    <thead><tr><th>State</th><th>Snapshot</th><th>Hospitals</th><th>Home Health</th><th>Allied &amp; Lab</th><th>Direct Apply</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+<script>
+const STATES = [{"st":"CA","total":1147,"h":924,"hh":89,"al":134},{"st":"TX","total":951,"h":740,"hh":30,"al":181},{"st":"NY","total":753,"h":616,"hh":46,"al":91},{"st":"FL","total":660,"h":432,"hh":68,"al":160},{"st":"NC","total":636,"h":502,"hh":62,"al":72},{"st":"MO","total":627,"h":543,"hh":22,"al":62},{"st":"PA","total":604,"h":490,"hh":71,"al":43},{"st":"IL","total":423,"h":345,"hh":24,"al":54},{"st":"GA","total":277,"h":193,"hh":40,"al":44},{"st":"MA","total":261,"h":174,"hh":58,"al":29},{"st":"AZ","total":254,"h":126,"hh":32,"al":96},{"st":"WA","total":225,"h":169,"hh":29,"al":27},{"st":"TN","total":213,"h":153,"hh":27,"al":33},{"st":"VA","total":212,"h":129,"hh":27,"al":56},{"st":"OH","total":212,"h":129,"hh":38,"al":45},{"st":"CO","total":211,"h":125,"hh":23,"al":63},{"st":"MI","total":187,"h":118,"hh":39,"al":30},{"st":"OK","total":159,"h":130,"hh":5,"al":24},{"st":"WI","total":153,"h":80,"hh":29,"al":44},{"st":"VT","total":152,"h":127,"hh":7,"al":18},{"st":"NJ","total":149,"h":101,"hh":41,"al":7},{"st":"OR","total":146,"h":100,"hh":10,"al":36},{"st":"CT","total":143,"h":97,"hh":25,"al":21},{"st":"MD","total":128,"h":92,"hh":18,"al":18},{"st":"AR","total":127,"h":83,"hh":8,"al":36},{"st":"LA","total":126,"h":90,"hh":10,"al":26},{"st":"IN","total":119,"h":87,"hh":16,"al":16},{"st":"SC","total":100,"h":72,"hh":11,"al":17},{"st":"KS","total":99,"h":71,"hh":9,"al":19},{"st":"NM","total":90,"h":64,"hh":9,"al":17},{"st":"SD","total":89,"h":54,"hh":9,"al":26},{"st":"IA","total":85,"h":59,"hh":11,"al":15},{"st":"ME","total":77,"h":52,"hh":17,"al":8},{"st":"MN","total":72,"h":42,"hh":14,"al":16},{"st":"ID","total":68,"h":52,"hh":8,"al":8},{"st":"NE","total":67,"h":48,"hh":8,"al":11},{"st":"AL","total":65,"h":29,"hh":19,"al":17},{"st":"KY","total":65,"h":49,"hh":9,"al":7},{"st":"AK","total":61,"h":42,"hh":1,"al":18},{"st":"NH","total":55,"h":40,"hh":7,"al":8},{"st":"MT","total":52,"h":39,"hh":3,"al":10},{"st":"ND","total":50,"h":38,"hh":6,"al":6},{"st":"DC","total":40,"h":33,"hh":1,"al":6},{"st":"MS","total":40,"h":21,"hh":7,"al":12},{"st":"NV","total":36,"h":28,"hh":2,"al":6},{"st":"WV","total":34,"h":17,"hh":7,"al":10},{"st":"UT","total":29,"h":26,"hh":2,"al":1},{"st":"DE","total":20,"h":10,"hh":6,"al":4},{"st":"HI","total":19,"h":12,"hh":2,"al":5},{"st":"WY","total":16,"h":13,"hh":1,"al":2},{"st":"RI","total":15,"h":12,"hh":3,"al":0}];
+const UTM = "utm_source=github-q1-direct&utm_medium=referral&utm_campaign=jan-q1-hiring-2027";
+const tbody = document.getElementById("rows");
+function render(f) {
+  const q = (f || "").trim().toUpperCase();
+  const list = q ? STATES.filter(s => s.st.includes(q)) : STATES;
+  tbody.innerHTML = list.map(s => "<tr><td><strong>" + s.st + "</strong></td><td>" + s.total.toLocaleString("en-US") + "</td><td>" + s.h.toLocaleString("en-US") + "</td><td>" + s.hh.toLocaleString("en-US") + "</td><td>" + s.al.toLocaleString("en-US") + "</td><td><a class=\"btn\" href=\"https://carejobs.now/us-healthcare-jobs/direct-apply?state=" + s.st.toLowerCase() + "&" + UTM + "\">Apply in " + s.st + "</a></td></tr>").join("");
+}
+document.getElementById("q").addEventListener("input", e => render(e.target.value));
+render("");
+</script>
+</body>
+</html>
