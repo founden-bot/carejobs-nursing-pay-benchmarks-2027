@@ -6,6 +6,14 @@ Browse the interactive web edition on GitHub Pages: **https://founden-bot.github
 
 - **[January 2027 US Caregiver, Home Health Aide, CNA & LPN Openings and Posted Pay Snapshot](docs/jan-2027-us-caregiver-cna-lpn-openings.md)** ([CSV dataset](data/jan-2027-us-caregiver-cna-lpn-openings.csv)): 29,288+ open US Caregiver (71% posting pay), HHA (64%), CNA (52%), and LPN (50%) roles with BLS OEWS state wage percentiles and direct state job hubs.
 
+## Q1 2027 Live Direct-Apply Hubs & RSS Feeds (Refreshed Hourly)
+
+- **[Direct-Apply US Hospital, Home Health & Allied Health Jobs](https://carejobs.now/us-healthcare-jobs/direct-apply?utm_source=github&utm_medium=benchmarks-readme&utm_campaign=q1-2027-direct-apply)** ([RSS feed](https://carejobs.now/us-healthcare-jobs/feed.xml)): Hourly-refreshed US hospital system, home health, senior care, therapy, imaging, lab, and surgical tech openings across all 50 states and DC (3,621 in national head; 21,547 in Texas state shard alone).
+- **[Direct-Apply US Travel Nursing & Allied Health Contracts](https://carejobs.now/travel-healthcare-jobs/direct-apply?utm_source=github&utm_medium=benchmarks-readme&utm_campaign=q1-2027-direct-apply)** ([RSS feed](https://carejobs.now/travel-healthcare-jobs/feed.xml)): Live US travel RN, LPN, CNA, PT/OT/SLP, imaging, lab, surgical tech, and NP/PA contracts filtered by state and unit specialty (CA 3,132, TX 2,654, FL 1,559, NC 1,468, IL 1,237, OH 1,040, NY 969, PA 831).
+- **[Local PRN, Per-Diem & Weekend Hospital Shifts](https://carejobs.now/extra-shifts?utm_source=github&utm_medium=benchmarks-readme&utm_campaign=q1-2027-direct-apply)** ([RSS feed](https://carejobs.now/extra-shifts/feed.xml)): Immediate local PRN, float-pool, and weekend-only shifts.
+- **[Cross-Border Compact Healthcare Jobs Near State Lines](https://carejobs.now/cross-border-healthcare-jobs?utm_source=github&utm_medium=benchmarks-readme&utm_campaign=q1-2027-direct-apply)** and **[Home Health & Hospice Jobs by Service Area](https://carejobs.now/home-health-and-hospice-jobs/by-area?utm_source=github&utm_medium=benchmarks-readme&utm_campaign=q1-2027-direct-apply)**.
+- **[Free Keyless MCP Server (21 live tools)](https://carejobs.now/api/mcp)** for Claude, Cursor, Grok, and ChatGPT.
+
 ## Looking for a nursing job?
 
 **[January 2027 US Travel Nursing, RN, LPN, and CNA Openings (Posted Pay, Verified Dec 30, 2026)](docs/january-2027-travel-nursing-and-clinical-openings.md)**: Verified direct-apply US travel RN ($41-$87/hr), RN, LPN, and CNA roles plus active [GHR Healthcare travel & staffing openings](https://carejobs.now/employers/ghr-healthcare-llc/jobs?utm_source=github&utm_medium=nursing-benchmarks-q1-2027).
