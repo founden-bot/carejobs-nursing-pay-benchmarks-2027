@@ -1,0 +1,857 @@
+{
+  "generated_at": "2026-12-31T05:44:31.325Z",
+  "source": "https://carejobs.now/us-healthcare-jobs/direct-apply",
+  "rss_feed": "https://carejobs.now/us-healthcare-jobs/feed.xml",
+  "license": "CC BY 4.0",
+  "summary": {
+    "head_snapshot_openings": 10599,
+    "with_posted_pay": 5525,
+    "states_covered": 51,
+    "sectors": {
+      "hospital": 7818,
+      "home-health": 1066,
+      "allied-health": 1715
+    }
+  },
+  "featured_q1_direct_employers": [
+    {
+      "employer": "Geisinger",
+      "openings": 240,
+      "states": [
+        "PA"
+      ],
+      "sectors": [
+        "hospital"
+      ]
+    },
+    {
+      "employer": "Endeavor Health",
+      "openings": 73,
+      "states": [
+        "IL"
+      ],
+      "sectors": [
+        "hospital"
+      ]
+    },
+    {
+      "employer": "Sonora Quest Laboratories",
+      "openings": 72,
+      "states": [
+        "AZ",
+        "CO",
+        "NE",
+        "NV",
+        "WY"
+      ],
+      "sectors": [
+        "allied-health"
+      ]
+    },
+    {
+      "employer": "Mercy",
+      "openings": 51,
+      "states": [
+        "AR",
+        "MO",
+        "OK"
+      ],
+      "sectors": [
+        "allied-health",
+        "hospital"
+      ]
+    },
+    {
+      "employer": "Sunrise Senior Living Mgmt Inc",
+      "openings": 29,
+      "states": [
+        "CA",
+        "DE",
+        "IL",
+        "MA",
+        "NJ"
+      ],
+      "sectors": [
+        "home-health"
+      ]
+    },
+    {
+      "employer": "Sunrise Senior Living Services",
+      "openings": 6,
+      "states": [
+        "NC",
+        "NJ"
+      ],
+      "sectors": [
+        "home-health"
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "CA",
+      "total": 1147,
+      "hospital": 924,
+      "home_health": 89,
+      "allied_health": 134,
+      "with_pay": 907,
+      "sample_employers": [
+        "Sunrise Senior Living Mgmt Inc",
+        "Adventist Health",
+        "CommonSpirit Health",
+        "OneOncology",
+        "Nitelines USA, Inc."
+      ]
+    },
+    {
+      "state": "TX",
+      "total": 951,
+      "hospital": 740,
+      "home_health": 30,
+      "allied_health": 181,
+      "with_pay": 321,
+      "sample_employers": [
+        "One Medical",
+        "Aramark",
+        "CHRISTUS Health",
+        "Curative",
+        "University of Texas at Austin Dell Medical School"
+      ]
+    },
+    {
+      "state": "NY",
+      "total": 753,
+      "hospital": 616,
+      "home_health": 46,
+      "allied_health": 91,
+      "with_pay": 489,
+      "sample_employers": [
+        "Bassett Healthcare Network",
+        "SCP Health",
+        "Aramark",
+        "Medsource Consultants",
+        "Enterprise Medical Recruiting"
+      ]
+    },
+    {
+      "state": "FL",
+      "total": 660,
+      "hospital": 432,
+      "home_health": 68,
+      "allied_health": 160,
+      "with_pay": 280,
+      "sample_employers": [
+        "Optum",
+        "DOCTORS CHOICE PLACEMENT SERVICES, INC.",
+        "VieMed Staffing",
+        "NCH",
+        "Integrity Placement Group"
+      ]
+    },
+    {
+      "state": "NC",
+      "total": 636,
+      "hospital": 502,
+      "home_health": 62,
+      "allied_health": 72,
+      "with_pay": 167,
+      "sample_employers": [
+        "Sunrise Senior Living Services",
+        "Nextcare Urgent Care",
+        "TinkBird Healthcare Staffing / Locum Tenens & Permanent Placement",
+        "One Stop Recruiting",
+        "Optum"
+      ]
+    },
+    {
+      "state": "MO",
+      "total": 627,
+      "hospital": 543,
+      "home_health": 22,
+      "allied_health": 62,
+      "with_pay": 72,
+      "sample_employers": [
+        "Mercy",
+        "Kerix",
+        "Community Health Systems",
+        "Aria Care Partners",
+        "Optum"
+      ]
+    },
+    {
+      "state": "PA",
+      "total": 604,
+      "hospital": 490,
+      "home_health": 71,
+      "allied_health": 43,
+      "with_pay": 353,
+      "sample_employers": [
+        "Geisinger",
+        "TeedCo. Healthcare Recruiting",
+        "Mount Nittany Health",
+        "Britt Medical Search",
+        "One Stop Recruiting"
+      ]
+    },
+    {
+      "state": "IL",
+      "total": 423,
+      "hospital": 345,
+      "home_health": 24,
+      "allied_health": 54,
+      "with_pay": 283,
+      "sample_employers": [
+        "Sunrise Senior Living Mgmt Inc",
+        "Endeavor Health",
+        "Mercy",
+        "Aramark",
+        "OSF HealthCare"
+      ]
+    },
+    {
+      "state": "GA",
+      "total": 277,
+      "hospital": 193,
+      "home_health": 40,
+      "allied_health": 44,
+      "with_pay": 113,
+      "sample_employers": [
+        "Emergency Solutions, LLC",
+        "Solomon Page",
+        "Salient Health Services, Inc",
+        "Palm Health Resources",
+        "Aria Care Partners"
+      ]
+    },
+    {
+      "state": "MA",
+      "total": 261,
+      "hospital": 174,
+      "home_health": 58,
+      "allied_health": 29,
+      "with_pay": 230,
+      "sample_employers": [
+        "Sunrise Senior Living Mgmt Inc",
+        "NOW Healthcare Recruiting (NP Now)",
+        "GHR Healthcare",
+        "UMass Memorial Health",
+        "Optum"
+      ]
+    },
+    {
+      "state": "AZ",
+      "total": 254,
+      "hospital": 126,
+      "home_health": 32,
+      "allied_health": 96,
+      "with_pay": 122,
+      "sample_employers": [
+        "Sonora Quest Laboratories",
+        "Tucson Medical Center Healthcare",
+        "Banner Health",
+        "Optum",
+        "AMN Healthcare, Inc."
+      ]
+    },
+    {
+      "state": "WA",
+      "total": 225,
+      "hospital": 169,
+      "home_health": 29,
+      "allied_health": 27,
+      "with_pay": 198,
+      "sample_employers": [
+        "Yakima Valley Farm Workers Clinic",
+        "TeamHealth",
+        "B.E.L. & Associates, Inc.",
+        "MASC Medical Recruitment Firm",
+        "Providence St. Joseph / Provider Solutions & Development"
+      ]
+    },
+    {
+      "state": "TN",
+      "total": 213,
+      "hospital": 153,
+      "home_health": 27,
+      "allied_health": 33,
+      "with_pay": 77,
+      "sample_employers": [
+        "Methodist Le Bonheur Healthcare",
+        "AMN Healthcare, Inc.",
+        "TeamHealth",
+        "Cross Country Search",
+        "Marquee Dental Partners"
+      ]
+    },
+    {
+      "state": "VA",
+      "total": 212,
+      "hospital": 129,
+      "home_health": 27,
+      "allied_health": 56,
+      "with_pay": 156,
+      "sample_employers": [
+        "HCA Healthcare",
+        "Privia Medical Group",
+        "Carilion Clinic",
+        "UVA Health",
+        "Inspire Healthcare"
+      ]
+    },
+    {
+      "state": "OH",
+      "total": 212,
+      "hospital": 129,
+      "home_health": 38,
+      "allied_health": 45,
+      "with_pay": 112,
+      "sample_employers": [
+        "Aramark",
+        "Physician Providers Mgmt. Corp.",
+        "ARC Health Partners",
+        "She Recruits. LLC",
+        "Archway Physician Recruitment"
+      ]
+    },
+    {
+      "state": "CO",
+      "total": 211,
+      "hospital": 125,
+      "home_health": 23,
+      "allied_health": 63,
+      "with_pay": 154,
+      "sample_employers": [
+        "Sonora Quest Laboratories",
+        "CommonSpirit Health",
+        "Banner Health",
+        "Vituity",
+        "RSMC Services"
+      ]
+    },
+    {
+      "state": "MI",
+      "total": 187,
+      "hospital": 118,
+      "home_health": 39,
+      "allied_health": 30,
+      "with_pay": 102,
+      "sample_employers": [
+        "NorthStar Anesthesia",
+        "Harmony Anesthesia",
+        "University of Michigan Health - Michigan Medicine",
+        "Protean Med LLC",
+        "Prosperity Placement Solutions"
+      ]
+    },
+    {
+      "state": "OK",
+      "total": 159,
+      "hospital": 130,
+      "home_health": 5,
+      "allied_health": 24,
+      "with_pay": 34,
+      "sample_employers": [
+        "Mercy",
+        "Optum",
+        "CompHealth.",
+        "University Village Retirement Community LLC",
+        "Gifted Healthcare"
+      ]
+    },
+    {
+      "state": "WI",
+      "total": 153,
+      "hospital": 80,
+      "home_health": 29,
+      "allied_health": 44,
+      "with_pay": 65,
+      "sample_employers": [
+        "Aramark",
+        "MedStaff Nationwide",
+        "Integrated Psychiatric Consultants",
+        "Ascend Medical Staffing",
+        "Marshfield Clinic"
+      ]
+    },
+    {
+      "state": "VT",
+      "total": 152,
+      "hospital": 127,
+      "home_health": 7,
+      "allied_health": 18,
+      "with_pay": 17,
+      "sample_employers": [
+        "University of Vermont Health - UVM Medical Center",
+        "University of Vermont Health - Central Vermont Medical Center",
+        "University of Vermont Health - Porter Medical Center",
+        "University of Vermont Health - Champlain Valley Physicians Hospital",
+        "KA Recruiting"
+      ]
+    },
+    {
+      "state": "NJ",
+      "total": 149,
+      "hospital": 101,
+      "home_health": 41,
+      "allied_health": 7,
+      "with_pay": 113,
+      "sample_employers": [
+        "Sunrise Senior Living Services",
+        "Sunrise Senior Living Mgmt Inc",
+        "Atlas Search",
+        "Lake Forest Recruiting Firm",
+        "FCS, Inc."
+      ]
+    },
+    {
+      "state": "OR",
+      "total": 146,
+      "hospital": 100,
+      "home_health": 10,
+      "allied_health": 36,
+      "with_pay": 100,
+      "sample_employers": [
+        "Sky Lakes Medical Center",
+        "Curative",
+        "Necnic Group",
+        "Inspire Healthcare",
+        "Fusion HealthCare Staffing"
+      ]
+    },
+    {
+      "state": "CT",
+      "total": 143,
+      "hospital": 97,
+      "home_health": 25,
+      "allied_health": 21,
+      "with_pay": 80,
+      "sample_employers": [
+        "One Medical",
+        "MedStaff Nationwide",
+        "Privia Medical Group",
+        "Middlesex Health",
+        "Optum"
+      ]
+    },
+    {
+      "state": "MD",
+      "total": 128,
+      "hospital": 92,
+      "home_health": 18,
+      "allied_health": 18,
+      "with_pay": 101,
+      "sample_employers": [
+        "University of Maryland Medical System",
+        "22nd Health Care LLC",
+        "Optum",
+        "Wegmans Food Markets",
+        "AMN Healthcare Allied"
+      ]
+    },
+    {
+      "state": "AR",
+      "total": 127,
+      "hospital": 83,
+      "home_health": 8,
+      "allied_health": 36,
+      "with_pay": 37,
+      "sample_employers": [
+        "Mercy",
+        "Aramark",
+        "Flint Medical Staffing",
+        "Optum",
+        "Mercy Rehabilitation Hospital (Northwest Arkansas)"
+      ]
+    },
+    {
+      "state": "LA",
+      "total": 126,
+      "hospital": 90,
+      "home_health": 10,
+      "allied_health": 26,
+      "with_pay": 32,
+      "sample_employers": [
+        "Ochsner Health System",
+        "Optum",
+        "HealthPlus Staffing Primary Care/Pediatrics",
+        "GoldMatch Healthcare Solutions",
+        "Ochsner Health System Careers"
+      ]
+    },
+    {
+      "state": "IN",
+      "total": 119,
+      "hospital": 87,
+      "home_health": 16,
+      "allied_health": 16,
+      "with_pay": 44,
+      "sample_employers": [
+        "Curative",
+        "Physician Providers Mgmt. Corp.",
+        "Radixsol",
+        "MASC Medical Recruitment Firm",
+        "Adelphi Medical Staffing, LLC"
+      ]
+    },
+    {
+      "state": "SC",
+      "total": 100,
+      "hospital": 72,
+      "home_health": 11,
+      "allied_health": 17,
+      "with_pay": 50,
+      "sample_employers": [
+        "Aramark",
+        "Community Integrated Management Services, LLC",
+        "Concord Physicians Solutions",
+        "Optum",
+        "MUSC"
+      ]
+    },
+    {
+      "state": "KS",
+      "total": 99,
+      "hospital": 71,
+      "home_health": 9,
+      "allied_health": 19,
+      "with_pay": 31,
+      "sample_employers": [
+        "LifeStance Health",
+        "Optum",
+        "Mercy",
+        "The University of Kansas Health System",
+        "Swordfish Healthcare"
+      ]
+    },
+    {
+      "state": "NM",
+      "total": 90,
+      "hospital": 64,
+      "home_health": 9,
+      "allied_health": 17,
+      "with_pay": 37,
+      "sample_employers": [
+        "CI Health Group, LLC",
+        "Olympus Health",
+        "Britt Medical Search",
+        "Memorial Medical Center",
+        "CHRISTUS Health"
+      ]
+    },
+    {
+      "state": "SD",
+      "total": 89,
+      "hospital": 54,
+      "home_health": 9,
+      "allied_health": 26,
+      "with_pay": 71,
+      "sample_employers": [
+        "AMN Healthcare, Inc.",
+        "40 Monument Health Home Plus",
+        "10 Monument Health Rapid City Hospital, Inc.",
+        "50 Monument Health Custer Hospital",
+        "62 Monument Health Spearfish Hospital"
+      ]
+    },
+    {
+      "state": "IA",
+      "total": 85,
+      "hospital": 59,
+      "home_health": 11,
+      "allied_health": 15,
+      "with_pay": 52,
+      "sample_employers": [
+        "WhiteCoat Locums",
+        "Aria Care Partners",
+        "Ottumwa Regional Health Center",
+        "Good Samaritan",
+        "REM Community Services"
+      ]
+    },
+    {
+      "state": "ME",
+      "total": 77,
+      "hospital": 52,
+      "home_health": 17,
+      "allied_health": 8,
+      "with_pay": 38,
+      "sample_employers": [
+        "Opportunity Healthcare",
+        "MedStaff Nationwide",
+        "Northern Light Health",
+        "MaineHealth",
+        "KA Recruiting"
+      ]
+    },
+    {
+      "state": "MN",
+      "total": 72,
+      "hospital": 42,
+      "home_health": 14,
+      "allied_health": 16,
+      "with_pay": 60,
+      "sample_employers": [
+        "Integrated Psychiatry",
+        "Aveanna Healthcare",
+        "Good Samaritan",
+        "KA Recruiting",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "state": "ID",
+      "total": 68,
+      "hospital": 52,
+      "home_health": 8,
+      "allied_health": 8,
+      "with_pay": 30,
+      "sample_employers": [
+        "GO Staffing",
+        "Optum",
+        "KA Recruiting",
+        "Providence Health and Services",
+        "Ardent Health Services Portneuf Medical Center"
+      ]
+    },
+    {
+      "state": "NE",
+      "total": 67,
+      "hospital": 48,
+      "home_health": 8,
+      "allied_health": 11,
+      "with_pay": 38,
+      "sample_employers": [
+        "Sonora Quest Laboratories",
+        "River Region Psychiatry Associates, L.L.C. dba Ally Psychiatry",
+        "Opportunity Healthcare",
+        "Optum",
+        "Adaptive Medical Partners"
+      ]
+    },
+    {
+      "state": "AL",
+      "total": 65,
+      "hospital": 29,
+      "home_health": 19,
+      "allied_health": 17,
+      "with_pay": 29,
+      "sample_employers": [
+        "Elite DNA Behavioral Health",
+        "North Alabama Medical Center",
+        "Advantage Dental+",
+        "Aria Care Partners",
+        "Optum"
+      ]
+    },
+    {
+      "state": "KY",
+      "total": 65,
+      "hospital": 49,
+      "home_health": 9,
+      "allied_health": 7,
+      "with_pay": 39,
+      "sample_employers": [
+        "RecruitWell",
+        "The Medicus Firm",
+        "Optum",
+        "UofL Health",
+        "Lake Cumberland Regional Hospital"
+      ]
+    },
+    {
+      "state": "AK",
+      "total": 61,
+      "hospital": 42,
+      "home_health": 1,
+      "allied_health": 18,
+      "with_pay": 46,
+      "sample_employers": [
+        "CI Health Group, LLC",
+        "Providence Health and Services",
+        "CVS Health",
+        "Acadia Physician Recruiters, LLC",
+        "American Traveler"
+      ]
+    },
+    {
+      "state": "NH",
+      "total": 55,
+      "hospital": 40,
+      "home_health": 7,
+      "allied_health": 8,
+      "with_pay": 32,
+      "sample_employers": [
+        "Britt Medical Search",
+        "AMN Healthcare, Inc.",
+        "Optum",
+        "Nitelines USA, Inc.",
+        "BAYADA Home Health Care"
+      ]
+    },
+    {
+      "state": "MT",
+      "total": 52,
+      "hospital": 39,
+      "home_health": 3,
+      "allied_health": 10,
+      "with_pay": 29,
+      "sample_employers": [
+        "Provider Healthcare",
+        "RecruitWell",
+        "Providence Health and Services",
+        "Providence",
+        "Community Medical Center"
+      ]
+    },
+    {
+      "state": "ND",
+      "total": 50,
+      "hospital": 38,
+      "home_health": 6,
+      "allied_health": 6,
+      "with_pay": 36,
+      "sample_employers": [
+        "WhiteCoat Locums",
+        "Good Samaritan",
+        "Hayman Daugherty Associates, Inc",
+        "Sanford Health",
+        "Aya Healthcare"
+      ]
+    },
+    {
+      "state": "DC",
+      "total": 40,
+      "hospital": 33,
+      "home_health": 1,
+      "allied_health": 6,
+      "with_pay": 36,
+      "sample_employers": [
+        "MedStar Health",
+        "Universal Health Services (UHS)",
+        "One Medical",
+        "American Traveler",
+        "Aya Healthcare"
+      ]
+    },
+    {
+      "state": "MS",
+      "total": 40,
+      "hospital": 21,
+      "home_health": 7,
+      "allied_health": 12,
+      "with_pay": 17,
+      "sample_employers": [
+        "Methodist Le Bonheur Healthcare",
+        "Aramark",
+        "Ochsner Health System",
+        "Optum",
+        "Fresenius Medical Care"
+      ]
+    },
+    {
+      "state": "NV",
+      "total": 36,
+      "hospital": 28,
+      "home_health": 2,
+      "allied_health": 6,
+      "with_pay": 16,
+      "sample_employers": [
+        "Sonora Quest Laboratories",
+        "Palm Health Resources",
+        "Nevada Pediatric Specialists",
+        "Optum",
+        "CVS Health"
+      ]
+    },
+    {
+      "state": "WV",
+      "total": 34,
+      "hospital": 17,
+      "home_health": 7,
+      "allied_health": 10,
+      "with_pay": 19,
+      "sample_employers": [
+        "Sound Physicians",
+        "B.E.L. & Associates, Inc.",
+        "Hayman Daugherty Associates, Inc",
+        "B2b Staffing Services",
+        "Aya Healthcare"
+      ]
+    },
+    {
+      "state": "UT",
+      "total": 29,
+      "hospital": 26,
+      "home_health": 2,
+      "allied_health": 1,
+      "with_pay": 16,
+      "sample_employers": [
+        "GQR Recruiting Resources",
+        "CVS Health",
+        "Maxim Healthcare Services",
+        "Aya Healthcare",
+        "Saint Mark's Hospital"
+      ]
+    },
+    {
+      "state": "DE",
+      "total": 20,
+      "hospital": 10,
+      "home_health": 6,
+      "allied_health": 4,
+      "with_pay": 13,
+      "sample_employers": [
+        "Sunrise Senior Living Mgmt Inc",
+        "ChristianaCare",
+        "Optum",
+        "Beebe Healthcare",
+        "Supportive Care"
+      ]
+    },
+    {
+      "state": "HI",
+      "total": 19,
+      "hospital": 12,
+      "home_health": 2,
+      "allied_health": 5,
+      "with_pay": 16,
+      "sample_employers": [
+        "KA Recruiting",
+        "Hayman Daugherty Associates, Inc",
+        "Hilo Medical Center",
+        "Travel Nurses, Inc.",
+        "KONA COMMUNITY HOSPITAL"
+      ]
+    },
+    {
+      "state": "WY",
+      "total": 16,
+      "hospital": 13,
+      "home_health": 1,
+      "allied_health": 2,
+      "with_pay": 4,
+      "sample_employers": [
+        "Sonora Quest Laboratories",
+        "Banner Health",
+        "HCRC Staffing",
+        "Aya Healthcare",
+        "Medical Solutions"
+      ]
+    },
+    {
+      "state": "RI",
+      "total": 15,
+      "hospital": 12,
+      "home_health": 3,
+      "allied_health": 0,
+      "with_pay": 11,
+      "sample_employers": [
+        "Optum",
+        "Maxim Healthcare Services",
+        "Acadia Physician Recruiters, LLC",
+        "Supplemental Health Care",
+        "Brown University Health"
+      ]
+    }
+  ]
+}
