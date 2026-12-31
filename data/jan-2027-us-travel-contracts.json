@@ -1,0 +1,764 @@
+{
+  "generated_at": "2026-12-31T04:54:26.805Z",
+  "source": "CareJobs.Now (https://carejobs.now/travel-healthcare-jobs/direct-apply)",
+  "license": "CC BY 4.0",
+  "totals": {
+    "contracts": 23486,
+    "with_posted_pay": 17722,
+    "median_weekly_usd": 2231,
+    "states_covered": 51
+  },
+  "by_kind": {
+    "therapy-rehab": 691,
+    "nurses": 22191,
+    "mental-health": 3,
+    "imaging": 440,
+    "nurse-practitioners": 59,
+    "nursing-assistants": 40,
+    "surgical-techs": 23,
+    "pharmacy": 22,
+    "allied-health": 7,
+    "lab": 10
+  },
+  "by_specialty": {
+    "icu": 3658,
+    "er": 3641,
+    "med-surg": 6549,
+    "or": 2721,
+    "labor-delivery": 1609,
+    "psych": 183,
+    "pediatrics": 616
+  },
+  "states": [
+    {
+      "state": "TX",
+      "total": 1978,
+      "rn": 1895,
+      "allied": 83,
+      "with_pay": 1494,
+      "median_weekly_usd": 1880
+    },
+    {
+      "state": "CA",
+      "total": 1925,
+      "rn": 1891,
+      "allied": 34,
+      "with_pay": 1440,
+      "median_weekly_usd": 2556
+    },
+    {
+      "state": "FL",
+      "total": 1097,
+      "rn": 1027,
+      "allied": 70,
+      "with_pay": 802,
+      "median_weekly_usd": 1936
+    },
+    {
+      "state": "NC",
+      "total": 982,
+      "rn": 953,
+      "allied": 29,
+      "with_pay": 732,
+      "median_weekly_usd": 2001
+    },
+    {
+      "state": "VA",
+      "total": 885,
+      "rn": 820,
+      "allied": 65,
+      "with_pay": 690,
+      "median_weekly_usd": 2144
+    },
+    {
+      "state": "IL",
+      "total": 806,
+      "rn": 781,
+      "allied": 25,
+      "with_pay": 634,
+      "median_weekly_usd": 2394
+    },
+    {
+      "state": "GA",
+      "total": 781,
+      "rn": 710,
+      "allied": 71,
+      "with_pay": 569,
+      "median_weekly_usd": 1991
+    },
+    {
+      "state": "TN",
+      "total": 760,
+      "rn": 726,
+      "allied": 34,
+      "with_pay": 591,
+      "median_weekly_usd": 2002
+    },
+    {
+      "state": "OH",
+      "total": 735,
+      "rn": 672,
+      "allied": 63,
+      "with_pay": 569,
+      "median_weekly_usd": 2260
+    },
+    {
+      "state": "AZ",
+      "total": 712,
+      "rn": 694,
+      "allied": 18,
+      "with_pay": 549,
+      "median_weekly_usd": 2199
+    },
+    {
+      "state": "MA",
+      "total": 702,
+      "rn": 672,
+      "allied": 30,
+      "with_pay": 559,
+      "median_weekly_usd": 2603
+    },
+    {
+      "state": "MO",
+      "total": 681,
+      "rn": 649,
+      "allied": 32,
+      "with_pay": 513,
+      "median_weekly_usd": 2187
+    },
+    {
+      "state": "NY",
+      "total": 673,
+      "rn": 654,
+      "allied": 19,
+      "with_pay": 492,
+      "median_weekly_usd": 2494
+    },
+    {
+      "state": "WA",
+      "total": 647,
+      "rn": 611,
+      "allied": 36,
+      "with_pay": 497,
+      "median_weekly_usd": 2351
+    },
+    {
+      "state": "WI",
+      "total": 597,
+      "rn": 561,
+      "allied": 36,
+      "with_pay": 459,
+      "median_weekly_usd": 2332
+    },
+    {
+      "state": "IN",
+      "total": 537,
+      "rn": 500,
+      "allied": 37,
+      "with_pay": 419,
+      "median_weekly_usd": 2179
+    },
+    {
+      "state": "CO",
+      "total": 534,
+      "rn": 501,
+      "allied": 33,
+      "with_pay": 396,
+      "median_weekly_usd": 2248
+    },
+    {
+      "state": "IA",
+      "total": 529,
+      "rn": 499,
+      "allied": 30,
+      "with_pay": 440,
+      "median_weekly_usd": 2184
+    },
+    {
+      "state": "KY",
+      "total": 499,
+      "rn": 481,
+      "allied": 18,
+      "with_pay": 381,
+      "median_weekly_usd": 2167
+    },
+    {
+      "state": "PA",
+      "total": 479,
+      "rn": 404,
+      "allied": 75,
+      "with_pay": 324,
+      "median_weekly_usd": 2307
+    },
+    {
+      "state": "MI",
+      "total": 459,
+      "rn": 426,
+      "allied": 33,
+      "with_pay": 313,
+      "median_weekly_usd": 2293
+    },
+    {
+      "state": "OK",
+      "total": 423,
+      "rn": 394,
+      "allied": 29,
+      "with_pay": 332,
+      "median_weekly_usd": 2109
+    },
+    {
+      "state": "SC",
+      "total": 423,
+      "rn": 398,
+      "allied": 25,
+      "with_pay": 328,
+      "median_weekly_usd": 1987
+    },
+    {
+      "state": "NH",
+      "total": 419,
+      "rn": 390,
+      "allied": 29,
+      "with_pay": 334,
+      "median_weekly_usd": 2370
+    },
+    {
+      "state": "KS",
+      "total": 412,
+      "rn": 380,
+      "allied": 32,
+      "with_pay": 316,
+      "median_weekly_usd": 2119
+    },
+    {
+      "state": "OR",
+      "total": 354,
+      "rn": 309,
+      "allied": 45,
+      "with_pay": 264,
+      "median_weekly_usd": 2439
+    },
+    {
+      "state": "MD",
+      "total": 343,
+      "rn": 310,
+      "allied": 33,
+      "with_pay": 271,
+      "median_weekly_usd": 2268
+    },
+    {
+      "state": "CT",
+      "total": 322,
+      "rn": 307,
+      "allied": 15,
+      "with_pay": 268,
+      "median_weekly_usd": 2614
+    },
+    {
+      "state": "NM",
+      "total": 319,
+      "rn": 291,
+      "allied": 28,
+      "with_pay": 241,
+      "median_weekly_usd": 2236
+    },
+    {
+      "state": "MN",
+      "total": 302,
+      "rn": 285,
+      "allied": 17,
+      "with_pay": 219,
+      "median_weekly_usd": 2378
+    },
+    {
+      "state": "ME",
+      "total": 289,
+      "rn": 267,
+      "allied": 22,
+      "with_pay": 231,
+      "median_weekly_usd": 2343
+    },
+    {
+      "state": "NJ",
+      "total": 288,
+      "rn": 274,
+      "allied": 14,
+      "with_pay": 216,
+      "median_weekly_usd": 2403
+    },
+    {
+      "state": "LA",
+      "total": 274,
+      "rn": 267,
+      "allied": 7,
+      "with_pay": 163,
+      "median_weekly_usd": 1999
+    },
+    {
+      "state": "WV",
+      "total": 254,
+      "rn": 249,
+      "allied": 5,
+      "with_pay": 188,
+      "median_weekly_usd": 2335
+    },
+    {
+      "state": "NE",
+      "total": 223,
+      "rn": 213,
+      "allied": 10,
+      "with_pay": 165,
+      "median_weekly_usd": 2260
+    },
+    {
+      "state": "AL",
+      "total": 199,
+      "rn": 188,
+      "allied": 11,
+      "with_pay": 139,
+      "median_weekly_usd": 1923
+    },
+    {
+      "state": "ND",
+      "total": 195,
+      "rn": 182,
+      "allied": 13,
+      "with_pay": 146,
+      "median_weekly_usd": 2354
+    },
+    {
+      "state": "AR",
+      "total": 172,
+      "rn": 157,
+      "allied": 15,
+      "with_pay": 128,
+      "median_weekly_usd": 1923
+    },
+    {
+      "state": "AK",
+      "total": 141,
+      "rn": 128,
+      "allied": 13,
+      "with_pay": 94,
+      "median_weekly_usd": 2583
+    },
+    {
+      "state": "VT",
+      "total": 140,
+      "rn": 133,
+      "allied": 7,
+      "with_pay": 97,
+      "median_weekly_usd": 2526
+    },
+    {
+      "state": "MT",
+      "total": 138,
+      "rn": 128,
+      "allied": 10,
+      "with_pay": 100,
+      "median_weekly_usd": 2424
+    },
+    {
+      "state": "ID",
+      "total": 137,
+      "rn": 127,
+      "allied": 10,
+      "with_pay": 101,
+      "median_weekly_usd": 2275
+    },
+    {
+      "state": "MS",
+      "total": 137,
+      "rn": 132,
+      "allied": 5,
+      "with_pay": 100,
+      "median_weekly_usd": 1882
+    },
+    {
+      "state": "SD",
+      "total": 119,
+      "rn": 110,
+      "allied": 9,
+      "with_pay": 84,
+      "median_weekly_usd": 2316
+    },
+    {
+      "state": "DC",
+      "total": 97,
+      "rn": 92,
+      "allied": 5,
+      "with_pay": 66,
+      "median_weekly_usd": 2359
+    },
+    {
+      "state": "HI",
+      "total": 90,
+      "rn": 89,
+      "allied": 1,
+      "with_pay": 67,
+      "median_weekly_usd": 2230
+    },
+    {
+      "state": "NV",
+      "total": 88,
+      "rn": 82,
+      "allied": 6,
+      "with_pay": 71,
+      "median_weekly_usd": 2374
+    },
+    {
+      "state": "UT",
+      "total": 79,
+      "rn": 75,
+      "allied": 4,
+      "with_pay": 58,
+      "median_weekly_usd": 1882
+    },
+    {
+      "state": "WY",
+      "total": 66,
+      "rn": 63,
+      "allied": 3,
+      "with_pay": 43,
+      "median_weekly_usd": 2106
+    },
+    {
+      "state": "RI",
+      "total": 36,
+      "rn": 35,
+      "allied": 1,
+      "with_pay": 29,
+      "median_weekly_usd": 2446
+    },
+    {
+      "state": "DE",
+      "total": 9,
+      "rn": 9,
+      "allied": 0,
+      "with_pay": 0,
+      "median_weekly_usd": null
+    }
+  ],
+  "sample_openings": [
+    {
+      "title": "Travel OT Inpatient Rehab in Anchorage, AK",
+      "company": "Aya Healthcare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "therapy-rehab",
+      "pay": "$1,842.00 - $2,082.00/week"
+    },
+    {
+      "title": "Travel SLP Inpatient Rehab in Anchorage, AK",
+      "company": "Aya Healthcare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "therapy-rehab",
+      "pay": "$2,455.00 - $2,695.00/week"
+    },
+    {
+      "title": "Travel LPN - LPN",
+      "company": "American Traveler",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$1,984.00/week"
+    },
+    {
+      "title": "Travel RN - ER",
+      "company": "Stone Harbor Staffing",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,632 - $2,882/week"
+    },
+    {
+      "title": "Travel Nurse \u2013 RN, Case Manager \u2013 Pay up to $2,476/WK",
+      "company": "Providence Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "up to $2,476/WK"
+    },
+    {
+      "title": "Case Manager Travel Nurse",
+      "company": "Providence - Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,343 per week"
+    },
+    {
+      "title": "Travel RN - Cath Lab/EP",
+      "company": "American Traveler",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3,442.20/week"
+    },
+    {
+      "title": "Travel Nurse \u2013 RN, ER \u2013 Pay up to $2,389/WK",
+      "company": "Providence Kodiak Island Medical Center",
+      "city": "Kodiak",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "up to $2,389/WK"
+    },
+    {
+      "title": "Travel Nurse \u2013 RN, ICU \u2013 Pay up to $2,103/WK",
+      "company": "PeaceHealth Ketchikan Medical Center",
+      "city": "Ketchikan",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "up to $2,103/WK"
+    },
+    {
+      "title": "Travel RN - Case Management/Utilization Review - Case Management",
+      "company": "American Traveler",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,959.00/week"
+    },
+    {
+      "title": "Cath Lab - Travel RN",
+      "company": "Stability HealthCare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3358.72/week"
+    },
+    {
+      "title": "Case Management - Travel RN",
+      "company": "Stability HealthCare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3051.95/week"
+    },
+    {
+      "title": "Travel SLP Outpatient in Anchorage, AK",
+      "company": "Aya Healthcare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "therapy-rehab",
+      "pay": "$2,002.00 - $2,244.00/week"
+    },
+    {
+      "title": "Travel Cath Lab Registered Nurse in Anchorage, AK",
+      "company": "Aya Healthcare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3,361.00 - $3,600.44/week"
+    },
+    {
+      "title": "Cath Lab Travel Nurse",
+      "company": "Providence - Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,562 per week"
+    },
+    {
+      "title": "Travel RN - Med/Surg - Wound/Ostomy Care",
+      "company": "American Traveler",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,958.20/week"
+    },
+    {
+      "title": "Travel RN - ICU",
+      "company": "American Traveler",
+      "city": "Ketchikan",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,347.87/week"
+    },
+    {
+      "title": "Med/Surg Wound Care - Travel RN",
+      "company": "Stability HealthCare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2883.81/week"
+    },
+    {
+      "title": "Travel RN - NICU",
+      "company": "Stone Harbor Staffing",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,383 - $2,633/week"
+    },
+    {
+      "title": "Occupational Health Travel Nurse",
+      "company": "Mt. Edgecumbe Hospital",
+      "city": "Sitka",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,456 per week"
+    },
+    {
+      "title": "Case Manager Travel Nurse",
+      "company": "SEARHC Juneau Campus",
+      "city": "Juneau",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,808 per week"
+    },
+    {
+      "title": "Travel RN - Leadership - Employee Health Manager",
+      "company": "American Traveler",
+      "city": "Sitka",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3,039.00/week"
+    },
+    {
+      "title": "Travel RN - Case Management/Utilization Review - Case Management",
+      "company": "American Traveler",
+      "city": "Juneau",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3,479.00/week"
+    },
+    {
+      "title": "Outpatient Clinic - RN - Travel RN",
+      "company": "Stability HealthCare",
+      "city": "Palmer",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$1755.54/week"
+    },
+    {
+      "title": "Hospice - Travel RN",
+      "company": "Stability HealthCare",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2800.31/week"
+    },
+    {
+      "title": "NICU - Travel RN",
+      "company": "Stability HealthCare",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2581.79/week"
+    },
+    {
+      "title": "Case Manager Travel Nurse",
+      "company": "Alaska Native Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,044 per week"
+    },
+    {
+      "title": "Travel Labor and Delivery Registered Nurse in Anchorage, AK",
+      "company": "Aya Healthcare",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,304.00 - $2,543.00/week"
+    },
+    {
+      "title": "Travel Nurse \u2013 RN, MS \u2013 Pay up to $2,890/WK",
+      "company": "Providence Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "up to $2,890/WK"
+    },
+    {
+      "title": "Travel Nurse \u2013 RN, MS \u2013 Pay up to $2,778/WK",
+      "company": "Providence Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "up to $2,778/WK"
+    },
+    {
+      "title": "Travel RN - Med/Surg - Hospice/Palliative Care",
+      "company": "American Traveler",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,184.00/week"
+    },
+    {
+      "title": "Travel RN - Med/Surg - Oncology",
+      "company": "American Traveler",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,867.97/week"
+    },
+    {
+      "title": "Travel RN - Leadership - Nurse Manager",
+      "company": "American Traveler",
+      "city": "Juneau",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3,599.00/week"
+    },
+    {
+      "title": "Travel RN - Neonatal ICU",
+      "company": "American Traveler",
+      "city": "Fairbanks",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$1,974.16/week"
+    },
+    {
+      "title": "Med Surg Travel Nurse",
+      "company": "Providence - Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$1,927 per week"
+    },
+    {
+      "title": "Oncology Travel Nurse",
+      "company": "Providence - Alaska Medical Center",
+      "city": "Anchorage",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,054 per week"
+    },
+    {
+      "title": "Travel ER Registered Nurse in Kodiak, AK",
+      "company": "Aya Healthcare",
+      "city": "Kodiak",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,477.00 - $2,694.46/week"
+    },
+    {
+      "title": "Travel ICU Registered Nurse in Ketchikan, AK",
+      "company": "Aya Healthcare",
+      "city": "Ketchikan",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$2,166.00 - $2,407.00/week"
+    },
+    {
+      "title": "Long Term Care / SNF Travel Nurse",
+      "company": "Wrangell Medical Center",
+      "city": "Wrangell",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$1,252 per week"
+    },
+    {
+      "title": "Travel RN - Leadership - Nurse Manager",
+      "company": "American Traveler",
+      "city": "Sitka",
+      "state": "AK",
+      "kind": "nurses",
+      "pay": "$3,319.00/week"
+    }
+  ]
+}
