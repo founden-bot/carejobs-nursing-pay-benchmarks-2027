@@ -1,0 +1,881 @@
+soc_code,occupation,state,us_employment,hourly_p25_usd,hourly_median_usd,hourly_p75_usd,hourly_p90_usd,annual_median_usd,data_source,carejobs_direct_hub
+29-1141,Registered Nurses,US,3379720,38.62,46.9,54.02,66.09,97550,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,AK,7510,46.97,52.64,62.07,71.67,109480,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,AL,54340,30.53,37.06,40.09,47.56,77080,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,AR,29400,32.04,37.95,43.4,49.84,78940,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,AZ,73150,39.33,47.84,52.2,62.95,99500,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,CA,338940,58.87,67.44,83.25,102.56,140270,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,CO,54490,40.67,48.2,52.37,60.07,100260,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,CT,40110,41.4,49.39,58.58,64.84,102740,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,DC,11440,41.28,49.3,61.44,72.68,102540,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,DE,14290,41.3,47.85,53.71,59.55,99520,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,FL,229940,37.82,40.48,48.64,57.85,84190,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,GA,100950,38.02,44.98,51.12,61.84,93550,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,HI,12940,48.65,65.54,69.3,71.07,136320,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,IA,34420,32.83,37.8,41.32,48.32,78630,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,ID,16880,38.9,44.45,49.19,58.28,92460,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,IL,138910,38.47,46.15,50.94,56.82,95990,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,IN,68980,37.86,40.14,48.28,50.84,83500,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,KS,33800,35.24,38.14,45.53,48.48,79320,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,KY,50300,36.38,38.96,46.73,53.73,81040,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,LA,48970,33.19,38.57,45,50.36,80230,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MA,88200,42.05,50.27,65.44,83.9,104550,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MD,52910,40.26,47.98,51.61,59.99,99790,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,ME,16540,38.41,41.82,48.78,51.42,86990,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MI,104950,39.46,45.34,49.74,56.11,94300,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MN,70110,42.76,48.8,55.17,63.67,101510,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MO,76310,36.56,39.32,47.39,50.19,81780,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MS,29060,31.22,37.06,40.62,48.24,77090,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,MT,10950,38.56,41,48.46,54.77,85280,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NC,111120,37.87,40.56,49.06,52.99,84350,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,ND,11340,33.47,38.81,44.75,49.75,80730,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NE,24720,38.09,40.74,47.9,51.05,84730,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NH,15390,39.85,47.93,52.12,59.23,99700,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NJ,92680,47.94,51.2,61.41,64.99,106500,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NM,17980,38.92,45.36,49.4,59.39,94340,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NV,27070,41.76,49.84,57.82,64.07,103670,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,NY,205810,45.6,52.62,62.34,75.52,109440,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,OH,143730,38.08,39.67,47.61,50.62,82510,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,OK,38270,37.19,39.87,47.55,51.15,82920,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,OR,39730,51.55,62.02,64.63,74.52,129010,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,PA,146520,38.75,46.36,50.35,56.69,96430,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,RI,10090,39.35,48.39,51.49,62.42,100640,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,SC,49750,37.17,39.6,46.75,51.21,82360,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,SD,14710,31.29,37.53,40.52,47.22,78060,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,TN,72200,36.28,39.18,45.79,50.44,81500,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,TX,271380,38.06,46.14,50.53,61.51,95970,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,UT,27420,38.49,40.67,50.54,52.43,84600,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,VA,77490,38.51,45,49.53,60.37,93600,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,VT,7410,39.53,46.86,50.58,60.63,97460,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,WA,69260,49.57,59.71,64.54,77.84,124200,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,WI,68060,39.39,45.93,49.33,57.63,95530,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,WV,23430,32.77,38.52,47.97,63.35,80130,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1141,Registered Nurses,WY,5330,37.45,40.27,48.61,51.61,83760,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1171,Nurse Practitioners,US,323040,56.73,63.61,75.34,83.86,132300,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,AK,710,60.62,74.6,82.69,99.75,155170,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,AL,5640,47.1,50.84,59.6,64.74,105750,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,AR,3970,50.7,60.41,66.13,98.95,125660,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,AZ,7220,61,64.63,76.82,83.3,134420,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,CA,25120,70.18,81.02,100.65,115.78,168520,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,CO,4270,56.93,63.91,72.59,81.88,132930,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,CT,3750,60.03,66.57,77.26,83.56,138470,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,DC,680,60.33,65.33,77.38,86.68,135880,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,DE,1430,53.86,63,73.58,78.3,131040,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,FL,21790,54.03,62.26,66.16,78.66,129510,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,GA,10460,53.06,62.22,67.9,79.84,129430,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,HI,550,59.87,65.18,79.72,83.82,135570,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,IA,3240,59,62.58,68.24,80.57,130160,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,ID,1750,59.58,63.72,72.88,81.59,132540,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,IL,9270,54.48,62.83,68.27,77.63,130680,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,IN,7450,53.52,61.94,65.38,74.64,128830,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,KS,3780,52.14,60.89,64.39,76,126650,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,KY,4770,51.08,59.07,63.81,78.35,122870,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,LA,5380,52.81,60.38,65.2,76.72,125600,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MA,8070,63.68,68.48,80.82,99.86,142440,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MD,6710,57.53,63.03,70.74,81.41,131110,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,ME,1650,58.09,62.62,68,80.16,130260,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MI,8290,56.72,63.2,67.72,79.75,131450,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MN,7780,53.72,64.07,74.64,81.8,133260,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MO,7710,57.65,62.47,69.54,77.91,129930,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MS,4690,51.28,59.96,64.43,75.4,124730,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,MT,1260,59.26,65.97,73.01,80.26,137210,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NC,9800,54.94,62.01,68.36,79,128990,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,ND,1290,51.58,62.53,65.2,77.9,130070,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NE,2340,56.94,63.52,67.74,77.88,132130,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NH,1770,60.11,66.13,74.82,79.92,137550,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NJ,9950,65.74,76.59,81.99,88.19,159310,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NM,1770,59.97,66.11,77.38,84.15,137520,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NV,1930,52.96,67.63,77.77,82.77,140670,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,NY,22890,63.7,73.8,81.87,95.22,153510,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,OH,15400,51.29,60.03,64.79,74.37,124870,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,OK,3620,58.91,64.13,73.24,80.75,133390,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,OR,2820,64.83,74.85,81.11,93.3,155680,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,PA,10670,53.35,62.57,68.62,78.71,130140,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,RI,1180,63.13,65.37,78.58,84.81,135970,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,SC,5670,51.89,59.28,63.57,77.01,123290,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,SD,1020,52.01,61.94,65.47,75,128840,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,TN,12150,49.35,56.54,62.66,66.29,117590,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,TX,25970,54.73,63.31,70.99,77.88,131670,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,UT,2740,58.05,62.94,72.57,84.24,130920,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,VA,7110,52.49,61.45,67.07,77.63,127810,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,VT,700,61.22,64.78,75.48,80.58,134740,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,WA,6700,62.34,75.05,81.49,90.02,156100,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,WI,5160,59.33,63.45,71.14,79.93,131980,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,WV,2550,52.17,61.21,64.05,74.76,127320,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1171,Nurse Practitioners,WY,440,55.97,63.56,68.95,79.45,132200,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,US,162150,58.02,65.33,78.84,91.48,135880,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,AK,700,60.83,72.45,81.7,96.76,150700,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,AL,930,47.46,50.46,59.05,69.76,104960,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,AR,850,49.91,56.94,64.07,76.48,118430,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,AZ,3750,59.61,64.73,75.24,83.86,134650,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,CA,13600,65.73,79.64,99.52,108.27,165650,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,CO,3270,59.66,64.68,75.19,83.7,134540,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,CT,3570,62.2,67.24,79.4,86.97,139860,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,DC,470,61.54,64.97,79.76,102.67,135140,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,DE,860,61.93,67,75.42,84.6,139350,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,FL,9310,53.54,62.32,75.44,87.31,129620,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,GA,5610,29.92,55.48,68.14,82.72,115390,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,HI,530,60.95,78.87,81.76,85.63,164050,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,IA,1200,57.72,64.79,76.9,87.95,134770,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,ID,1320,60.97,64.32,70.3,76.98,133790,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,IL,3790,59.03,63.44,70,78.04,131950,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,IN,2110,59.24,63.49,79.92,94.37,132050,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,KS,890,51.5,60.41,66.05,81,125640,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,KY,1360,49.25,58.06,65.43,77.8,120760,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,LA,1360,56.31,61.96,69.28,77.98,128870,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MA,4470,61.55,68.47,81.72,98.14,142410,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MD,2950,60.16,66.13,76.96,83.79,137560,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,ME,1030,58.34,63.06,67.61,81.37,131170,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MI,6310,57.69,63.23,68.77,78.16,131510,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MN,3660,63.33,67.88,78.7,88.13,141190,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MO,2300,58.5,64.96,78.45,81.56,135130,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MS,320,39.7,50.92,63.79,79.63,105920,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,MT,600,62.38,68.02,75.17,79.6,141470,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NC,7490,53.04,62.19,67.32,79.22,129360,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,ND,510,51.46,64.16,74.52,83.59,133450,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NE,1330,54.24,63.96,70.57,79.59,133040,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NH,1060,64.45,72.58,82.11,84.32,150960,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NJ,4790,64.76,79.66,92.48,99.52,165690,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NM,700,51.08,67.27,73.83,83.12,139920,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NV,1090,56.39,64.74,78.63,84.28,134660,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,NY,19140,64.65,77.35,84,96.83,160880,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,OH,4900,52.78,63.51,72.12,101.13,132090,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,OK,1770,62.14,65.65,77.67,83.18,136550,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,OR,2250,64.61,74.89,81.51,95.43,155780,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,PA,9020,51.57,61.09,65.97,76.29,127070,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,RI,810,62.35,67.27,80.63,96.17,139930,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,SC,2250,50.75,58.89,64.47,76.37,122490,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,SD,680,54.12,64.04,68.43,75.97,133200,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,TN,2240,49.37,56.85,63.7,68.11,118240,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,TX,10110,59,64.69,75,81.25,134550,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,UT,1610,59.41,64.78,73.31,82.42,134740,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,VA,4340,57.97,65.36,78.26,102.41,135940,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,VT,410,63.17,72.35,79.83,89.89,150490,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,WA,3540,66.37,79.02,85.54,104.88,164360,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,WI,3580,60.41,64.4,75.39,81.32,133950,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,WV,1080,52.38,61.83,71.23,77.35,128610,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1071,Physician Assistants,WY,330,57.69,65.42,76.23,85.53,136080,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),US,51840,99.39,113.75,141.51,163.22,236590,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),AK,90,139.34,164.04,176.04,176.04,341210,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),AL,1810,81.37,91.49,102.69,129.91,190300,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),AR,,61.87,107.83,125.19,144.27,224280,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),AZ,310,109.8,119.55,129.13,150.96,248660,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),CA,2230,133.62,140.58,151.92,161.32,292410,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),CO,800,,,,,,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),CT,480,102.36,113.92,134.05,156.63,236960,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),FL,4600,83.93,101.24,137.5,200,210570,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),GA,1170,97.69,108,129.82,146.11,224630,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),IA,380,108.54,131.29,144.19,151.74,273070,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),ID,,109.61,126.5,150.43,162.8,263130,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),IL,1140,100.66,137.9,151.75,161.35,286830,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),IN,600,,,,,,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),KS,910,86.64,101.97,107.46,116.83,212090,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),KY,1640,101.83,106.98,116.68,139.05,222520,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),LA,900,102.34,106.8,128.95,146.46,222130,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MA,500,121.69,142.09,171.16,188.06,295550,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MD,840,92.14,107.28,131.87,168.76,223140,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),ME,380,113.21,118.98,131.9,161.56,247470,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MI,2300,110.01,118.76,129.38,143.81,247010,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MN,2130,114.45,127.98,131.24,140.48,266190,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MO,1550,103.36,116.65,160,174.42,242630,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MS,480,87.35,95.39,127.07,135.1,198410,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),MT,,115.39,133.36,150.43,156.55,277380,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),NC,3340,80.33,107.99,133.67,155.6,224610,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),ND,250,116.16,117.42,126.03,138.21,244240,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),NE,430,103.86,118.62,139.34,159.45,246730,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),NH,490,124.72,132.68,148.65,153.91,275980,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),NJ,,114.7,140.07,149.92,178.31,291350,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),NM,,32.21,62.2,106.13,130.76,129370,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),NY,2450,134.58,154.34,156.35,164.65,321030,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),OH,2300,99.74,111.45,137.17,158.51,231810,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),OK,990,75.4,75.4,100.75,142.41,156830,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),OR,370,113.64,130.93,143.88,163.12,272330,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),PA,2500,99.04,106.5,126.41,145.98,221530,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),RI,120,,,,,,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),SC,1010,110.16,127.64,145.3,193.08,265480,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),SD,400,106.21,126.89,129.56,138.3,263930,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),TN,1690,92.75,101.66,116.94,137.8,211450,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),TX,4060,100.66,117.78,155.36,163.92,244990,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),UT,,53.74,60.86,82.28,100.15,126600,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),VA,700,99.63,121.21,141.51,186.07,252110,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),VT,40,129,136.09,149.09,149.12,283060,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),WA,760,109.77,131.92,145.19,172.19,274390,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),WI,990,118.14,131.33,138.72,154.15,273170,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),WV,740,111.46,133.91,139.74,182.86,278530,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-1151,Nurse Anesthetists (CRNAs),WY,80,90.7,122.71,132.84,191.93,255250,BLS OEWS May 2025,https://carejobs.now/locum-tenens-agencies
+29-2061,Licensed Practical and Licensed Vocational Nurses,US,648410,28.37,30.96,36.55,40.12,64400,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,AK,290,33.89,38.85,42.01,46.49,80800,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,AL,11580,23.15,27.42,29.71,33.23,57030,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,AR,10010,23.82,27.22,29.43,31.26,56620,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,AZ,6530,32.1,37.05,39.36,43.2,77070,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,CA,82850,35.98,38.34,45.06,48.29,79750,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,CO,4920,29.76,35.52,38.37,40.6,73880,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,CT,8540,32.05,35.43,36.94,38.97,73690,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,DC,1040,30.75,36.42,39.14,42.05,75740,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,DE,2240,30.97,33.03,36.07,37.3,68710,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,FL,38620,28.14,29.7,31.11,35.73,61770,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,GA,21060,25.43,29.82,33.99,36.87,62030,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,HI,840,30.03,34.2,36.18,42.47,71140,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,IA,5510,27.12,30.11,34.06,37.36,62630,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,ID,1880,28.04,30.67,35.6,37.43,63800,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,IL,17440,30.57,36.06,38.25,43.18,75000,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,IN,14480,29.35,31.6,35.3,37.13,65720,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,KS,7530,27.05,29.69,33.4,37.16,61760,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,KY,8570,26.1,29.07,31.29,35.2,60460,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,LA,17600,23.87,27.63,29.43,31.8,57470,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MA,13210,34.91,38.57,40.66,45.19,80220,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MD,9560,31.4,35.89,38.3,43.27,74660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,ME,760,30.54,35.19,37.22,39.71,73200,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MI,10880,29.83,31.47,35.52,37.39,65460,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MN,12840,28.83,30.65,34.26,37.2,63750,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MO,14700,27.06,29.58,33.77,37.08,61530,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MS,9850,22.5,24.14,27.9,29.29,50220,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,MT,1620,27.95,29.91,32.14,35.74,62210,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NC,18010,28.5,30.42,33.51,35.93,63270,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,ND,1920,28.03,29.95,31.26,35.64,62300,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NE,4580,28.41,30.13,34.55,37.47,62660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NH,2220,32.53,37.07,39.79,45.03,77110,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NJ,17410,32.16,36.13,38.45,41.06,75160,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NM,2460,18.93,28.52,35.14,37.55,59330,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NV,3350,31.7,36.62,38.26,42.99,76160,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,NY,39400,29.52,32.3,37,39.2,67180,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,OH,39900,27.34,29.78,31.68,35.64,61950,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,OK,11540,24.06,28.04,29.84,31.93,58320,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,OR,4260,35.11,38.69,43.6,47.59,80470,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,PA,38260,29.02,30.74,35.01,37.38,63940,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,RI,1290,37.45,38.51,39.02,45.45,80090,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,SC,9400,27.59,29.72,34.24,36.74,61820,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,SD,2050,23.88,25.36,29.47,32.55,52750,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,TN,20830,23.64,28.31,30.12,32.47,58870,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,TX,57560,27.46,29.92,32.89,36.61,62240,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,UT,1680,25.71,30.4,35.86,37.28,63230,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,VA,15550,28.66,31.21,35.84,38.06,64920,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,VT,1130,29.56,33.62,37.61,40.73,69930,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,WA,6780,36.98,39.98,45.18,48.54,83150,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,WI,7390,28.67,30.65,36.06,37.73,63760,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,WV,6050,23.71,26.61,29.47,34.12,55360,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+29-2061,Licensed Practical and Licensed Vocational Nurses,WY,480,28.27,30.51,34.06,37.02,63460,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-lpns
+31-1131,Nursing Assistants (CNAs),US,1448910,17.91,20.32,22.7,24.99,42260,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),AK,2060,21.69,22.29,25.12,28.09,46370,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),AL,25250,14.45,16.41,17.49,18.59,34140,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),AR,17260,14.52,16.55,17.34,18.76,34430,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),AZ,20320,18.43,21.53,22.42,27.8,44780,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),CA,110060,22.04,22.9,26.35,29.38,47630,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),CO,22240,21.42,22.78,24,26.96,47380,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),CT,21380,20.14,21.53,22.68,25.9,44790,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),DC,3490,20.38,22.93,24.93,27.64,47700,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),DE,5530,18.51,20.21,21.74,23.12,42030,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),FL,96960,17.33,18.03,20.34,22.5,37510,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),GA,43440,17.06,18.12,20.66,22.74,37680,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),HI,5050,19.26,21.8,24.25,25.32,45350,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),IA,22670,17.96,18.92,21.95,23.07,39350,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),ID,7910,17.45,18.58,22.23,22.8,38650,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),IL,68640,18.95,22.1,23.26,25.99,45960,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),IN,33640,17.8,18.43,21.36,22.54,38330,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),KS,24610,17.41,18.27,21.24,22.59,38010,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),KY,23410,17.38,18.45,21.21,22.33,38370,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),LA,20690,13.97,14.67,16.87,17.98,30510,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MA,38130,21.32,22.44,23.94,27.83,46680,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MD,27720,18.46,20.79,22,23.72,43240,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),ME,8540,21.25,22.63,24.13,27.94,47070,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MI,43290,18.35,19.03,21.59,22.47,39570,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MN,29120,19.39,22.44,23.72,26.64,46680,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MO,34050,17.02,18.11,20,21.76,37680,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MS,14200,14.19,15.15,16.92,18.41,31520,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),MT,4390,18.29,19.67,22.86,23.9,40900,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NC,64010,17.28,18.49,21.08,22.64,38460,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),ND,6840,17.51,22.03,23.06,24.7,45820,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NE,16450,18.29,19.23,22.31,23.55,40000,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NH,7810,21.58,23.02,26.16,28.68,47870,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NJ,32400,21.13,22.52,23.44,26.51,46830,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NM,4750,17.94,18.94,21.83,23.24,39390,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NV,8100,18.8,21.87,23.07,24.37,45490,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),NY,87990,21.04,23.36,24.99,28.79,48590,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),OH,63280,17.93,18.76,21.44,22.39,39010,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),OK,19410,15.82,17.27,18.39,20.61,35930,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),OR,14800,22.83,23.96,28.4,29.48,49830,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),PA,67740,18.88,21.44,22.52,23.73,44590,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),RI,10220,21.52,22.33,22.82,26.42,46440,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),SC,21760,16.81,17.9,19.08,21.52,37220,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),SD,6860,17.71,18.65,21.12,22.17,38800,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),TN,27040,17.09,18.27,19.66,21.47,37990,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),TX,88680,16.97,18.03,20.71,22.84,37500,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),UT,12260,17.81,19.15,21.32,22.63,39840,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),VA,40580,17.8,20.77,22.56,24.51,43200,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),VT,3030,19.64,22.66,23.53,28.66,47130,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),WA,30270,22.59,23.65,27.85,30.13,49180,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),WI,28370,19.03,21.7,22.75,24.35,45130,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),WV,9390,17.05,17.66,18.47,21.77,36720,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-1131,Nursing Assistants (CNAs),WY,2830,17.88,18.83,22.76,23.85,39160,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-cnas
+31-9092,Medical Assistants,US,817870,18.5,21.97,23.65,28.52,45690,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,AK,2140,23.52,25.27,29.57,31.27,52560,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,AL,13300,15.57,17.35,18.44,21.65,36100,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,AR,5150,17.17,18.15,20.63,22.14,37760,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,AZ,21460,19.41,22.09,23.29,24.67,45940,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,CA,117060,22.23,23.88,29.75,37.16,49660,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,CO,13160,21.77,23.27,26.72,28.73,48400,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,CT,10250,21.72,22.81,24.14,28.62,47430,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,DC,2260,22.95,24.54,28.77,36.97,51050,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,DE,2880,18.63,21.39,22.54,27.54,44490,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,FL,66110,18.19,21,22.5,23.58,43680,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,GA,28780,17.74,20,22.54,24.73,41600,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,HI,3890,21.77,23.28,26.89,28.86,48410,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,IA,5990,18.74,21.87,23.09,26.42,45480,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,ID,5250,18.16,21.49,23.15,27.28,44700,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,IL,20260,18.74,22.16,23.78,27.21,46090,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,IN,19630,18.83,21.69,22.74,24.27,45110,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,KS,5510,17.81,19,22.3,23.22,39510,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,KY,13440,17.58,18.88,22.09,23.05,39270,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,LA,12310,15.4,17.46,18.53,21.38,36320,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MA,14880,22.56,23.78,27.93,29.75,49460,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MD,16390,18.94,22.31,23.61,27.52,46410,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,ME,4480,21.84,22.88,24.74,28.47,47580,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MI,27810,17.99,19.17,22.12,23.23,39870,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MN,10580,22.7,24.27,28.14,28.89,50480,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MO,13050,17.97,19.44,22.4,23.25,40440,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MS,3340,15,17,18.36,21.67,35360,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,MT,2460,19.66,22.51,23.54,27.29,46820,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NC,23650,18.51,21.7,22.84,24.45,45140,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,ND,600,18.79,22.11,26.26,27.99,45980,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NE,2380,20.61,22.78,24.04,28.58,47370,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NH,3000,21.68,23.09,24.8,28.9,48020,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NJ,20330,20.26,22.7,24,27.92,47210,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NM,5400,17.9,18.86,22.1,23.01,39230,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NV,7760,18.4,21.73,22.76,26.5,45200,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,NY,40710,20.96,23.08,26.5,28.6,48000,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,OH,28950,18.3,20.58,22.25,23.35,42810,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,OK,10510,17.6,18.63,21.94,22.9,38750,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,OR,11840,22.68,24.24,28.44,29.88,50410,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,PA,23050,18.72,21.12,22.35,23.32,43920,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,RI,3210,21.81,22.69,23.38,27.33,47190,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,SC,12110,17.93,19.79,22.57,23.61,41160,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,SD,1340,18.14,20.13,22.05,23.54,41870,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,TN,19180,17.86,19.02,21.91,23.34,39570,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,TX,75340,17.56,19,22.2,23.68,39520,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,UT,9990,18.49,21.81,23.16,27.05,45360,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,VA,16650,18.67,21.51,22.39,25,44740,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,VT,1140,21.9,22.71,24.1,28.09,47250,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,WA,19500,23.71,28.5,30.57,35.67,59290,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,WI,13810,22.29,23.41,26.44,27.88,48680,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,WV,4540,17.09,17.87,19.78,21.8,37180,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+31-9092,Medical Assistants,WY,1040,17.68,19.67,22.55,24.93,40920,BLS OEWS May 2025,https://carejobs.now/clinic-and-physician-office-jobs
+29-1123,Physical Therapists,US,267330,41.42,49.4,58.25,64.97,102760,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,AK,680,48.8,55.43,62.38,64.28,115280,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,AL,3040,39.35,46.77,55.39,64.29,97290,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,AR,2680,39.07,47.6,53.59,61.16,99010,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,AZ,5170,43.13,49.62,58.22,64.45,103220,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,CA,26580,48.46,59.71,67.91,78.83,124190,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,CO,5630,40.06,49.05,57.2,63.47,102030,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,CT,4060,46.42,50.17,54.5,61.13,104360,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,DC,610,46.12,48.87,61.9,62.25,101640,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,DE,1260,44.7,49.06,59.88,65.55,102050,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,FL,16290,40.22,48.58,51.69,59.08,101040,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,GA,6780,40.28,49.38,57.99,62.81,102700,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,HI,950,45,48.9,56.69,59.27,101700,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,IA,2530,37.89,46.9,51,58.04,97560,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,ID,1030,40.78,47.6,50.31,58.7,99000,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,IL,9800,46.13,50.6,59.1,67.51,105250,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,IN,6130,39.69,48.83,55.19,60.28,101560,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,KS,2660,37.83,47.25,51.82,58.72,98290,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,KY,3390,38.94,48.42,55.2,61.02,100710,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,LA,3280,37.38,47.37,52.72,61.37,98530,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MA,6850,45.55,49.9,58.51,62.61,103790,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MD,3940,46.58,51.39,60.31,66.65,106890,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,ME,1860,40.94,47.94,50.48,58.19,99720,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MI,8630,41.4,48.51,52.29,59.61,100900,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MN,5180,45.59,49.04,51.52,58.34,102010,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MO,4900,38.9,47.75,52.83,59.87,99310,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MS,1980,40,48.07,51.51,58.53,99990,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,MT,1180,39.06,43.97,49.75,55.55,91450,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NC,7350,40.42,48.03,53.04,60.55,99910,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,ND,830,38.02,41.02,49.58,54.62,85330,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NE,2140,38.72,46.68,51.68,57.79,97090,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NH,1960,40.04,48.01,51.56,58.92,99850,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NJ,9750,46.5,53.91,62.39,67.33,112140,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NM,1330,43,51.38,61.59,70.38,106880,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NV,2030,47.16,53.48,64.63,91.64,111250,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,NY,20940,39.17,48.39,58.3,65.44,100660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,OH,10280,40.67,49.54,54.45,60.61,103050,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,OK,2560,37.83,47.4,53.28,61.54,98590,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,OR,3210,43.45,49.77,60.83,64.4,103510,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,PA,11710,39.58,48.74,56.08,61.09,101380,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,RI,1020,42.36,47.79,54.73,60.28,99400,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,SC,3930,39.35,48.72,53.78,59.37,101330,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,SD,1060,39.61,44.55,49.82,51.86,92660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,TN,4800,38.91,48.15,53.43,61.3,100140,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,TX,21870,42.61,50.87,61.2,66.85,105810,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,UT,2300,38.88,48.02,52.63,65.85,99880,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,VA,7630,40.44,48.78,57.05,63.88,101450,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,VT,760,38.98,47.1,49.91,55.7,97970,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,WA,5370,44.46,50.94,62.21,66.14,105950,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,WI,5580,42.46,48.96,54.84,59.92,101840,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,WV,1310,37.43,46.44,52.6,60.76,96600,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1123,Physical Therapists,WY,560,39.87,48.27,56.25,60.55,100400,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,US,162450,39.67,48.24,56.09,63.44,100330,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,AK,410,48.3,49.85,59.69,64.35,103680,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,AL,1500,39.67,45.21,51.76,59.55,94050,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,AR,2160,39.33,51.14,61.65,69.35,106360,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,AZ,2680,41.34,49.84,59.09,63.44,103660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,CA,13810,49.98,59.86,65.57,76.23,124510,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,CO,3390,45.29,51.31,61.66,75.88,106720,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,CT,3150,40.81,49.25,53.68,61.36,102440,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,DC,540,46.54,52.49,60.16,62.41,109170,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,DE,490,43.68,49.1,58.24,66.66,102130,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,FL,10650,39.11,47.77,50.4,56.71,99360,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,GA,3650,39.58,50.01,57,61.83,104010,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,HI,390,41.3,49.46,54,56.85,102870,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,IA,1290,36.45,43.22,49.57,52.5,89910,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,ID,840,41.05,47,52.27,73.5,97760,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,IL,7710,39.46,47.93,52.78,63.55,99700,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,IN,3830,39.4,46.65,50.33,57.67,97020,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,KS,1560,39.42,47.68,51.75,58.15,99170,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,KY,2190,38.52,46.95,50.59,57.33,97650,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,LA,2060,34.78,47.35,51.87,60.88,98490,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MA,6510,40.37,48.53,52.97,61.24,100930,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MD,2390,42.14,51.43,59.47,63.61,106980,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,ME,1120,37.39,40.53,47.6,54.86,84310,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MI,5120,38.17,43.23,48.11,50.83,89910,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MN,3670,39.19,44.74,48.15,52.3,93050,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MO,3400,39.05,46.77,51.05,57.75,97290,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MS,1340,38.19,45.64,50.22,54.79,94930,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,MT,420,38.39,42.79,49.1,53.32,88990,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NC,4490,37.26,44.68,50.4,56.87,92940,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,ND,570,37.12,40,47.73,51.11,83200,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NE,1500,38.63,45.07,49.31,51.82,93740,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NH,1240,37.88,40.34,49.16,55.31,83900,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NJ,6290,44.12,49.72,61.72,76.56,103410,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NM,1030,40.28,47.68,58.15,63.97,99170,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NV,1080,48.32,53.13,61.52,66.95,110520,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,NY,11690,37.01,46.34,55,64.28,96390,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,OH,6760,39.35,47.78,51.87,59.52,99390,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,OK,1180,42.38,50.14,58.23,64.63,104300,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,OR,1170,47.98,54,61.32,63.15,112310,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,PA,6560,39.37,47.33,54,61.92,98440,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,RI,770,40.73,48.1,51.52,60.88,100040,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,SC,1840,39.42,48.62,52.75,59.19,101130,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,SD,490,38.81,40.89,48.05,51.21,85050,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,TN,2490,39.3,46.97,51.56,57.25,97700,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,TX,13400,41.26,51.03,61.46,65,106140,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,UT,1030,41.05,46.71,50.02,61.04,97150,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,VA,4150,40.26,48.42,57.09,64.7,100710,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,VT,320,38.68,44.87,49.28,56.78,93340,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,WA,3340,45.99,51.77,61.25,65.04,107670,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,WI,3710,37.71,44.42,49.15,53.34,92390,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,WV,700,36.01,46.25,51.75,62.24,96190,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1122,Occupational Therapists,WY,350,37.3,41.43,49.69,61.44,86170,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,US,183390,37.37,47.05,55.08,64.5,97870,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,AK,340,40.53,49.36,52.26,60.56,102670,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,AL,2060,30.65,35.41,42.78,52.55,73660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,AR,2430,31.28,40.18,53.91,64.63,83580,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,AZ,3390,38.95,47.02,55,62.77,97800,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,CA,16930,47.56,57.2,64.94,77.36,118970,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,CO,4420,45.48,53.25,65.81,79.1,110750,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,CT,2390,38.92,48.13,55,62.64,100110,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,DC,390,46.24,52.59,62.8,65.93,109380,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,DE,690,41.93,49.4,55.11,65,102760,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,FL,10080,39.96,48.07,50.7,58.68,99990,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,GA,4030,35.57,46.52,51.94,60.36,96760,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,HI,270,36.07,46.9,51.9,57.99,97560,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,IA,1540,33.88,38.97,46.14,51.19,81050,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,ID,1210,36.69,40.57,47.77,58.6,84380,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,IL,9040,36.82,45.71,52.08,59.52,95080,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,IN,3310,36.24,42,51,59.1,87360,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,KS,1690,31.26,38.52,47.91,52.11,80120,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,KY,2610,33.78,40.17,50.06,58.22,83550,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,LA,3000,29.23,33.46,43.59,51.75,69610,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MA,5290,39.95,48.71,57.26,62.37,101310,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MD,3510,38.16,47.69,54.93,62.78,99190,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,ME,640,35.55,39.74,47.63,52.2,82660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MI,4730,36.57,42.84,48.75,52.25,89120,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MN,3890,37.65,42.97,48.39,51.84,89380,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MO,3230,34.39,42.92,49.63,57.33,89280,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MS,1790,29.85,37.56,47.05,51.04,78130,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,MT,490,31.25,37.86,44.95,51.12,78740,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NC,5600,34.21,41.57,49.53,58.19,86460,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,ND,630,29.58,36.17,41.31,49.69,75240,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NE,1310,35.84,40.55,47.77,56.72,84350,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NH,720,36.15,39.92,48.47,57.35,83040,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NJ,6840,39.75,48.83,61.98,80.4,101560,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NM,1250,37.95,47.45,59.58,64.78,98690,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NV,1270,40,50.25,57.52,65.63,104510,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,NY,15310,37.77,48.37,63.07,75.92,100610,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,OH,7270,37.14,44.86,50.72,60.25,93300,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,OK,1870,29.13,40.61,50.82,61.5,84470,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,OR,1600,41.26,49.35,61.4,68.75,102660,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,PA,6570,34.83,44.69,51.92,62.88,92960,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,RI,720,44.36,50,53.66,62.9,104000,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,SC,2190,33.05,43.52,51.41,59.65,90530,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,SD,410,30,31.58,39.69,47.51,65680,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,TN,3320,31.12,40.69,48.92,56.15,84630,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,TX,19120,38.09,48.03,56.96,63.94,99910,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,UT,1460,31.97,44.02,51.37,61.78,91560,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,VA,4460,37.42,46.27,56.15,63.66,96250,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,VT,430,37.63,39.47,47.48,49.7,82090,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,WA,3570,46.2,50.74,59.62,63.76,105550,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,WI,2940,34.79,39.9,47.85,52.1,83000,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,WV,880,32.52,38.93,52.06,60.17,80970,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1127,Speech-Language Pathologists,WY,240,33.03,39.44,52.66,59.74,82040,BLS OEWS May 2025,https://carejobs.now/hospitals-hiring-therapists
+29-1126,Respiratory Therapists,US,139790,35.83,39.56,47.47,56.75,82280,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,AK,180,40.66,47.09,48.69,55.09,97950,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,AL,2350,27.64,31.81,36.98,38.96,66150,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,AR,1400,30.34,35.51,37.75,44.94,73870,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,AZ,3500,33.98,38.36,41.38,47.69,79780,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,CA,18650,42.19,50.4,62.03,69.96,104820,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,CO,2110,37.97,41.45,48.14,52.44,86220,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,CT,1370,38.74,40.98,47.12,58.47,85230,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,DC,430,47.55,53.82,61.25,61.25,111950,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,DE,500,39.85,43.79,46.64,52.83,91080,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,FL,8820,36.16,39.02,42.3,48.23,81160,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,GA,5150,35.77,40.24,48.89,54,83700,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,HI,510,41.42,45.3,49.12,49.42,94210,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,IA,910,31.09,35.94,38.81,41.59,74760,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,ID,820,34.92,37.72,38.48,45.81,78460,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,IL,4880,37.23,40.43,46.28,48.13,84090,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,IN,3170,32.58,38.33,40.85,45.66,79730,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,KS,1450,31.1,37.01,39.06,45.48,76970,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,KY,2530,30.34,34.98,38.33,44.49,72750,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,LA,2520,30.98,36.17,38.53,43.84,75240,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MA,2220,41.4,49.12,51.89,59.58,102170,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MD,1800,39.86,42.77,48.72,51.17,88960,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,ME,520,34.88,39.65,41.6,47.34,82470,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MI,4520,34.49,38.39,39.91,43.37,79850,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MN,1250,41.56,47.46,49.53,52.91,98710,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MO,3030,31.15,37.69,39.92,46.02,78390,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MS,1670,27.47,30.42,36.46,38.68,63270,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,MT,390,32.39,39.03,41.02,44.66,81190,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NC,4630,32.7,38.51,42.22,47.85,80090,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,ND,270,32.12,39.06,40.66,48.31,81230,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NE,840,35.38,39.22,41.41,46.24,81590,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NH,360,40.53,46.13,48.64,52.4,95940,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NJ,3350,42.09,48.47,51.12,59.31,100810,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NM,840,30.3,33.11,37.41,43.86,68870,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NV,1270,36.21,41.1,51.36,57.07,85480,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,NY,7010,46,51.83,61,63.22,107810,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,OH,6640,36.19,38.42,43.45,46.65,79920,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,OK,2000,32.27,37.88,40.2,45.84,78800,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,OR,1340,41.02,48.34,50.18,57.72,100560,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,PA,6530,32.18,37.74,42.12,45.92,78490,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,RI,260,39.92,41.78,49.28,58.71,86900,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,SC,1960,32.41,37.38,39.61,43.59,77740,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,SD,430,29.81,32.81,38.16,42.71,68240,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,TN,3440,30.61,34.68,37.81,42.34,72140,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,TX,12130,33.5,38.24,45.04,47.93,79540,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,UT,1170,33.76,38.77,41.24,48.72,80650,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,VA,3340,37.89,39.86,45.56,51.19,82910,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,VT,210,38.17,40.3,47.22,48.05,83820,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,WA,1860,40.81,48.62,51.04,61.31,101130,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,WI,1940,37.89,40.48,46.4,48.23,84210,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,WV,1140,30.71,33.01,37.19,45.33,68670,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-1126,Respiratory Therapists,WY,160,32.78,38.14,39.54,44.16,79330,BLS OEWS May 2025,https://carejobs.now/respiratory-therapist-license-by-state
+29-2034,Radiologic Technologists and Technicians,US,230490,31.16,38.52,47.47,57.05,80110,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,AK,370,39.26,47.56,51.04,60.99,98920,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,AL,3500,23.85,29.18,34.43,38.6,60700,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,AR,2210,27.5,30.6,37.73,45.28,63640,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,AZ,4670,36.04,42.89,51.41,59.33,89200,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,CA,20900,46.03,58.3,66.24,79.55,121260,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,CO,3960,36.57,42.19,49.89,53.72,87760,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,CT,3230,38.39,44.22,49.87,59.02,91970,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,DC,660,39.5,49.41,53.55,61.6,102770,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,DE,650,32.87,40.49,46.24,52.4,84210,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,FL,16470,29.85,36.9,39.74,47.61,76750,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,GA,7540,29.23,35.84,41.01,49.44,74550,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,HI,690,41.09,48.89,51.48,55.5,101700,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,IA,2550,29.68,31.7,38.17,41.59,65930,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,ID,1490,30.99,38.5,46.93,49.8,80080,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,IL,7650,31.73,38.43,47.09,50.1,79930,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,IN,5470,30.21,37.33,40.41,47.88,77640,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,KS,2270,29.89,36.57,39.7,47.27,76070,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,KY,3630,29.72,33.5,39.12,47.68,69670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,LA,3370,28.08,30.61,36.66,39.82,63680,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MA,5500,40,49.82,59.09,63.43,103620,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MD,3370,38.01,41.29,48.02,51.09,85890,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,ME,1050,32.75,38.5,44.43,49.35,80080,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MI,7220,30.42,36.74,39.28,46.76,76420,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MN,4910,37.78,40.1,47.55,51.01,83400,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MO,5170,30.33,35.14,38.83,46.71,73080,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MS,2510,23.72,28.51,31.81,37.55,59300,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,MT,850,31.66,37.05,39.49,44.06,77070,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NC,9250,30.23,35.79,40.07,47.7,74450,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,ND,740,30.03,32.59,38.93,45.13,67790,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NE,1670,30.52,35.03,39.74,47.26,72860,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NH,1240,36.26,40.82,48.42,51.14,84910,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NJ,6320,38.75,45.67,49.76,56.93,95000,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NM,1150,31.57,38.44,44.83,50.06,79940,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NV,1840,36.59,39.86,49.92,58.51,82910,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,NY,13450,39.75,47.34,53.34,62.17,98470,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,OH,9570,31.22,37.65,39.63,47.33,78320,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,OK,3640,29.73,35.65,39.94,46.58,74160,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,OR,2700,41,49.18,53.75,60.01,102290,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,PA,8090,30.53,36.56,39.46,46.99,76050,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,RI,660,37.96,41.02,49.7,52.71,85330,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,SC,3630,29.76,33.46,39.69,46.16,69600,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,SD,980,29.56,31.36,38.35,43.13,65240,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,TN,4660,28.66,31.07,37.84,43.65,64630,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,TX,20250,30.39,37.8,45.11,49.34,78630,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,UT,1780,31.57,38.94,47.48,51.96,81000,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,VA,5140,34.34,38.78,46.09,51.04,80670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,VT,470,37.51,45.45,49.08,60.21,94540,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,WA,4130,39.36,49.08,58.44,63.49,102090,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,WI,5010,32.45,38.05,42.41,47.8,79140,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,WV,1810,29.34,35.65,39.12,45.92,74150,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2034,Radiologic Technologists and Technicians,WY,430,30.62,37.43,45.99,50.38,77860,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,US,90160,38.67,46.44,51.41,62.2,96590,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,AK,140,46.92,50.81,59.88,60.84,105670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,AL,1510,29.69,32.78,37.65,40.01,68180,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,AR,640,35.34,39.18,46.62,49.13,81500,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,AZ,2070,40.24,48.1,52.22,61.3,100040,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,CA,10110,47.84,61.79,77.2,85.47,128530,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,CO,1430,47.81,52.12,59.12,62.85,108410,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,CT,990,46.11,49.63,59.67,62.25,103230,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,DC,160,50.25,53.86,60.89,65.04,112020,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,DE,220,41.53,47.37,53.16,55.68,98530,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,FL,6670,37.59,39.88,46.91,49.79,82940,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,GA,2700,36.44,40.02,47.18,50.45,83250,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,HI,210,53.98,59.82,62.33,65.22,124430,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,IA,740,38.7,41.58,46.91,49.02,86480,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,ID,510,39.88,48.04,49.87,56.3,99920,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,IL,3270,40.97,48.4,51.6,58.98,100660,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,IN,1380,37.05,40.89,47.88,49.67,85040,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,KS,670,38.81,46.3,50.14,54.1,96310,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,KY,940,38.13,43.86,48.73,55.48,91230,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,LA,1150,34.59,38.8,44.3,47.36,80710,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MA,2190,49.12,51.67,61.37,64.18,107480,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MD,1760,40.71,47.7,50.62,56.98,99210,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,ME,380,39.57,45.78,49.52,60.16,95230,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MI,3100,36.85,39.66,44,46.33,82490,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MN,1710,45.45,49.45,52.38,57.8,102850,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MO,1930,39.41,48.14,49.23,51,100130,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MS,700,31.26,36.79,39.09,44.39,76520,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,MT,230,40.77,48.56,53.22,58.3,101000,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NC,2970,37.32,41.35,48.14,50.74,86010,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,ND,240,38.61,40.55,45.27,49.31,84340,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NE,780,37.76,39.74,47.78,50.63,82670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NH,400,46.94,49.89,56.48,64.53,103760,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NJ,3370,44.55,49.59,56.17,64.69,103150,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NM,410,37.56,41.93,50.02,51.94,87210,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NV,640,37.7,46.15,55.71,64.06,95980,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,NY,6880,44.78,49.96,57.62,61.12,103920,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,OH,3160,38.04,39.84,46.71,48.65,82870,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,OK,1060,36.44,40.23,47.35,49.31,83670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,OR,1210,49.47,57.8,62.91,64.98,120220,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,PA,2980,37.58,39.77,46.31,49.79,82710,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,RI,380,41.17,44.63,50.3,62.35,92820,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,SC,1340,37.2,40.04,46.31,49.3,83290,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,SD,370,31.76,38.85,42.86,47.16,80820,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,TN,1880,34.77,38.77,45.38,48.96,80640,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,TX,6960,37.79,44.51,48.41,51,92580,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,UT,740,40.25,48.13,51.55,59.98,100100,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,VA,2160,39.67,45.99,49.53,59.1,95660,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,VT,140,46.8,50.05,61.49,64.46,104100,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,WA,2190,48.29,58.34,64.81,75.41,121340,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,WI,1530,46.38,49.08,55.6,59.83,102090,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,WV,780,32.45,36.93,40.43,47.63,76820,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2032,Diagnostic Medical Sonographers,WY,90,43.75,48.39,51.83,65.79,100650,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2055,Surgical Technologists,US,117460,26.29,31.08,38.34,46.61,64650,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,AK,310,30.52,38.65,44.94,48.59,80380,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,AL,2480,18.88,23.76,28.84,30.94,49420,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,AR,1640,22.84,27.6,30.48,36.28,57400,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,AZ,2410,30.1,34.74,40.17,46.56,72260,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,CA,11920,30.95,39.09,47.72,55.64,81310,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,CO,2100,30.25,36.41,39.91,44.51,75740,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,CT,1220,28.43,38.41,45.7,50.44,79890,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,DC,340,23.68,37.27,40.28,48.64,77520,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,DE,340,26.22,29.93,35.59,38.13,62250,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,FL,9120,25.2,30.02,36.14,41.16,62440,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,GA,4380,24.27,30.77,37.7,40.41,64010,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,HI,290,28.76,39.73,42.39,45.2,82640,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,IA,950,24.37,29.11,30.23,36.11,60540,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,ID,1100,29.56,34.88,37.33,41.93,72550,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,IL,3570,28.92,31.08,37.34,44.18,64650,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,IN,2680,28.96,30.89,37.12,38.75,64240,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,KS,1200,23.56,29.13,32.49,36.96,60600,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,KY,1440,24.18,29.08,32.04,38.45,60490,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,LA,2230,22.79,27.58,30.19,35.89,57370,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MA,2220,33.09,38.88,47.26,52.67,80870,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MD,1880,28.99,33.16,39.13,41.26,68970,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,ME,470,27.04,30.22,36.19,38.64,62860,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MI,3840,24.95,30.44,36.77,38.25,63320,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MN,1770,34.97,38.56,41.55,47.34,80210,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MO,2100,24.37,29.39,32.89,37.7,61120,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MS,1110,22.65,23.95,28.65,31.88,49810,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,MT,490,23.64,29.31,33.93,38.14,60970,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NC,4400,24.78,29.29,32.94,37.81,60920,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,ND,370,25.46,29.63,30.16,34.67,61640,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NE,770,27.74,30.71,33.1,38.15,63880,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NH,370,31.39,36.08,39.22,42.1,75040,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NJ,2780,30.98,37.12,41.2,48.31,77200,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NM,540,22.84,24.9,31.16,37.81,51780,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NV,1110,28.72,36.29,40.83,49.25,75480,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,NY,6540,30.96,38.25,47.18,50.64,79550,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,OH,3730,26.63,30.01,35.48,38.77,62420,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,OK,1940,25.35,29.42,31.31,37.17,61190,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,OR,1090,35.19,39.13,45.5,46.8,81390,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,PA,4490,25.03,30.14,34.63,37.38,62680,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,RI,240,30.68,35.64,39.19,48.97,74130,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,SC,2680,25.07,29.89,32.25,36.16,62160,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,SD,600,24.87,28.79,30.72,36.29,59870,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,TN,3310,24.67,29.1,30.98,36.5,60530,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,TX,10160,24.09,31.35,38.84,44.51,65220,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,UT,1170,23.65,30.15,37,42.03,62720,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,VA,1910,28.42,32.49,40.44,49.05,67580,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,VT,140,24.54,29.17,34.75,42.53,60660,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,WA,2510,29.97,37.15,43.57,49.85,77270,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,WI,2180,30.3,35.64,37.99,41.67,74120,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,WV,580,19,23.61,29.62,34.62,49110,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2055,Surgical Technologists,WY,210,24.18,28.29,31.24,38.43,58850,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2010,Clinical Laboratory Technologists and Technicians,US,332940,22.91,30.26,39.16,48.55,62930,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,AK,680,23.34,29.31,39.72,52.44,60950,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,AL,7250,18.63,23.77,30.93,38.23,49440,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,AR,3180,19.1,23.88,30.54,38.18,49670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,AZ,6440,23.12,30.06,38.64,47.87,62530,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,CA,29210,27.26,36.54,43.02,60.99,76010,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,CO,5000,25.45,33.68,42.2,49.47,70050,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,CT,3670,24.47,31.4,47.24,53.82,65310,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,DC,960,28.17,36.81,49.31,60.72,76560,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,DE,690,24.32,33,40.17,47.32,68630,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,FL,25790,20.04,29.09,38.42,46.57,60510,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,GA,11540,22.71,29.89,40.13,48.57,62180,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,HI,1090,25.36,31.74,40.3,48.24,66020,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,IA,3240,20.77,26.09,31.64,38.3,54260,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,ID,1590,19.25,22.81,36.06,44.36,47450,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,IL,10330,25.88,34.59,39.85,48.06,71950,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,IN,7210,21.82,27.44,36.77,42.05,57080,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,KS,3930,22.44,29.83,37.66,45.57,62050,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,KY,4860,21.79,29.27,37.51,42.67,60880,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,LA,3790,19.2,26.19,33.48,40.73,54460,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MA,10850,25.97,38.04,47.66,50.84,79120,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MD,6200,22.99,30.62,40.62,47.24,63690,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,ME,1250,23.99,33.02,38.9,45.34,68690,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MI,10000,20.02,29.45,38.17,43.89,61260,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MN,7190,29.54,35.79,38.91,48.65,74440,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MO,7670,22.19,28.99,37.66,44.01,60300,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MS,3070,19.31,24.35,31.06,39.04,50640,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,MT,1020,23.14,31.34,39.29,46.67,65190,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NC,13710,22.74,29.16,37.35,41.58,60650,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,ND,1370,23.2,30.14,37.2,40.35,62680,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NE,1930,22.47,29.11,36.62,41.16,60540,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NH,800,27.58,38.95,43.42,48.04,81020,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NJ,7000,25.89,32.91,41.85,51.67,68450,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NM,2160,18.81,22.77,30.32,38.94,47360,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NV,2040,22.69,27.56,39.17,49.95,57320,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,NY,16460,31.68,46.77,58.13,63.72,97280,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,OH,13050,22.92,30.67,38.1,45.72,63800,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,OK,4250,19.23,25.63,33.05,40.37,53300,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,OR,2660,29.98,39.91,49.5,56.56,83010,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,PA,13020,21.21,24.85,36.43,41.54,51680,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,RI,1060,24.24,36.44,40.14,49.35,75780,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,SC,4380,21.22,26.58,34.97,39.39,55280,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,SD,1280,22.66,29.28,36.39,39.21,60890,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,TN,8410,22.53,29.84,37.84,41.93,62070,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,TX,29530,21.63,28.51,37.38,45.59,59290,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,UT,6370,18.87,23.6,31.8,41.39,49090,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,VA,7150,22.32,29.35,38.32,46.19,61050,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,VT,460,31.55,37.83,46.41,48.61,78680,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,WA,7430,27,34.98,46.92,53.85,72760,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,WI,8480,23.77,29.17,37.43,40.85,60670,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,WV,1800,22.21,29.72,36.22,42.54,61810,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-2010,Clinical Laboratory Technologists and Technicians,WY,450,18.72,31.5,40.35,47.81,65510,BLS OEWS May 2025,https://carejobs.now/lab-and-imaging-center-jobs
+29-1051,Pharmacists,US,321970,62.2,67.75,77.81,83.77,140910,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,AK,560,75.96,80.44,83.46,94.24,167310,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,AL,5400,61.18,64.72,72.94,77.85,134630,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,AR,2900,62.63,65.41,74.3,79.3,136060,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,AZ,6900,64.23,70.64,77.87,82.53,146930,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,CA,34030,66.52,79.14,95.12,102.8,164610,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,CO,4560,65.74,75.01,81.31,90.59,156030,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,CT,3490,62.64,67.93,75.77,79.5,141290,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,DC,850,63.87,73.75,79.67,94.27,153400,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,DE,790,65.06,73.5,79.41,85.94,152880,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,FL,21540,60.28,65.37,74.27,79.96,135970,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,GA,10530,60.83,65.92,76.39,81.79,137120,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,HI,1190,64.37,78.47,82.46,85.24,163220,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,IA,3230,61.46,66.76,75.9,79.1,138860,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,ID,1790,63.38,69.66,77.04,78.87,144900,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,IL,12070,60.71,66.86,78.02,81.46,139080,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,IN,6430,62.3,69.37,76.89,81.42,144290,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,KS,3500,60.9,66.25,76.62,81.4,137800,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,KY,5030,62.01,65.64,76.1,81.22,136530,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,LA,5610,59.92,63.66,70.03,75.36,132410,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MA,7230,64.16,66.43,74.76,79.09,138170,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MD,5400,62.79,66.82,76.03,81.68,138990,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,ME,1380,62.92,67.75,75.77,80.2,140930,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MI,8780,61.51,66.28,75.78,81.03,137860,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MN,6310,65.15,76.8,81.32,83.97,159740,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MO,6740,61.5,66.16,76.02,80.21,137610,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MS,3050,61.1,64.05,71.07,76.07,133230,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,MT,1190,62.5,68.31,76.37,79.45,142080,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NC,11430,61.86,66.76,76.45,81.64,138860,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,ND,1070,63.73,68.29,75.18,80.74,142040,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NE,2450,60.8,66.99,76.67,81.77,139330,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NH,1130,64.04,68.76,77.01,81.75,143020,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NJ,9420,63.14,66.16,77.52,82.74,137620,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NM,1730,63.73,70.67,78.63,83.75,147000,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NV,2500,61.45,67.32,76.43,81.06,140030,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,NY,19760,62.14,68.31,78.61,83.92,142090,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,OH,12790,61.39,65.87,75.09,79.76,137020,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,OK,3610,61.87,64.97,73.25,77.92,135140,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,OR,3250,69.24,79.79,87.52,93.2,165960,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,PA,14090,62.5,66.42,75.47,78.64,138160,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,RI,1510,55.41,61.63,64.28,77.45,128180,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,SC,5320,60.96,65.24,76.06,81.86,135700,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,SD,1280,63.44,70.57,74.65,79.97,146790,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,TN,8250,59.53,64.13,73.74,79.06,133390,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,TX,24700,61.62,66.47,76.96,81.81,138260,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,UT,2830,62.95,69.34,78.64,82.91,144240,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,VA,7980,61.65,69.26,77.69,83.44,144060,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,VT,530,61.7,65.52,77.94,79.02,136270,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,WA,7350,66.29,77.22,86.29,98.66,160610,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,WI,5730,63.36,71.51,80.49,85.62,148740,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,WV,2260,59.83,64.15,74.44,79.82,133430,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-1051,Pharmacists,WY,510,62.97,67.09,77.43,80.98,139550,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,US,471680,18.2,22,24.04,29.35,45750,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,AK,800,22.66,25.31,28.53,34,52640,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,AL,8510,17.66,18.77,22.24,23.92,39030,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,AR,4560,17.6,18.6,21.86,23.38,38680,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,AZ,12970,22.06,22.9,25.99,29.24,47640,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,CA,39860,22.32,26.5,31.53,39.03,55110,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,CO,6010,22.26,24.02,28.03,31.14,49970,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,CT,5200,18.64,22.62,26.09,29.92,47050,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,DC,1130,22.25,22.79,28.59,35.63,47410,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,DE,1480,18.31,22.32,23.1,27.6,46430,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,FL,38460,17.81,20.96,22.87,26.44,43590,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,GA,14680,17.85,20.15,23.31,27.32,41910,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,HI,1540,18.52,22.48,28.37,29.9,46760,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,IA,4630,18.17,21.57,23.4,25.07,44860,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,ID,2950,19.07,22.32,24.26,28.48,46420,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,IL,21340,18.36,22.43,23.63,28.01,46650,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,IN,10790,18.13,21.42,23.01,26.35,44560,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,KS,4270,18.03,20.82,22.67,27,43310,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,KY,8870,17.47,18.84,22.34,25.31,39200,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,LA,6700,18.14,21.35,23.06,25.44,44410,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MA,10150,18.78,22.34,28.64,34.17,46470,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MD,7990,17.98,21.69,24.1,28.87,45120,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,ME,2070,18.57,21.83,23.49,27.58,45400,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MI,14240,18.04,21.32,23.43,26.32,44340,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MN,7340,20.91,23.22,26.18,29.84,48300,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MO,12610,17.44,19.28,22.64,26.25,40100,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MS,4040,17.71,18.77,22.14,23.68,39040,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,MT,1340,22.08,23.75,26.77,29.22,49400,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NC,17260,18.02,21.41,23.31,27.58,44530,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,ND,890,19.89,22.86,26.08,30.7,47560,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NE,2660,18.69,22.41,23.69,27.46,46610,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NH,1970,18.58,22.77,25.29,29.63,47360,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NJ,14020,17.65,19.04,23.85,28.7,39610,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NM,2550,19.5,22.42,24.16,28.26,46630,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NV,4070,19.04,23.07,25.04,30.05,47980,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,NY,24400,18.15,21.12,24.03,31.1,43930,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,OH,17820,17.62,19.55,23.17,27.17,40650,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,OK,5500,17.79,19.47,22.48,24.49,40500,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,OR,4320,23.17,26.39,30.08,32.69,54900,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,PA,18880,17.39,19.25,22.53,24.66,40040,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,RI,1540,18.55,21.34,24.49,28.36,44380,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,SC,8070,17.78,20.25,22.99,24.55,42120,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,SD,1230,18.77,22.2,23.49,27.31,46170,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,TN,11870,17.82,20.15,23.21,26.65,41920,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,TX,41740,18.14,22.07,23.54,28.49,45900,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,UT,5030,20.07,23.14,25.28,30.35,48140,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,VA,10720,18.25,21.45,23.63,28.38,44610,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,VT,760,18.7,23.05,25.5,31.28,47940,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,WA,8150,24.23,28.32,32.51,38.03,58900,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,WI,9540,18.25,22.1,24.07,28.22,45970,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,WV,3560,17.19,18.37,21.67,23.3,38210,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
+29-2052,Pharmacy Technicians,WY,600,20.62,23.2,25.74,30.75,48260,BLS OEWS May 2025,https://carejobs.now/us-healthcare-jobs/direct-apply
