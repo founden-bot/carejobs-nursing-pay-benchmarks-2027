@@ -99,3 +99,4 @@ All tables, charts, and PDFs are licensed **CC BY 4.0**. Reuse freely with attri
 - Live Q1 2027 US Direct-Apply Healthcare Jobs: https://carejobs.now/us-healthcare-jobs/direct-apply
 - Q1 2027 Travel Nurse, Allied & Locum Agencies Guide (Telegraph): https://telegra.ph/Q1-2027-US-Direct-Apply-Travel-Nurse-Allied--Locum-Agencies-Guide-BLS-OEWS-Benchmarks-01-02
 - Q1 2027 Clinical Pay Community Summary (Tumblr): https://www.tumblr.com/carejobsnow/837698023884734464/q1-2027-us-nurse-allied-health-direct-apply-pay
+- **Interactive Pay Spread Chart (Datawrapper):** https://datawrapper.dwcdn.net/1wrYi/1/
