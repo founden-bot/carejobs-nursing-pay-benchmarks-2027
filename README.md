@@ -97,3 +97,5 @@ All tables, charts, and PDFs are licensed **CC BY 4.0**. Reuse freely with attri
 - Permanent Zenodo DOI archive (CC-BY 4.0): https://zenodo.org/records/25896487 (`10.5281/zenodo.25896487`)
 - Hugging Face mirror: https://huggingface.co/datasets/CareJobsNow/q1-2027-us-direct-apply-clinical-pay-benchmarks
 - Live Q1 2027 US Direct-Apply Healthcare Jobs: https://carejobs.now/us-healthcare-jobs/direct-apply
+- Q1 2027 Travel Nurse, Allied & Locum Agencies Guide (Telegraph): https://telegra.ph/Q1-2027-US-Direct-Apply-Travel-Nurse-Allied--Locum-Agencies-Guide-BLS-OEWS-Benchmarks-01-02
+- Q1 2027 Clinical Pay Community Summary (Tumblr): https://www.tumblr.com/carejobsnow/837698023884734464/q1-2027-us-nurse-allied-health-direct-apply-pay
