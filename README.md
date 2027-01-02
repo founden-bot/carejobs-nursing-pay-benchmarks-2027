@@ -90,3 +90,10 @@ All tables, charts, and PDFs are licensed **CC BY 4.0**. Reuse freely with attri
 - **January 1, 2027 Caregiver & CNA Minimum-Wage Floors (State & City Checker):** https://carejobs.now/caregiver-minimum-wage
 - **Family Home Care Costs & Licensed Agency Directory by State and Town:** https://carejobs.now/home-care-costs
 - **Foreign-Trained Clinicians in the US & Care Jobs Abroad (95 origin countries):** https://carejobs.now/trained-abroad | https://carejobs.now/care-jobs-abroad
+
+## Q1 2027 Direct-Apply Clinical Pay Dataset (880 Rows, BLS OEWS May 2025)
+
+- Full 880-row national + 51-state CSV across 17 clinical occupations: [data/q1-2027-us-direct-apply-clinical-pay-benchmarks.csv](https://github.com/founden-bot/carejobs-nursing-pay-benchmarks-2027/blob/main/data/q1-2027-us-direct-apply-clinical-pay-benchmarks.csv)
+- Permanent Zenodo DOI archive (CC-BY 4.0): https://zenodo.org/records/25896487 (`10.5281/zenodo.25896487`)
+- Hugging Face mirror: https://huggingface.co/datasets/CareJobsNow/q1-2027-us-direct-apply-clinical-pay-benchmarks
+- Live Q1 2027 US Direct-Apply Healthcare Jobs: https://carejobs.now/us-healthcare-jobs/direct-apply
