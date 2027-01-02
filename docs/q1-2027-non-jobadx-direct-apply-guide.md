@@ -38,3 +38,4 @@ Updated **2 January 2027**. Every wage benchmark below comes directly from **BLS
 - [Q1 2027 US New-Grad Nurse Residencies, Fixed-Shift Hospital Roles and Compact State Openings](https://telegra.ph/Q1-2027-US-New-Grad-Nurse-Residencies-Fixed-Shift-Hospital-Roles-and-Compact-State-Openings-01-02)
 
 *License: CC BY 4.0 (attribution: CareJobs.Now). Some outbound links on CareJobs.Now are from our partners, and we may earn a commission if you click one.*
+- [Q1 2027 US Per Diem Shifts, LPN/CNA & NP/PA Pay Benchmarks, and Direct-Apply Openings](https://telegra.ph/Q1-2027-US-Per-Diem-Shifts-LPNCNA--NPPA-Pay-Benchmarks-and-Direct-Apply-Openings-01-02)
